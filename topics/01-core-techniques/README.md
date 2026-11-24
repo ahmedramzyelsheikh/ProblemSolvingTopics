@@ -7,6 +7,11 @@ The techniques that turn brute force into accepted solutions on most Div 2 A–D
 | 01 | [Sorting](01-sorting/README.md) | choose between 8 sorts by time, memory and stability; count inversions; select the k-th element in `O(n)` |
 | 02 | [Binary search](02-binary-search/README.md) | find the boundary of any monotone predicate; binary search on the answer; bisection on reals |
 | 03 | [Ternary search](03-ternary-search/README.md) | minimise unimodal functions on integers and reals; golden-section search |
+| 04 | [Two pointers](04-two-pointers/README.md) | replace pair loops with opposite-end or same-direction pointers; 3-sum in `O(n²)` |
+| 05 | [Sliding window and monotonic deque](05-sliding-window/README.md) | longest / shortest / counting windows; window max and min in `O(n)`; exactly-k = at-most-k trick |
+| 06 | [Prefix sums and difference arrays](06-prefix-sums-and-difference-arrays/README.md) | `O(1)` range and rectangle sums; `O(1)` range updates; subarray sums with negatives via a hash map |
+| 07 | [Coordinate compression](07-coordinate-compression/README.md) | index arrays by values up to `10⁹`; union area on a compressed grid |
+| 08 | [Sweep line](08-sweep-line/README.md) | events + state: max overlap, covered length, merge intervals, skyline |
 
-Coming next in this phase: two pointers, sliding window and monotonic deque, prefix sums and difference arrays,
-coordinate compression, sweep line, greedy, bit manipulation, recursion and backtracking, meet in the middle.
+Coming next in this phase: greedy and exchange arguments, bit manipulation, recursion and backtracking, meet in
+the middle.
