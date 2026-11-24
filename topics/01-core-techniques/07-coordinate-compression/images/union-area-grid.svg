@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="820" height="380" viewBox="0 0 820 380" role="img" aria-label="Union area on a compressed grid">
+<title>Union area on a compressed grid</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="820" height="380" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Union area on a compressed grid</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">only the distinct x and y edges matter: 2n × 2n cells, each with a real width and height</text>
+<rect x="84" y="252" width="34" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="84" y="218" width="34" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="118" y="252" width="68" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="118" y="218" width="68" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="118" y="150" width="68" height="68" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="186" y="218" width="102" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="186" y="150" width="102" height="68" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="322" y="252" width="34" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="322" y="218" width="34" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="322" y="150" width="34" height="68" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<rect x="322" y="116" width="34" height="34" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+<line x1="84" y1="320" x2="84" y2="99" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="118" y1="320" x2="118" y2="99" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="186" y1="320" x2="186" y2="99" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="288" y1="320" x2="288" y2="99" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="322" y1="320" x2="322" y2="99" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="356" y1="320" x2="356" y2="99" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="50" y1="286" x2="390" y2="286" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="50" y1="252" x2="390" y2="252" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="50" y1="218" x2="390" y2="218" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="50" y1="150" x2="390" y2="150" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="50" y1="116" x2="390" y2="116" stroke="#59636e" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="84" y="218" width="102" height="68" rx="0" fill="none" stroke="#0969da" stroke-width="2.5"/>
+<rect x="118" y="150" width="170" height="102" rx="0" fill="none" stroke="#8250df" stroke-width="2.5"/>
+<rect x="322" y="116" width="34" height="170" rx="0" fill="none" stroke="#bc4c00" stroke-width="2.5"/>
+<line x1="50" y1="320" x2="400.20000000000005" y2="320" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="50" y1="320" x2="50" y2="88.80000000000001" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="84" y="336" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<text x="118" y="336" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<text x="186" y="336" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<text x="288" y="336" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<text x="322" y="336" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<text x="356" y="336" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">9</text>
+<text x="38" y="286" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<text x="38" y="252" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<text x="38" y="218" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<text x="38" y="150" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<text x="38" y="116" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<text x="440" y="110" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">rectangles: 3</text>
+<text x="440" y="140" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">distinct x: 1, 2, 4, 7, 8, 9</text>
+<text x="440" y="170" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">distinct y: 1, 2, 3, 5, 6</text>
+<text x="440" y="200" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">grid: 5 × 4 compressed cells</text>
+<text x="440" y="230" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">covered area = 24</text>
+</svg>
