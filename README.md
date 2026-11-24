@@ -10,7 +10,8 @@ Every topic has:
 - Mermaid workflow diagrams and generated **SVG step-by-step traces**,
 - complexity tables and pitfalls,
 - tested implementations in **C++, C# and Java**,
-- classic problems (CSES, Codeforces, AtCoder, LeetCode) and exercises.
+- practice problems split into **pure** (this topic only) and **mix** (with earlier topics only), every link verified
+  against CSES, Codeforces and LeetCode, plus exercises with answers.
 
 Start with [how to study with this repo](docs/how-to-study.md). The layout of each topic is described in
 [topic structure](docs/topic-structure.md).
@@ -42,7 +43,7 @@ flowchart LR
 | Phase | Topics | Status |
 |---|---|---|
 | [0 · Foundations](topics/00-foundations/README.md) | complexity analysis, integer overflow and modular basics, fast I/O and contest templates, stress testing | ✅ |
-| [1 · Core techniques](topics/01-core-techniques/README.md) | ✅ sorting (comparison, counting, radix), ✅ binary search (on the answer, real values), ✅ ternary search, ✅ two pointers, ✅ sliding window and monotonic deque, ✅ prefix sums 1D/2D, ✅ difference arrays, ✅ coordinate compression, ✅ sweep line, greedy and exchange arguments, bit manipulation and submask enumeration, recursion and backtracking, meet in the middle | 🟡 |
+| [1 · Core techniques](topics/01-core-techniques/README.md) | ✅ sorting (comparison, counting, radix), ✅ binary search (on the answer, real values), ✅ ternary search, ✅ two pointers, ✅ sliding window and monotonic deque, ✅ prefix sums 1D/2D, ✅ difference arrays, ✅ coordinate compression, ✅ sweep line, ✅ greedy and exchange arguments, ✅ bit manipulation and submask enumeration, ✅ recursion and backtracking, ✅ meet in the middle | ✅ |
 | 2 · Linear data structures | dynamic arrays, stacks and monotonic stack, queues and deques, linked lists and Floyd's cycle detection, hashing and anti-hash tests, heaps (top-k, two heaps, k-way merge) | ⏳ |
 | 3 · Math | divisibility, GCD and extended Euclid, sieves (Eratosthenes, linear, segmented), factorisation, binary exponentiation, modular inverse, Euler's totient, CRT, Miller–Rabin, Pollard's rho, discrete log (BSGS), primitive roots, Möbius and inclusion–exclusion, binomials and Lucas, Catalan and Stirling numbers, Burnside, probability and expected value, matrix exponentiation, Gaussian elimination and XOR basis, FFT and NTT | ⏳ |
 | 4 · Trees, DSU, tries | traversals, BST, diameter and centre, Euler tour, DSU (path compression, union by rank, rollback, weighted), trie and binary trie for XOR | ⏳ |
