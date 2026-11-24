@@ -124,20 +124,22 @@ export function arrayTrace(spec) {
     captionWidth = 120,
     noteWidth = 330,
     legendItems = [],
+    indexLabels = null,
+    noteGap = 24,
   } = spec;
   const left = 24;
   const top = subtitle ? 78 : 58;
   const rowGap = 14;
   const arrayX = left + captionWidth;
   const arrayWidth = values.length * cellWidth;
-  const width = arrayX + arrayWidth + 24 + noteWidth;
+  const width = arrayX + arrayWidth + noteGap + noteWidth;
   const rowHeight = cellHeight + rowGap;
   const legendHeight = legendItems.length ? 36 : 0;
   const height = top + 26 + steps.length * rowHeight + legendHeight + 8;
   const parts = [text(left, 28, title, { size: 18, weight: 'bold' })];
   if (subtitle) parts.push(text(left, 52, subtitle, { size: 13, fill: color.muted }));
   values.forEach((_, i) => {
-    parts.push(text(arrayX + i * cellWidth + cellWidth / 2, top + 6, String(i), { anchor: 'middle', size: 11, fill: color.muted, monospace: true }));
+    parts.push(text(arrayX + i * cellWidth + cellWidth / 2, top + 6, String(indexLabels ? indexLabels[i] : i), { anchor: 'middle', size: 11, fill: color.muted, monospace: true }));
   });
   steps.forEach((step, row) => {
     const y = top + 20 + row * rowHeight;
@@ -149,15 +151,21 @@ export function arrayTrace(spec) {
       strokes: step.strokes ?? {},
       bold: new Set(step.bold ?? []),
     }));
+    const grouped = new Map();
     for (const marker of step.markers ?? []) {
-      parts.push(text(arrayX + marker.index * cellWidth + cellWidth / 2, y + cellHeight + 7, marker.label, {
-        anchor: 'middle', size: 11, weight: 'bold', fill: marker.color ?? color.blue,
+      const group = grouped.get(marker.index) ?? [];
+      group.push(marker);
+      grouped.set(marker.index, group);
+    }
+    for (const [index, group] of grouped) {
+      parts.push(text(arrayX + index * cellWidth + cellWidth / 2, y + cellHeight + 7, group.map((m) => m.label).join(','), {
+        anchor: 'middle', size: 11, weight: 'bold', fill: group[0].color ?? color.blue,
       }));
     }
     const notes = Array.isArray(step.note) ? step.note : [step.note ?? ''];
     notes.forEach((note, k) => {
       const offset = (k - (notes.length - 1) / 2) * 16;
-      parts.push(text(arrayX + arrayWidth + 24, y + cellHeight / 2 + offset, note, { size: 13, monospace: true, fill: step.noteColor ?? color.text }));
+      parts.push(text(arrayX + arrayWidth + noteGap, y + cellHeight / 2 + offset, note, { size: 13, monospace: true, fill: step.noteColor ?? color.text }));
     });
   });
   if (legendItems.length) parts.push(legend(left, height - 26, legendItems));
