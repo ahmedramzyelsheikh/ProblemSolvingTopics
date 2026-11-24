@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="820" height="360" viewBox="0 0 820 360" role="img" aria-label="2D prefix sums">
+<title>2D prefix sums</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="820" height="360" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">2D prefix sums: inclusion–exclusion</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">S(r, c) = sum of the rectangle (0, 0)…(r, c); any rectangle sum uses four lookups</text>
+<rect x="40" y="80" width="40" height="40" rx="0" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="80" y="80" width="40" height="40" rx="0" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="120" y="80" width="40" height="40" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<rect x="160" y="80" width="40" height="40" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<rect x="200" y="80" width="40" height="40" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<rect x="240" y="80" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="40" y="120" width="40" height="40" rx="0" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="80" y="120" width="40" height="40" rx="0" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="120" y="120" width="40" height="40" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<rect x="160" y="120" width="40" height="40" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<rect x="200" y="120" width="40" height="40" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<rect x="240" y="120" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="40" y="160" width="40" height="40" rx="0" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<rect x="80" y="160" width="40" height="40" rx="0" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<rect x="120" y="160" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="160" y="160" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="200" y="160" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="240" y="160" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="40" y="200" width="40" height="40" rx="0" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<rect x="80" y="200" width="40" height="40" rx="0" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<rect x="120" y="200" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="160" y="200" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="200" y="200" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="240" y="200" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="40" y="240" width="40" height="40" rx="0" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<rect x="80" y="240" width="40" height="40" rx="0" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<rect x="120" y="240" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="160" y="240" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="200" y="240" width="40" height="40" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<rect x="240" y="240" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="40" y="280" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="80" y="280" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="120" y="280" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="160" y="280" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="200" y="280" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="240" y="280" width="40" height="40" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="120" y="160" width="120" height="120" rx="0" fill="none" stroke="#1a7f37" stroke-width="3"/>
+<text x="60" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">0</text>
+<text x="100" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">1</text>
+<text x="140" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">2</text>
+<text x="180" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">3</text>
+<text x="220" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">4</text>
+<text x="260" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">5</text>
+<text x="28" y="100" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">0</text>
+<text x="28" y="140" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">1</text>
+<text x="28" y="180" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">2</text>
+<text x="28" y="220" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">3</text>
+<text x="28" y="260" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">4</text>
+<text x="28" y="300" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">5</text>
+<text x="320" y="100" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">sum(2,2 … 4,4) =</text>
+<text x="320" y="130" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  S(4, 4)</text>
+<text x="320" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#cf222e">− S(1, 4)   red + purple (rows above)</text>
+<text x="320" y="190" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">− S(4, 1)   yellow + purple (columns left)</text>
+<text x="320" y="220" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#8250df">+ S(1, 1)   purple was subtracted twice</text>
+<text x="320" y="260" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">build: S(r,c) = a(r,c) + S(r−1,c) + S(r,c−1) − S(r−1,c−1)</text>
+</svg>

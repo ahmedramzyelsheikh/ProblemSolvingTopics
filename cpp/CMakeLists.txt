@@ -26,6 +26,7 @@ target_include_directories(algorithms INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/incl
 file(GLOB_RECURSE TEST_SOURCES CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/tests/*.cpp)
 add_executable(algorithms_tests ${TEST_SOURCES})
 target_link_libraries(algorithms_tests PRIVATE algorithms doctest::doctest)
+target_compile_options(algorithms_tests PRIVATE $<$<CXX_COMPILER_ID:GNU>:-Wno-array-bounds>)
 
 enable_testing()
 add_test(NAME algorithms_tests COMMAND algorithms_tests)
