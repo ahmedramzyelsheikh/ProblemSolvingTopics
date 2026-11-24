@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1058" height="412" viewBox="0 0 1058 412" role="img" aria-label="Binary search on the answer: Factory Machines">
+<title>Binary search on the answer: Factory Machines</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="1058" height="412" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Binary search on the answer: Factory Machines</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">machines take 3, 2, 5 s per product; need 7 products. t = time, made(t) = Σ ⌊t / kᵢ⌋ is monotone</text>
+<text x="124" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=0</text>
+<text x="164" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=1</text>
+<text x="204" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=2</text>
+<text x="244" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=3</text>
+<text x="284" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=4</text>
+<text x="324" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=5</text>
+<text x="364" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=6</text>
+<text x="404" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=7</text>
+<text x="444" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=8</text>
+<text x="484" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=9</text>
+<text x="524" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=10</text>
+<text x="564" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=11</text>
+<text x="604" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=12</text>
+<text x="644" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=13</text>
+<text x="684" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">t=14</text>
+<text x="24" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">made(t)</text>
+<rect x="104" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="144" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="164" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="184" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="204" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="224" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="264" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="284" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="304" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="324" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="344" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="364" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="384" y="98" width="40" height="36" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="404" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="424" y="98" width="40" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="444" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="464" y="98" width="40" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="484" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<rect x="504" y="98" width="40" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="544" y="98" width="40" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="564" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="584" y="98" width="40" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="604" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="624" y="98" width="40" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="644" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="664" y="98" width="40" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="684" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">13</text>
+<text x="728" y="108" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">red: made(t) &lt; 7 (false)</text>
+<text x="728" y="124" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">green: made(t) ≥ 7 (true)</text>
+<text x="24" y="166" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">[0, 14]</text>
+<rect x="104" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="144" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="164" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="184" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="204" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="224" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="264" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="284" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="304" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="324" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="344" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="364" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="384" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="404" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="424" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="444" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="464" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="484" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<rect x="504" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="544" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="564" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="584" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="604" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="624" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="644" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="664" y="148" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="684" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">13</text>
+<text x="404" y="191" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">mid</text>
+<text x="728" y="166" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">made(7) = 6 &lt; 7 → lo = 8</text>
+<text x="24" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">[8, 14]</text>
+<rect x="104" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="144" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="164" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="184" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="204" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="224" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="264" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="284" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="304" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="324" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="344" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="364" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="384" y="198" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="404" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="424" y="198" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="444" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="464" y="198" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="484" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<rect x="504" y="198" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="544" y="198" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="564" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="584" y="198" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="604" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="624" y="198" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="644" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="664" y="198" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="684" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">13</text>
+<text x="564" y="241" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">mid</text>
+<text x="728" y="216" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">made(11) = 10 ≥ 7 → ans = 11, hi = 10</text>
+<text x="24" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">[8, 10]</text>
+<rect x="104" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="144" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="164" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="184" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="204" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="224" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="264" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="284" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="304" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="324" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="344" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="364" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="384" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="404" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="424" y="248" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="444" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="464" y="248" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="484" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<rect x="504" y="248" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="544" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="564" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="584" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="604" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="624" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="644" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="664" y="248" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="684" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">13</text>
+<text x="484" y="291" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">mid</text>
+<text x="728" y="266" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">made(9) = 8 ≥ 7 → ans = 9, hi = 8</text>
+<text x="24" y="316" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">[8, 8]</text>
+<rect x="104" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="144" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="164" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="184" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="204" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="224" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="264" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="284" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="304" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="324" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="344" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="364" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="384" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="404" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="424" y="298" width="40" height="36" rx="0" fill="#ddf4ff" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="444" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="464" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="484" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<rect x="504" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="544" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="564" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="584" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="604" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="624" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="644" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="664" y="298" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="684" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">13</text>
+<text x="444" y="341" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">mid</text>
+<text x="728" y="316" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">made(8) = 7 ≥ 7 → ans = 8, hi = 7</text>
+<text x="24" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">answer</text>
+<rect x="104" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="144" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="164" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="184" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="204" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="224" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="264" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="284" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="304" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="324" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="344" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="364" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="384" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="404" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="424" y="348" width="40" height="36" rx="0" fill="#dafbe1" stroke="#1a7f37" stroke-width="2.5"/>
+<text x="444" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="464" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="484" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<rect x="504" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="544" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="564" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">10</text>
+<rect x="584" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="604" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="624" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="644" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<rect x="664" y="348" width="40" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="684" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">13</text>
+<text x="728" y="366" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">first_true = 8 seconds</text>
+</svg>
