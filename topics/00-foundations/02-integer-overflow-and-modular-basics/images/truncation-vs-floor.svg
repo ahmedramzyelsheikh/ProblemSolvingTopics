@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="760" height="250" viewBox="0 0 760 250" role="img" aria-label="Truncation versus floor division">
+<title>Truncation versus floor division</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="250" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Integer division truncates toward zero</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">-7 / 2 = -3.5 → C++, C#, Java give -3 (truncate). Floor is -4, ceil is -3.</text>
+<line x1="60" y1="140" x2="700" y2="140" stroke="#59636e" stroke-width="1.5"/>
+<line x1="60" y1="134" x2="60" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="60" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">-5</text>
+<line x1="124" y1="134" x2="124" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="124" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">-4</text>
+<line x1="188" y1="134" x2="188" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="188" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">-3</text>
+<line x1="252" y1="134" x2="252" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="252" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">-2</text>
+<line x1="316" y1="134" x2="316" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="316" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">-1</text>
+<line x1="380" y1="134" x2="380" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="380" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<line x1="444" y1="134" x2="444" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="444" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<line x1="508" y1="134" x2="508" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="508" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<line x1="572" y1="134" x2="572" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="572" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<line x1="636" y1="134" x2="636" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="636" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<line x1="700" y1="134" x2="700" y2="146" stroke="#59636e" stroke-width="1.5"/>
+<text x="700" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<line x1="380" y1="126" x2="380" y2="154" stroke="#1f2328" stroke-width="2"/>
+<circle cx="156" cy="140" r="7" fill="#8250df" stroke="#8250df" stroke-width="1"/>
+<text x="156" y="114" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#8250df">-3.5</text>
+<path d="M 156 180 L 128 180" fill="none" stroke="#cf222e" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+<text x="118" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">floor = -4</text>
+<path d="M 156 180 L 184 180" fill="none" stroke="#0969da" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+<text x="208" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">truncate = ceil = -3</text>
+<circle cx="604" cy="140" r="7" fill="#8250df" stroke="#8250df" stroke-width="1"/>
+<text x="604" y="114" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#8250df">+3.5 → truncate = floor = 3</text>
+</svg>
