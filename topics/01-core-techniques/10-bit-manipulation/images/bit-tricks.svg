@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="856" height="412" viewBox="0 0 856 412" role="img" aria-label="Bit tricks around the lowest set bit">
+<title>Bit tricks around the lowest set bit</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="856" height="412" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Bit tricks around the lowest set bit</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">shown on 8 bits; the same identities hold for 32- and 64-bit integers</text>
+<text x="172" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b7</text>
+<text x="208" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b6</text>
+<text x="244" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b5</text>
+<text x="280" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b4</text>
+<text x="316" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b3</text>
+<text x="352" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b2</text>
+<text x="388" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b1</text>
+<text x="424" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">b0</text>
+<text x="24" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x</text>
+<rect x="154" y="98" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="172" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="190" y="98" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="208" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="226" y="98" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="262" y="98" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="280" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="298" y="98" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="316" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="334" y="98" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="352" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="370" y="98" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="388" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="406" y="98" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="424" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<text x="466" y="116" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x = 180</text>
+<text x="24" y="166" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x − 1</text>
+<rect x="154" y="148" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="172" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="190" y="148" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="208" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="226" y="148" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="262" y="148" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="280" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="298" y="148" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="316" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="334" y="148" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="352" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="370" y="148" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="388" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="406" y="148" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="424" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<text x="466" y="166" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">lowest 1 becomes 0, the zeros below become 1</text>
+<text x="24" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x &amp; (x − 1)</text>
+<rect x="154" y="198" width="36" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="172" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="190" y="198" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="208" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="226" y="198" width="36" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="262" y="198" width="36" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="280" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="298" y="198" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="316" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="334" y="198" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="352" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="370" y="198" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="388" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="406" y="198" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="424" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<text x="466" y="216" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">clears the lowest set bit (popcount loop)</text>
+<text x="24" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">−x = ~x + 1</text>
+<rect x="154" y="248" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="172" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="190" y="248" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="208" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="226" y="248" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="262" y="248" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="280" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="298" y="248" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="316" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="334" y="248" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="352" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="370" y="248" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="388" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="406" y="248" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="424" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<text x="466" y="266" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">two's complement: flip everything, add 1</text>
+<text x="24" y="316" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x &amp; −x</text>
+<rect x="154" y="298" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="172" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="190" y="298" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="208" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="226" y="298" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="262" y="298" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="280" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="298" y="298" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="316" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="334" y="298" width="36" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="352" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="370" y="298" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="388" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="406" y="298" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="424" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<text x="466" y="316" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">isolates the lowest set bit (= 4)</text>
+<text x="24" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x | (x + 1)</text>
+<rect x="154" y="348" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="172" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="190" y="348" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="208" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="226" y="348" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="262" y="348" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="280" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="298" y="348" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="316" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="334" y="348" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="352" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="370" y="348" width="36" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="388" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="406" y="348" width="36" height="36" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="424" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<text x="466" y="366" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">sets the lowest zero bit</text>
+</svg>
