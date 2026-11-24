@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Algorithms/Algorithms.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Algorithms.Tests/Algorithms.Tests.csproj" />
+  </Folder>
+  <Folder Name="/contest/">
+    <Project Path="contest/Contest.csproj" />
+  </Folder>
+</Solution>

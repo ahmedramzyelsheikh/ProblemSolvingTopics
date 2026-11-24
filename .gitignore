@@ -1,0 +1,11 @@
+bin/
+obj/
+TestResults/
+*.user
+.vs/
+.vscode/
+.idea/
+cpp/build/
+java/target/
+stress-work/
+node_modules/
