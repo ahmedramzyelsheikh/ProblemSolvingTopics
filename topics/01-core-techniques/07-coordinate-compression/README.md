@@ -88,15 +88,23 @@ Implemented: a `CoordinateCompressor` (`index_of`, `count_less`, `value_at`, `si
 `union_area(rectangles)`. Tests check that order and equality are preserved on random arrays and compare `union_area`
 with cell-by-cell counting on a 12 × 12 board, plus a `10⁹ × 10⁹` rectangle (area `10¹⁸`).
 
-## 8. Classic problems
+## 8. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [CSES 1619 · Restaurant Customers](https://cses.fi/problemset/task/1619) | events at large times (or sort events directly) |
-| [CSES 1144 · Salary Queries](https://cses.fi/problemset/task/1144) | compress salaries and queries, then a Fenwick tree (phase 7) |
-| [LeetCode 850 · Rectangle Area II](https://leetcode.com/problems/rectangle-area-ii/) | union area on a compressed grid |
-| [LeetCode 315 · Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | compression + Fenwick tree |
-| [Codeforces 1029C · Maximal Intersection](https://codeforces.com/problemset/problem/1029/C) | interval endpoints, prefix / suffix max |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [LeetCode 1331 · Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Easy | ranks among distinct values |
+| [LeetCode 850 · Rectangle Area II](https://leetcode.com/problems/rectangle-area-ii/) | Hard | union area on a compressed grid |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [Codeforces 1000C · Covered Points Count](https://codeforces.com/problemset/problem/1000/C) | 1700 | 01.06 | compress endpoints, difference array over ranks |
+| [LeetCode 732 · My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | Hard | 01.06 | compressed difference array of bookings |
 
 ## 9. Exercises
 

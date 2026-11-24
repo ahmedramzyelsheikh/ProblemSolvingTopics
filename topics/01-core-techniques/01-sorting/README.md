@@ -166,20 +166,29 @@ stack), quickselect, heap, counting (rejects ranges above 5 · 10⁷), radix (fu
 eight sorts with the library sort on 300 random arrays, run the fast sorts on 2 · 10⁵ sorted and all-equal elements,
 and check inversions and quickselect against brute force.
 
-## 8. Classic problems
+## 8. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [CSES 1621 · Distinct Numbers](https://cses.fi/problemset/task/1621) | sort, count value changes |
-| [CSES 1084 · Apartments](https://cses.fi/problemset/task/1084) | sort both lists, two pointers |
-| [CSES 1090 · Ferris Wheel](https://cses.fi/problemset/task/1090) | sort, pair lightest with heaviest |
-| [CSES 1619 · Restaurant Customers](https://cses.fi/problemset/task/1619) | sort events |
-| [CSES 1074 · Stick Lengths](https://cses.fi/problemset/task/1074) | median via sort or quickselect |
-| [LeetCode 75 · Sort Colors](https://leetcode.com/problems/sort-colors/) | Dutch national flag |
-| [LeetCode 215 · Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | quickselect, heap |
-| [LeetCode 912 · Sort an Array](https://leetcode.com/problems/sort-an-array/) | implement `O(n log n)` yourself |
-| [LeetCode 493 · Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | merge sort counting variant |
-| [LeetCode 179 · Largest Number](https://leetcode.com/problems/largest-number/) | custom comparator `a+b > b+a` |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [CSES 1621 · Distinct Numbers](https://cses.fi/problemset/task/1621) | Sorting and Searching | sort, count value changes |
+| [Codeforces 456A · Laptops](https://codeforces.com/problemset/problem/456/A) | 1100 | sort by one key, check the other |
+| [Codeforces 977C · Less or Equal](https://codeforces.com/problemset/problem/977/C) | 1200 | sort, look at the k-th element and its neighbour |
+| [Codeforces 451B · Sort the Array](https://codeforces.com/problemset/problem/451/B) | 1300 | compare with the sorted copy |
+| [CSES 1074 · Stick Lengths](https://cses.fi/problemset/task/1074) | Sorting and Searching | the median minimises the total distance |
+| [LeetCode 912 · Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium | implement an `O(n log n)` sort yourself |
+| [LeetCode 75 · Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Dutch national flag partition |
+| [LeetCode 215 · Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | quickselect |
+| [LeetCode 179 · Largest Number](https://leetcode.com/problems/largest-number/) | Medium | custom comparator `a + b > b + a` |
+| [LeetCode 164 · Maximum Gap](https://leetcode.com/problems/maximum-gap/) | Medium | linear-time sort (radix / buckets) |
+| [LeetCode 493 · Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Hard | counting during merge sort |
+
+### Mix (with earlier topics)
+
+First topic of the phase — mixes start with the next topic.
 
 ## 9. Exercises
 

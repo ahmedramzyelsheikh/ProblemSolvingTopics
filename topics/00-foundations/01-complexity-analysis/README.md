@@ -153,16 +153,24 @@ comes next, so restart at `a[i]`.
 All four versions are implemented in every language; the tests check them against each other on 500 random arrays and
 check that the range returned by `kadane_range` really sums to the answer.
 
-## 9. Classic problems
+## 9. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [CSES 1068 · Weird Algorithm](https://cses.fi/problemset/task/1068) | simulation; values exceed 32 bits |
-| [CSES 1083 · Missing Number](https://cses.fi/problemset/task/1083) | `O(n)` with a formula instead of `O(n²)` search |
-| [CSES 1643 · Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Kadane |
-| [CSES 1640 · Sum of Two Values](https://cses.fi/problemset/task/1640) | `O(n²)` → `O(n log n)` / `O(n)` |
-| [LeetCode 1 · Two Sum](https://leetcode.com/problems/two-sum/) | hash map instead of nested loops |
-| [LeetCode 53 · Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Kadane, and divide & conquer as a follow-up |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [LeetCode 268 · Missing Number](https://leetcode.com/problems/missing-number/) | Easy | `O(n)` with the sum formula instead of searching |
+| [LeetCode 121 · Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | `O(n²)` pairs → one pass with the running minimum |
+| [CSES 1069 · Repetitions](https://cses.fi/problemset/task/1069) | Introductory Problems | one linear scan |
+| [LeetCode 53 · Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Kadane's algorithm |
+| [LeetCode 918 · Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | Kadane on the complement |
+| [LeetCode 1186 · Maximum Subarray Sum with One Deletion](https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/) | Medium | Kadane with two running states |
+
+### Mix (with earlier topics)
+
+First topic — there is nothing earlier to mix with.
 
 ## 10. Exercises
 

@@ -108,16 +108,27 @@ Implemented: `ternary_min_int` (slope binary search, returns the leftmost minimu
 the range ends, 300 random sums of distances against brute force, and real functions with known minima
 (`π`, `ln 2`).
 
-## 9. Classic problems
+## 9. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [LeetCode 852 · Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | slope binary search |
-| [LeetCode 162 · Find Peak Element](https://leetcode.com/problems/find-peak-element/) | slope binary search, any local peak |
-| [Codeforces 439D · Devu and his Brother](https://codeforces.com/problemset/problem/439/D) | integer ternary search on a convex cost |
-| [Codeforces 1355E · Restorer Distance](https://codeforces.com/problemset/problem/1355/E) | ternary search on the target height |
-| [Codeforces 578C · Weakness and Poorness](https://codeforces.com/problemset/problem/578/C) | real ternary search, inner Kadane |
-| [CSES 1074 · Stick Lengths](https://cses.fi/problemset/task/1074) | convex cost; compare ternary search with the median formula |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [LeetCode 852 · Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Medium | binary search on the slope |
+| [LeetCode 162 · Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | any local peak via the slope |
+| [Codeforces 439D · Devu and his Brother](https://codeforces.com/problemset/problem/439/D) | 1700 | integer ternary search on a convex cost |
+| [Codeforces 201B · Guess That Car!](https://codeforces.com/problemset/problem/201/B) | 1800 | separable convex cost in x and y |
+| [Codeforces 1355E · Restorer Distance](https://codeforces.com/problemset/problem/1355/E) | 2100 | ternary search on the target height |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [LeetCode 1095 · Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/) | Hard | 01.02 | find the peak, then two binary searches |
+| [Codeforces 2009E · Klee's SUPER DUPER LARGE Array!!!](https://codeforces.com/problemset/problem/2009/E) | 1400 | 01.02 | unimodal difference, closed-form sums |
+| [Codeforces 578C · Weakness and Poorness](https://codeforces.com/problemset/problem/578/C) | 2000 | 00.01 | real ternary search with Kadane inside |
 
 ## 10. Exercises
 

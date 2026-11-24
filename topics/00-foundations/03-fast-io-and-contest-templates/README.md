@@ -99,14 +99,22 @@ Most modern problems start with `t`, the number of test cases. Two rules:
 - Output in C# through `Console.Out` with the default `AutoFlush = true` is slow even if you build the string yourself
   line by line.
 
-## 8. Classic problems
+## 8. Practice problems
 
-| Problem | Why I/O matters |
-|---|---|
-| [CSES 1621 · Distinct Numbers](https://cses.fi/problemset/task/1621) | `2 · 10⁵` numbers in |
-| [CSES 1640 · Sum of Two Values](https://cses.fi/problemset/task/1640) | `2 · 10⁵` numbers in |
-| [CSES 1646 · Static Range Sum Queries](https://cses.fi/problemset/task/1646) | `2 · 10⁵` queries in and out |
-| [CSES 1070 · Permutations](https://cses.fi/problemset/task/1070) | up to `10⁶` numbers out |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [CSES 1070 · Permutations](https://cses.fi/problemset/task/1070) | Introductory Problems | print up to `10⁶` numbers |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [CSES 1071 · Number Spiral](https://cses.fi/problemset/task/1071) | Introductory Problems | 00.01, 00.02 | `10⁵` queries, `O(1)` formula each, 64-bit |
+| [CSES 1754 · Coin Piles](https://cses.fi/problemset/task/1754) | Introductory Problems | 00.01 | `10⁵` queries, `O(1)` condition each |
 
 ## 9. Exercises
 

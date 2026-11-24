@@ -124,20 +124,39 @@ Implemented: `PrefixSum` (1D, inclusive `[l, r]`), `PrefixSum2D`, `apply_range_a
 `count_subarrays_with_sum_any_sign`. Tests check every range of 200 random arrays, every rectangle of 100 random grids,
 and random update sequences against direct simulation.
 
-## 10. Classic problems
+## 10. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [CSES 1646 · Static Range Sum Queries](https://cses.fi/problemset/task/1646) | 1D prefix sums |
-| [CSES 1650 · Range Xor Queries](https://cses.fi/problemset/task/1650) | prefix XOR |
-| [CSES 1652 · Forest Queries](https://cses.fi/problemset/task/1652) | 2D prefix sums |
-| [CSES 1661 · Subarray Sums II](https://cses.fi/problemset/task/1661) | prefix + hash map, negatives |
-| [CSES 1662 · Subarray Divisibility](https://cses.fi/problemset/task/1662) | prefix modulo n |
-| [LeetCode 560 · Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | prefix + hash map |
-| [LeetCode 303 · Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | 1D prefix sums |
-| [LeetCode 304 · Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | 2D prefix sums |
-| [LeetCode 1109 · Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | difference array |
-| [Codeforces 295A · Greg and Array](https://codeforces.com/problemset/problem/295/A) | difference array twice (operations, then values) |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [CSES 1646 · Static Range Sum Queries](https://cses.fi/problemset/task/1646) | Range Queries | 1D prefix sums |
+| [CSES 1650 · Range Xor Queries](https://cses.fi/problemset/task/1650) | Range Queries | prefix XOR |
+| [CSES 1652 · Forest Queries](https://cses.fi/problemset/task/1652) | Range Queries | 2D prefix sums |
+| [LeetCode 303 · Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | Easy | 1D prefix sums |
+| [LeetCode 304 · Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | Medium | 2D prefix sums |
+| [LeetCode 238 · Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | prefix and suffix products |
+| [LeetCode 1109 · Corporate Flight Bookings](https://leetcode.com/problems/corporate-flight-bookings/) | Medium | difference array |
+| [LeetCode 1094 · Car Pooling](https://leetcode.com/problems/car-pooling/) | Medium | difference array over time |
+| [Codeforces 295A · Greg and Array](https://codeforces.com/problemset/problem/295/A) | 1400 | difference array twice |
+| [Codeforces 816B · Karen and Coffee](https://codeforces.com/problemset/problem/816/B) | 1400 | difference array, then prefix counts |
+| [CSES 1661 · Subarray Sums II](https://cses.fi/problemset/task/1661) | Sorting and Searching | prefix + hash map, negatives |
+| [LeetCode 560 · Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | prefix + hash map |
+| [CSES 1662 · Subarray Divisibility](https://cses.fi/problemset/task/1662) | Sorting and Searching | prefix residues |
+| [LeetCode 974 · Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/) | Medium | prefix residues, negative values |
+| [LeetCode 525 · Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | first index of each prefix value |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [Codeforces 474B · Worms](https://codeforces.com/problemset/problem/474/B) | 1200 | 01.02 | prefix sums + lower bound per query |
+| [Codeforces 975C · Valhalla Siege](https://codeforces.com/problemset/problem/975/C) | 1400 | 01.02 | prefix sums + binary search over time |
+| [Codeforces 1933E · Turtle vs. Rabbit Race: Optimal Trainings](https://codeforces.com/problemset/problem/1933/E) | 1500 | 01.02, 01.03 | prefix sums + binary search + unimodal score |
+| [LeetCode 1248 · Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | Medium | 01.05 | prefix counts, or exactly-k windows |
+| [LeetCode 862 · Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | 01.05 | prefix sums + monotonic deque |
 
 ## 11. Exercises
 

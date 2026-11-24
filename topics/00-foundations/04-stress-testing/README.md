@@ -103,16 +103,23 @@ bash scripts/stress.sh cpp/build/stress/max_subarray/gen cpp/build/stress/max_su
   seed as an argument.
 - Forgetting to recompile after a fix and re-running the old binary.
 
-## 7. Practice
+## 7. Practice problems
 
-Take any problem you got Wrong Answer on and stress it. Good candidates with classic edge cases:
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one.
 
-| Problem | Typical bug the stress test finds |
-|---|---|
-| [CSES 1643 · Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | all-negative arrays |
-| [CSES 1094 · Increasing Array](https://cses.fi/problemset/task/1094) | `int` overflow of the total |
-| [CSES 1090 · Ferris Wheel](https://cses.fi/problemset/task/1090) | greedy pairing order |
-| [CSES 1630 · Tasks and Deadlines](https://cses.fi/problemset/task/1630) | wrong sort key |
+### Pure
+
+Stress testing is a method, not an algorithm, so every exercise applies it to a problem from an earlier topic: write the brute force in the last column, generate small random inputs, and compare.
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [CSES 1072 · Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | 00.02 | brute force: try every pair of squares for `k ≤ 8` |
+| [CSES 1071 · Number Spiral](https://cses.fi/problemset/task/1071) | Introductory Problems | 00.02, 00.03 | brute force: build the spiral for small `x, y` |
+| [CSES 1618 · Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | 00.02 | brute force: compute `n!` exactly for `n ≤ 20` |
+| [LeetCode 918 · Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | 00.01 | brute force: every circular subarray in `O(n²)` |
+| [LeetCode 7 · Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | 00.02 | brute force: reverse the decimal string, compare in 64 bits |
 
 ## 8. Exercises
 

@@ -116,37 +116,51 @@ Implemented: `sliding_window_max`, `sliding_window_min`, `longest_unique_substri
 `count_subarrays_with_at_most_k_distinct`, `count_subarrays_with_exactly_k_distinct`. All checked against brute force on
 random inputs.
 
-## 9. Classic problems
+## 9. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [LeetCode 239 · Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | monotonic deque |
-| [LeetCode 3 · Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | variable window, last position |
-| [LeetCode 209 · Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | shortest window |
-| [LeetCode 76 · Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | shortest window with counts |
-| [LeetCode 438 · Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | fixed window with counts |
-| [LeetCode 992 · Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | exactly k = at most k − at most k − 1 |
-| [LeetCode 1438 · Longest Subarray with Absolute Diff ≤ Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | two deques |
-| [CSES 2428 · Subarray Distinct Values](https://cses.fi/problemset/task/2428) | count windows with at most k distinct |
-| [CSES 1141 · Playlist](https://cses.fi/problemset/task/1141) | longest window without repeats |
-| [CSES 1076 · Sliding Window Median](https://cses.fi/problemset/task/1076) | why a deque is not enough |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [LeetCode 643 · Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | fixed window |
+| [Codeforces 1690D · Black and White Stripe](https://codeforces.com/problemset/problem/1690/D) | 1000 | fixed window count |
+| [LeetCode 3 · Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | longest window, last position |
+| [CSES 1141 · Playlist](https://cses.fi/problemset/task/1141) | Sorting and Searching | longest window without repeats |
+| [LeetCode 209 · Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | shortest window |
+| [LeetCode 1004 · Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | longest window with at most k zeros |
+| [LeetCode 424 · Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | window with the most frequent letter |
+| [LeetCode 438 · Find All Anagrams in a String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | Medium | fixed window with counts |
+| [Codeforces 1225B2 · TV Subscriptions (Hard Version)](https://codeforces.com/problemset/problem/1225/B2) | 1300 | distinct values in every fixed window |
+| [CSES 2428 · Distinct Values Subarrays II](https://cses.fi/problemset/task/2428) | Sorting and Searching | count windows with at most k distinct |
+| [LeetCode 76 · Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | shortest window with counts |
+| [LeetCode 239 · Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | monotonic deque |
+| [LeetCode 1438 · Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit](https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium | two monotonic deques |
+| [LeetCode 992 · Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard | exactly k = at most k − at most (k − 1) |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [LeetCode 1838 · Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) | Medium | 01.01 | sort, window whose cost to equalise is ≤ k |
+| [LeetCode 2779 · Maximum Beauty of an Array After Applying Operation](https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/) | Medium | 01.01 | sort, longest window with `max − min ≤ 2k` |
 
 ## 10. Exercises
 
 1. Longest substring with at most two distinct characters.
-2. Maximum sum of a subarray of length between `a` and `b` (prefix sums + monotonic deque over prefix values).
+2. Count the subarrays whose `max − min ≤ d`.
 3. Number of subarrays whose maximum is at most `X` — without a deque.
-4. Shortest subarray with sum ≥ K when values can be negative ([LeetCode 862](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/)).
+4. Longest substring in which every character appears at most twice.
 
 <details>
 <summary>Answers</summary>
 
 1. Variable window with counts; shrink while more than two distinct; answer `right − left + 1`.
-2. Answer for right end `r` is `P[r+1] − min(P[l])` over `l ∈ [r+1−b, r+1−a]`; maintain that minimum with a monotonic
-   deque as `r` grows (CSES 1644).
+2. Two monotonic deques as in `longest_subarray_with_range_at_most`; after shrinking, add `right − left + 1` instead of
+   taking the maximum.
 3. Split the array at elements `> X`; a run of length `m` contributes `m(m+1)/2`.
-4. Keep a deque of prefix indices with increasing prefix values; pop from the front while `P[i] − P[front] ≥ K`
-   (record the length), pop from the back while `P[back] ≥ P[i]`.
+4. Variable window with an array of 26 counts; after adding `s[right]`, shrink while its count exceeds 2.
 
 </details>
 

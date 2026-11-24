@@ -99,24 +99,34 @@ Implemented: `max_overlap`, `covered_length` (half-open intervals), `merge_inter
 `skyline`. Tests compare with point-by-point simulation on hundreds of random cases, including touching intervals and
 adjacent buildings of equal height.
 
-## 8. Classic problems
+## 8. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [CSES 1619 · Restaurant Customers](https://cses.fi/problemset/task/1619) | max overlap |
-| [CSES 1164 · Room Allocation](https://cses.fi/problemset/task/1164) | sweep + a heap of free rooms |
-| [LeetCode 56 · Merge Intervals](https://leetcode.com/problems/merge-intervals/) | merge |
-| [LeetCode 57 · Insert Interval](https://leetcode.com/problems/insert-interval/) | merge with one new interval |
-| [LeetCode 253 · Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | max overlap |
-| [LeetCode 218 · The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | multiset sweep |
-| [LeetCode 850 · Rectangle Area II](https://leetcode.com/problems/rectangle-area-ii/) | union area (compressed grid or sweep + segment tree) |
-| [Codeforces 1000C · Covered Points Count](https://codeforces.com/problemset/problem/1000/C) | events, count points covered exactly k times |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [CSES 1619 · Restaurant Customers](https://cses.fi/problemset/task/1619) | Sorting and Searching | maximum overlap |
+| [LeetCode 1854 · Maximum Population Year](https://leetcode.com/problems/maximum-population-year/) | Easy | events over years |
+| [LeetCode 56 · Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | merge |
+| [LeetCode 57 · Insert Interval](https://leetcode.com/problems/insert-interval/) | Medium | merge with one new interval |
+| [LeetCode 2406 · Divide Intervals Into Minimum Number of Groups](https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/) | Medium | maximum overlap of closed intervals |
+| [LeetCode 218 · The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | Hard | multiset sweep |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [LeetCode 986 · Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | 01.04 | two sorted interval lists |
+| [LeetCode 1288 · Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/) | Medium | 01.01 | sort by start, then by end descending |
+| [LeetCode 2251 · Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | Hard | 01.01, 01.02 | sorted starts and ends + binary search per person |
 
 ## 9. Exercises
 
 1. For every `k` from 1 to `n`, count integer points covered by exactly `k` closed segments (Codeforces 1000C).
 2. Find all free time slots common to a list of employees' busy intervals.
-3. Assign the minimum number of rooms to `n` meetings and output which room each meeting gets.
+3. Output one point that is covered by the maximum number of half-open intervals.
 
 <details>
 <summary>Answers</summary>
@@ -124,8 +134,8 @@ adjacent buildings of equal height.
 1. Events `+1` at `l`, `−1` at `r + 1`; between consecutive event points the count is constant, so add
    `next − current` to `answer[count]`.
 2. Merge all busy intervals; the gaps between consecutive merged intervals are the free slots.
-3. Sort meetings by start; keep a min-heap of `(end time, room)`; reuse the room at the top if its end ≤ the start,
-   otherwise open a new room (CSES 1164).
+3. Run the `max_overlap` sweep and remember the time of the event that produced the new maximum; that point lies
+   inside every interval active right after the event.
 
 </details>
 

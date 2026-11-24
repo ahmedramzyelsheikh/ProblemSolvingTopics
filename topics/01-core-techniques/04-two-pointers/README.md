@@ -106,20 +106,37 @@ Implemented: `pair_with_sum`, `count_pairs_with_sum_at_most`, `count_subarrays_w
 triplets for any target), `dedupe_sorted`. Every function is compared with an `O(n²)` / `O(n³)` brute force on
 hundreds of random arrays.
 
-## 9. Classic problems
+## 9. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [CSES 1640 · Sum of Two Values](https://cses.fi/problemset/task/1640) | opposite ends on `(value, index)` pairs |
-| [CSES 1641 · Sum of Three Values](https://cses.fi/problemset/task/1641) | 3-sum with indices |
-| [CSES 1642 · Sum of Four Values](https://cses.fi/problemset/task/1642) | pair sums + two pointers / hashing |
-| [CSES 1660 · Subarray Sums I](https://cses.fi/problemset/task/1660) | same direction, positive values |
-| [CSES 1084 · Apartments](https://cses.fi/problemset/task/1084) | two sorted lists |
-| [CSES 1090 · Ferris Wheel](https://cses.fi/problemset/task/1090) | opposite ends, greedy pairing |
-| [LeetCode 15 · 3Sum](https://leetcode.com/problems/3sum/) | unique triplets |
-| [LeetCode 11 · Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | move the shorter side |
-| [LeetCode 26 · Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | fast / slow |
-| [LeetCode 42 · Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | opposite ends with running maxima |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [LeetCode 167 · Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | opposite ends |
+| [LeetCode 26 · Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | fast / slow |
+| [LeetCode 283 · Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | fast / slow, stable |
+| [LeetCode 977 · Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | opposite ends, fill from the back |
+| [LeetCode 88 · Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | two arrays, fill from the back |
+| [LeetCode 11 · Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | move the shorter side |
+| [LeetCode 42 · Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | opposite ends with running maxima |
+| [CSES 1660 · Subarray Sums I](https://cses.fi/problemset/task/1660) | Sorting and Searching | same direction, positive values |
+| [Codeforces 1692E · Binary Deque](https://codeforces.com/problemset/problem/1692/E) | 1200 | longest window with a given sum |
+| [Codeforces 1776H · Beppa and SwerChat](https://codeforces.com/problemset/problem/1776/H) | 1300 | match two orders from the back |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [CSES 1640 · Sum of Two Values](https://cses.fi/problemset/task/1640) | Sorting and Searching | 01.01 | sort `(value, index)`, opposite ends |
+| [CSES 1641 · Sum of Three Values](https://cses.fi/problemset/task/1641) | Sorting and Searching | 01.01 | fix one, two pointers on the rest |
+| [CSES 1084 · Apartments](https://cses.fi/problemset/task/1084) | Sorting and Searching | 01.01 | sort both lists, match greedily by pointers |
+| [LeetCode 15 · 3Sum](https://leetcode.com/problems/3sum/) | Medium | 01.01 | unique triplets |
+| [LeetCode 16 · 3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | 01.01 | track the closest sum |
+| [LeetCode 18 · 4Sum](https://leetcode.com/problems/4sum/) | Medium | 01.01 | two fixed, two pointers |
+| [Codeforces 1133C · Balanced Team](https://codeforces.com/problemset/problem/1133/C) | 1200 | 01.01 | sort, longest window with `max − min ≤ 5` |
+| [Codeforces 580B · Kefa and Company](https://codeforces.com/problemset/problem/580/B) | 1500 | 01.01 | sort, window with a running sum |
 
 ## 10. Exercises
 

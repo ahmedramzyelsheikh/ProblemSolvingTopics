@@ -142,20 +142,38 @@ Implemented: `lower_bound`, `upper_bound`, `first_true`, `last_true`, `bisect` (
 Tests compare against linear scans / `std::lower_bound`, search the full signed 64-bit range, check `isqrt(2⁶³ − 1)`,
 and check `factory_machines` against a brute-force simulation.
 
-## 9. Classic problems
+## 9. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [LeetCode 704 · Binary Search](https://leetcode.com/problems/binary-search/) | the basic template |
-| [LeetCode 34 · Find First and Last Position](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | lower and upper bound |
-| [LeetCode 69 · Sqrt(x)](https://leetcode.com/problems/sqrtx/) | last true, overflow |
-| [LeetCode 33 · Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | decide which half is sorted |
-| [LeetCode 875 · Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | binary search on the answer |
-| [LeetCode 1011 · Capacity To Ship Packages](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | minimise the maximum |
-| [CSES 1620 · Factory Machines](https://cses.fi/problemset/task/1620) | binary search on time |
-| [CSES 1085 · Array Division](https://cses.fi/problemset/task/1085) | minimise the maximum segment sum |
-| [Codeforces 1201C · Maximum Median](https://codeforces.com/problemset/problem/1201/C) | binary search on the median value |
-| [LeetCode 4 · Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | binary search on a partition, `O(log min(n, m))` |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one. Phase 0 skills (complexity estimates, 64-bit integers, fast I/O) and the standard library's arrays, strings and hash maps are assumed everywhere.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [LeetCode 704 · Binary Search](https://leetcode.com/problems/binary-search/) | Easy | the basic template |
+| [LeetCode 35 · Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | lower bound |
+| [LeetCode 34 · Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | lower and upper bound |
+| [LeetCode 69 · Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | last true, overflow in the predicate |
+| [LeetCode 33 · Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | decide which half is sorted |
+| [LeetCode 153 · Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | predicate `a[i] ≤ a[n−1]` |
+| [LeetCode 875 · Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | binary search on the answer |
+| [LeetCode 1011 · Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | minimise the maximum |
+| [CSES 1620 · Factory Machines](https://cses.fi/problemset/task/1620) | Sorting and Searching | binary search on time |
+| [CSES 1085 · Array Division](https://cses.fi/problemset/task/1085) | Sorting and Searching | minimise the largest segment sum |
+| [Codeforces 1613C · Poisoned Dagger](https://codeforces.com/problemset/problem/1613/C) | 1200 | binary search on `k`, 64-bit |
+| [Codeforces 165B · Burning Midnight Oil](https://codeforces.com/problemset/problem/165/B) | 1500 | binary search on the first value |
+| [Codeforces 670D2 · Magic Powder - 2](https://codeforces.com/problemset/problem/670/D2) | 1500 | binary search on the number of cookies |
+| [Codeforces 780B · The Meeting Place Cannot Be Changed](https://codeforces.com/problemset/problem/780/B) | 1600 | bisection on real time |
+| [LeetCode 4 · Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | binary search on a partition |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [LeetCode 2300 · Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Medium | 01.01 | sort once, binary search per query |
+| [Codeforces 1166C · A Tale of Two Lands](https://codeforces.com/problemset/problem/1166/C) | 1500 | 01.01 | sort absolute values, count with upper bound |
+| [Codeforces 2051D · Counting Pairs](https://codeforces.com/problemset/problem/2051/D) | 1200 | 01.01 | sort, count partners in a value range |
+| [Codeforces 1201C · Maximum Median](https://codeforces.com/problemset/problem/1201/C) | 1400 | 01.01 | sort, binary search on the median value |
 
 ## 10. Exercises
 

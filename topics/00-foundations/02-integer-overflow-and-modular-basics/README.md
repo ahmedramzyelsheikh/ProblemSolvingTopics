@@ -143,17 +143,29 @@ Helpers: `floor_div`, `ceil_div`, `midpoint`, `normalize_mod`, `add_mod`, `sub_m
 `mul_overflows`. Preconditions for the modular helpers: inputs in `[0, m)`, and `m < 4.6 · 10¹⁸` (Java's `mul_mod`:
 `m < 2⁶²`).
 
-## 8. Classic problems
+## 8. Practice problems
 
-| Problem | Focus |
-|---|---|
-| [Codeforces 1A · Theatre Square](https://codeforces.com/problemset/problem/1/A) | ceiling division, answer up to `10¹⁸` |
-| [CSES 1068 · Weird Algorithm](https://cses.fi/problemset/task/1068) | values grow beyond 32 bits |
-| [CSES 1072 · Two Knights](https://cses.fi/problemset/task/1072) | `k²(k²−1)/2` needs 64 bits |
-| [CSES 1617 · Bit Strings](https://cses.fi/problemset/task/1617) | `2ⁿ mod (10⁹ + 7)` |
-| [CSES 1618 · Trailing Zeros](https://cses.fi/problemset/task/1618) | counting without computing `n!` |
-| [LeetCode 7 · Reverse Integer](https://leetcode.com/problems/reverse-integer/) | detect 32-bit overflow before it happens |
-| [LeetCode 29 · Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | `INT_MIN / −1`, truncation toward zero |
+Solve in order. **Pure** problems need only this topic; **mix** problems also need the earlier topics named in the table — never a later one.
+
+### Pure
+
+| Problem | Level | Focus |
+|---|---|---|
+| [Codeforces 1A · Theatre Square](https://codeforces.com/problemset/problem/1/A) | 1000 | ceiling division, answer up to `10¹⁸` |
+| [CSES 1068 · Weird Algorithm](https://cses.fi/problemset/task/1068) | Introductory Problems | values grow beyond 32 bits |
+| [CSES 1617 · Bit Strings](https://cses.fi/problemset/task/1617) | Introductory Problems | `2ⁿ mod (10⁹ + 7)` with a loop |
+| [CSES 1618 · Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | count factors of 5 without computing `n!` |
+| [LeetCode 7 · Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | detect 32-bit overflow before it happens |
+| [LeetCode 29 · Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | Medium | `INT_MIN / −1`, truncation toward zero |
+
+### Mix (with earlier topics)
+
+| Problem | Level | Earlier topics | Focus |
+|---|---|---|---|
+| [CSES 1083 · Missing Number](https://cses.fi/problemset/task/1083) | Introductory Problems | 00.01 | `O(n)` formula with a 64-bit sum |
+| [CSES 1643 · Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Sorting and Searching | 00.01 | Kadane with sums up to `2 · 10¹⁴` |
+| [CSES 1094 · Increasing Array](https://cses.fi/problemset/task/1094) | Introductory Problems | 00.01 | one pass, 64-bit total |
+| [CSES 1072 · Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | 00.01 | closed formula for every `k`, 64-bit |
 
 ## 9. Exercises
 
