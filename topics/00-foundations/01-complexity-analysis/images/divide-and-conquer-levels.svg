@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="820" height="300" viewBox="0 0 820 300" role="img" aria-label="Divide and conquer recursion tree">
+<title>Divide and conquer recursion tree</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="820" height="300" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Divide and conquer: log n levels × O(n) work per level</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">max subarray on 8 elements: each level scans every element once (best suffix + best prefix)</text>
+<rect x="43" y="76" width="538" height="36" rx="6" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="312" y="95" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[0..7]</text>
+<text x="608" y="95" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">level 0: 1 × 8 = 8 work</text>
+<rect x="43" y="130" width="266" height="36" rx="6" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<text x="176" y="149" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[0..3]</text>
+<rect x="315" y="130" width="266" height="36" rx="6" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<text x="448" y="149" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[4..7]</text>
+<text x="608" y="149" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">level 1: 2 × 4 = 8 work</text>
+<rect x="43" y="184" width="130" height="36" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="108" y="203" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[0..1]</text>
+<rect x="179" y="184" width="130" height="36" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="244" y="203" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[2..3]</text>
+<rect x="315" y="184" width="130" height="36" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="380" y="203" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[4..5]</text>
+<rect x="451" y="184" width="130" height="36" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="516" y="203" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[6..7]</text>
+<text x="608" y="203" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">level 2: 4 × 2 = 8 work</text>
+<rect x="43" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="74" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[0]</text>
+<rect x="111" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="142" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[1]</text>
+<rect x="179" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="210" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[2]</text>
+<rect x="247" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="278" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[3]</text>
+<rect x="315" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="346" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[4]</text>
+<rect x="383" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[5]</text>
+<rect x="451" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="482" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[6]</text>
+<rect x="519" y="238" width="62" height="36" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="550" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">[7]</text>
+<text x="608" y="257" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">level 3: 8 × 1 = 8 work</text>
+<text x="24" y="288" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#8250df">T(n) = 2·T(n/2) + O(n)  ⇒  O(n log n)</text>
+</svg>
