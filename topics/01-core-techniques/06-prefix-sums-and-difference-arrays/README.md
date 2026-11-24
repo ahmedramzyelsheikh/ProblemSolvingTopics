@@ -152,11 +152,11 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [Codeforces 474B · Worms](https://codeforces.com/problemset/problem/474/B) | 1200 | 01.02 | prefix sums + lower bound per query |
-| [Codeforces 975C · Valhalla Siege](https://codeforces.com/problemset/problem/975/C) | 1400 | 01.02 | prefix sums + binary search over time |
-| [Codeforces 1933E · Turtle vs. Rabbit Race: Optimal Trainings](https://codeforces.com/problemset/problem/1933/E) | 1500 | 01.02, 01.03 | prefix sums + binary search + unimodal score |
-| [LeetCode 1248 · Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | Medium | 01.05 | prefix counts, or exactly-k windows |
-| [LeetCode 862 · Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | 01.05 | prefix sums + monotonic deque |
+| [Codeforces 474B · Worms](https://codeforces.com/problemset/problem/474/B) | 1200 | [01.02](../02-binary-search/README.md) | prefix sums + lower bound per query |
+| [Codeforces 975C · Valhalla Siege](https://codeforces.com/problemset/problem/975/C) | 1400 | [01.02](../02-binary-search/README.md) | prefix sums + binary search over time |
+| [Codeforces 1933E · Turtle vs. Rabbit Race: Optimal Trainings](https://codeforces.com/problemset/problem/1933/E) | 1500 | [01.02](../02-binary-search/README.md), [01.03](../03-ternary-search/README.md) | prefix sums + binary search + unimodal score |
+| [LeetCode 1248 · Count Number of Nice Subarrays](https://leetcode.com/problems/count-number-of-nice-subarrays/) | Medium | [01.05](../05-sliding-window/README.md) | prefix counts, or exactly-k windows |
+| [LeetCode 862 · Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/) | Hard | [01.05](../05-sliding-window/README.md) | prefix sums + monotonic deque |
 
 ## 11. Exercises
 

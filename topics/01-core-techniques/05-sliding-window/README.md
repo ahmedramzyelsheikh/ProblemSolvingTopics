@@ -143,8 +143,8 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [LeetCode 1838 · Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) | Medium | 01.01 | sort, window whose cost to equalise is ≤ k |
-| [LeetCode 2779 · Maximum Beauty of an Array After Applying Operation](https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/) | Medium | 01.01 | sort, longest window with `max − min ≤ 2k` |
+| [LeetCode 1838 · Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) | Medium | [01.01](../01-sorting/README.md) | sort, window whose cost to equalise is ≤ k |
+| [LeetCode 2779 · Maximum Beauty of an Array After Applying Operation](https://leetcode.com/problems/maximum-beauty-of-an-array-after-applying-operation/) | Medium | [01.01](../01-sorting/README.md) | sort, longest window with `max − min ≤ 2k` |
 
 ## 10. Exercises
 

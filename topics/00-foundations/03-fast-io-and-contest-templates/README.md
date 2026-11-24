@@ -113,8 +113,8 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [CSES 1071 · Number Spiral](https://cses.fi/problemset/task/1071) | Introductory Problems | 00.01, 00.02 | `10⁵` queries, `O(1)` formula each, 64-bit |
-| [CSES 1754 · Coin Piles](https://cses.fi/problemset/task/1754) | Introductory Problems | 00.01 | `10⁵` queries, `O(1)` condition each |
+| [CSES 1071 · Number Spiral](https://cses.fi/problemset/task/1071) | Introductory Problems | [00.01](../01-complexity-analysis/README.md), [00.02](../02-integer-overflow-and-modular-basics/README.md) | `10⁵` queries, `O(1)` formula each, 64-bit |
+| [CSES 1754 · Coin Piles](https://cses.fi/problemset/task/1754) | Introductory Problems | [00.01](../01-complexity-analysis/README.md) | `10⁵` queries, `O(1)` condition each |
 
 ## 9. Exercises
 

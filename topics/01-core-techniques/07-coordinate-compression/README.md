@@ -103,8 +103,8 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [Codeforces 1000C · Covered Points Count](https://codeforces.com/problemset/problem/1000/C) | 1700 | 01.06 | compress endpoints, difference array over ranks |
-| [LeetCode 732 · My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | Hard | 01.06 | compressed difference array of bookings |
+| [Codeforces 1000C · Covered Points Count](https://codeforces.com/problemset/problem/1000/C) | 1700 | [01.06](../06-prefix-sums-and-difference-arrays/README.md) | compress endpoints, difference array over ranks |
+| [LeetCode 732 · My Calendar III](https://leetcode.com/problems/my-calendar-iii/) | Hard | [01.06](../06-prefix-sums-and-difference-arrays/README.md) | compressed difference array of bookings |
 
 ## 9. Exercises
 

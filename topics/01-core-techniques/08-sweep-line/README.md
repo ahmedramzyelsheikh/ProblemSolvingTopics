@@ -118,9 +118,9 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [LeetCode 986 · Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | 01.04 | two sorted interval lists |
-| [LeetCode 1288 · Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/) | Medium | 01.01 | sort by start, then by end descending |
-| [LeetCode 2251 · Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | Hard | 01.01, 01.02 | sorted starts and ends + binary search per person |
+| [LeetCode 986 · Interval List Intersections](https://leetcode.com/problems/interval-list-intersections/) | Medium | [01.04](../04-two-pointers/README.md) | two sorted interval lists |
+| [LeetCode 1288 · Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/) | Medium | [01.01](../01-sorting/README.md) | sort by start, then by end descending |
+| [LeetCode 2251 · Number of Flowers in Full Bloom](https://leetcode.com/problems/number-of-flowers-in-full-bloom/) | Hard | [01.01](../01-sorting/README.md), [01.02](../02-binary-search/README.md) | sorted starts and ends + binary search per person |
 
 ## 9. Exercises
 

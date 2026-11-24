@@ -170,10 +170,10 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [LeetCode 2300 · Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Medium | 01.01 | sort once, binary search per query |
-| [Codeforces 1166C · A Tale of Two Lands](https://codeforces.com/problemset/problem/1166/C) | 1500 | 01.01 | sort absolute values, count with upper bound |
-| [Codeforces 2051D · Counting Pairs](https://codeforces.com/problemset/problem/2051/D) | 1200 | 01.01 | sort, count partners in a value range |
-| [Codeforces 1201C · Maximum Median](https://codeforces.com/problemset/problem/1201/C) | 1400 | 01.01 | sort, binary search on the median value |
+| [LeetCode 2300 · Successful Pairs of Spells and Potions](https://leetcode.com/problems/successful-pairs-of-spells-and-potions/) | Medium | [01.01](../01-sorting/README.md) | sort once, binary search per query |
+| [Codeforces 1166C · A Tale of Two Lands](https://codeforces.com/problemset/problem/1166/C) | 1500 | [01.01](../01-sorting/README.md) | sort absolute values, count with upper bound |
+| [Codeforces 2051D · Counting Pairs](https://codeforces.com/problemset/problem/2051/D) | 1200 | [01.01](../01-sorting/README.md) | sort, count partners in a value range |
+| [Codeforces 1201C · Maximum Median](https://codeforces.com/problemset/problem/1201/C) | 1400 | [01.01](../01-sorting/README.md) | sort, binary search on the median value |
 
 ## 10. Exercises
 

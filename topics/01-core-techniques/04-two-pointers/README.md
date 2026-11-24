@@ -129,14 +129,14 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [CSES 1640 · Sum of Two Values](https://cses.fi/problemset/task/1640) | Sorting and Searching | 01.01 | sort `(value, index)`, opposite ends |
-| [CSES 1641 · Sum of Three Values](https://cses.fi/problemset/task/1641) | Sorting and Searching | 01.01 | fix one, two pointers on the rest |
-| [CSES 1084 · Apartments](https://cses.fi/problemset/task/1084) | Sorting and Searching | 01.01 | sort both lists, match greedily by pointers |
-| [LeetCode 15 · 3Sum](https://leetcode.com/problems/3sum/) | Medium | 01.01 | unique triplets |
-| [LeetCode 16 · 3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | 01.01 | track the closest sum |
-| [LeetCode 18 · 4Sum](https://leetcode.com/problems/4sum/) | Medium | 01.01 | two fixed, two pointers |
-| [Codeforces 1133C · Balanced Team](https://codeforces.com/problemset/problem/1133/C) | 1200 | 01.01 | sort, longest window with `max − min ≤ 5` |
-| [Codeforces 580B · Kefa and Company](https://codeforces.com/problemset/problem/580/B) | 1500 | 01.01 | sort, window with a running sum |
+| [CSES 1640 · Sum of Two Values](https://cses.fi/problemset/task/1640) | Sorting and Searching | [01.01](../01-sorting/README.md) | sort `(value, index)`, opposite ends |
+| [CSES 1641 · Sum of Three Values](https://cses.fi/problemset/task/1641) | Sorting and Searching | [01.01](../01-sorting/README.md) | fix one, two pointers on the rest |
+| [CSES 1084 · Apartments](https://cses.fi/problemset/task/1084) | Sorting and Searching | [01.01](../01-sorting/README.md) | sort both lists, match greedily by pointers |
+| [LeetCode 15 · 3Sum](https://leetcode.com/problems/3sum/) | Medium | [01.01](../01-sorting/README.md) | unique triplets |
+| [LeetCode 16 · 3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | [01.01](../01-sorting/README.md) | track the closest sum |
+| [LeetCode 18 · 4Sum](https://leetcode.com/problems/4sum/) | Medium | [01.01](../01-sorting/README.md) | two fixed, two pointers |
+| [Codeforces 1133C · Balanced Team](https://codeforces.com/problemset/problem/1133/C) | 1200 | [01.01](../01-sorting/README.md) | sort, longest window with `max − min ≤ 5` |
+| [Codeforces 580B · Kefa and Company](https://codeforces.com/problemset/problem/580/B) | 1500 | [01.01](../01-sorting/README.md) | sort, window with a running sum |
 
 ## 10. Exercises
 

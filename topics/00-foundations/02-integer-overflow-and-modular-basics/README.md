@@ -162,10 +162,10 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [CSES 1083 · Missing Number](https://cses.fi/problemset/task/1083) | Introductory Problems | 00.01 | `O(n)` formula with a 64-bit sum |
-| [CSES 1643 · Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Sorting and Searching | 00.01 | Kadane with sums up to `2 · 10¹⁴` |
-| [CSES 1094 · Increasing Array](https://cses.fi/problemset/task/1094) | Introductory Problems | 00.01 | one pass, 64-bit total |
-| [CSES 1072 · Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | 00.01 | closed formula for every `k`, 64-bit |
+| [CSES 1083 · Missing Number](https://cses.fi/problemset/task/1083) | Introductory Problems | [00.01](../01-complexity-analysis/README.md) | `O(n)` formula with a 64-bit sum |
+| [CSES 1643 · Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | Sorting and Searching | [00.01](../01-complexity-analysis/README.md) | Kadane with sums up to `2 · 10¹⁴` |
+| [CSES 1094 · Increasing Array](https://cses.fi/problemset/task/1094) | Introductory Problems | [00.01](../01-complexity-analysis/README.md) | one pass, 64-bit total |
+| [CSES 1072 · Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | [00.01](../01-complexity-analysis/README.md) | closed formula for every `k`, 64-bit |
 
 ## 9. Exercises
 

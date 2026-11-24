@@ -115,11 +115,11 @@ Stress testing is a method, not an algorithm, so every exercise applies it to a 
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [CSES 1072 · Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | 00.02 | brute force: try every pair of squares for `k ≤ 8` |
-| [CSES 1071 · Number Spiral](https://cses.fi/problemset/task/1071) | Introductory Problems | 00.02, 00.03 | brute force: build the spiral for small `x, y` |
-| [CSES 1618 · Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | 00.02 | brute force: compute `n!` exactly for `n ≤ 20` |
-| [LeetCode 918 · Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | 00.01 | brute force: every circular subarray in `O(n²)` |
-| [LeetCode 7 · Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | 00.02 | brute force: reverse the decimal string, compare in 64 bits |
+| [CSES 1072 · Two Knights](https://cses.fi/problemset/task/1072) | Introductory Problems | [00.02](../02-integer-overflow-and-modular-basics/README.md) | brute force: try every pair of squares for `k ≤ 8` |
+| [CSES 1071 · Number Spiral](https://cses.fi/problemset/task/1071) | Introductory Problems | [00.02](../02-integer-overflow-and-modular-basics/README.md), [00.03](../03-fast-io-and-contest-templates/README.md) | brute force: build the spiral for small `x, y` |
+| [CSES 1618 · Trailing Zeros](https://cses.fi/problemset/task/1618) | Introductory Problems | [00.02](../02-integer-overflow-and-modular-basics/README.md) | brute force: compute `n!` exactly for `n ≤ 20` |
+| [LeetCode 918 · Maximum Sum Circular Subarray](https://leetcode.com/problems/maximum-sum-circular-subarray/) | Medium | [00.01](../01-complexity-analysis/README.md) | brute force: every circular subarray in `O(n²)` |
+| [LeetCode 7 · Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | [00.02](../02-integer-overflow-and-modular-basics/README.md) | brute force: reverse the decimal string, compare in 64 bits |
 
 ## 8. Exercises
 

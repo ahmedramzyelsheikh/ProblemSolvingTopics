@@ -126,9 +126,9 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
-| [LeetCode 1095 · Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/) | Hard | 01.02 | find the peak, then two binary searches |
-| [Codeforces 2009E · Klee's SUPER DUPER LARGE Array!!!](https://codeforces.com/problemset/problem/2009/E) | 1400 | 01.02 | unimodal difference, closed-form sums |
-| [Codeforces 578C · Weakness and Poorness](https://codeforces.com/problemset/problem/578/C) | 2000 | 00.01 | real ternary search with Kadane inside |
+| [LeetCode 1095 · Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/) | Hard | [01.02](../02-binary-search/README.md) | find the peak, then two binary searches |
+| [Codeforces 2009E · Klee's SUPER DUPER LARGE Array!!!](https://codeforces.com/problemset/problem/2009/E) | 1400 | [01.02](../02-binary-search/README.md) | unimodal difference, closed-form sums |
+| [Codeforces 578C · Weakness and Poorness](https://codeforces.com/problemset/problem/578/C) | 2000 | [00.01](../../00-foundations/01-complexity-analysis/README.md) | real ternary search with Kadane inside |
 
 ## 10. Exercises
 
