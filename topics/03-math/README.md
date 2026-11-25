@@ -15,9 +15,13 @@ Number theory, combinatorics, probability and linear algebra for counting and "m
 | 09 | [Multiplicative order and primitive roots](09-primitive-roots/README.md) | orders, existence and search of primitive roots, roots of unity for NTT |
 | 10 | [Inclusion–exclusion](10-inclusion-exclusion/README.md) | count "at least one / none of" properties; multiples, coprimes, derangements |
 | 11 | [The Möbius function and Möbius inversion](11-mobius-function/README.md) | count pairs and subsets with gcd 1 over divisors |
-
-Coming next in this phase: binomial coefficients and Lucas, Catalan and Stirling numbers, Burnside's lemma,
-probability and expected value, matrix exponentiation, Gaussian elimination and the XOR basis, FFT and NTT.
+| 12 | [Binomial coefficients and Lucas' theorem](12-binomial-coefficients-and-lucas/README.md) | `C(n, k)` by Pascal, factorial tables or Lucas; stars and bars, lattice paths |
+| 13 | [Catalan and Stirling numbers](13-catalan-and-stirling-numbers/README.md) | bracket sequences and trees, set partitions, permutations by cycles, Bell numbers |
+| 14 | [Burnside's lemma](14-burnside-lemma/README.md) | count necklaces, bracelets and grids up to rotation and reflection |
+| 15 | [Probability and expected value](15-probability-and-expected-value/README.md) | linearity of expectation, indicators, expected maxima, answers as `P · Q⁻¹ mod p` |
+| 16 | [Matrix exponentiation](16-matrix-exponentiation/README.md) | the `n`-th term of a linear recurrence and walk counts for `n = 10¹⁸` |
+| 17 | [Gaussian elimination and the XOR basis](17-gaussian-elimination-and-xor-basis/README.md) | solve systems over reals or modulo `p`, rank, maximum and counted subset XORs |
+| 18 | [FFT and NTT](18-fft-and-ntt/README.md) | convolutions in `O(n log n)`: pair sums, polynomial products, wildcard matching |
 
 Every topic ends with **pure** practice problems (this topic only) and **mix** problems that combine it with earlier
 topics — see [topic structure](../../docs/topic-structure.md#practice-problems).
