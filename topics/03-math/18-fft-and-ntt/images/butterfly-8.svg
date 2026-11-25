@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="FFT butterfly network">
+<title>FFT butterfly network</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="860" height="480" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Iterative FFT / NTT on 8 values: bit-reversed input, then log₂ 8 = 3 butterfly stages</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">stage s combines pairs 2^(s−1) apart: (u, v) → (u + w·v, u − w·v); total work n log n</text>
+<line x1="164" y1="110" x2="326" y2="110" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="110" x2="326" y2="154" stroke="#0969da" stroke-width="1.5"/>
+<line x1="164" y1="154" x2="326" y2="154" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="154" x2="326" y2="110" stroke="#0969da" stroke-width="1.5"/>
+<line x1="164" y1="198" x2="326" y2="198" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="198" x2="326" y2="242" stroke="#0969da" stroke-width="1.5"/>
+<line x1="164" y1="242" x2="326" y2="242" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="242" x2="326" y2="198" stroke="#0969da" stroke-width="1.5"/>
+<line x1="164" y1="286" x2="326" y2="286" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="286" x2="326" y2="330" stroke="#0969da" stroke-width="1.5"/>
+<line x1="164" y1="330" x2="326" y2="330" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="330" x2="326" y2="286" stroke="#0969da" stroke-width="1.5"/>
+<line x1="164" y1="374" x2="326" y2="374" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="374" x2="326" y2="418" stroke="#0969da" stroke-width="1.5"/>
+<line x1="164" y1="418" x2="326" y2="418" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="164" y1="418" x2="326" y2="374" stroke="#0969da" stroke-width="1.5"/>
+<text x="245" y="462" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">stage 1: pairs 1 apart</text>
+<line x1="354" y1="110" x2="516" y2="110" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="110" x2="516" y2="198" stroke="#bc4c00" stroke-width="1.5"/>
+<line x1="354" y1="154" x2="516" y2="154" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="154" x2="516" y2="242" stroke="#bc4c00" stroke-width="1.5"/>
+<line x1="354" y1="198" x2="516" y2="198" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="198" x2="516" y2="110" stroke="#bc4c00" stroke-width="1.5"/>
+<line x1="354" y1="242" x2="516" y2="242" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="242" x2="516" y2="154" stroke="#bc4c00" stroke-width="1.5"/>
+<line x1="354" y1="286" x2="516" y2="286" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="286" x2="516" y2="374" stroke="#bc4c00" stroke-width="1.5"/>
+<line x1="354" y1="330" x2="516" y2="330" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="330" x2="516" y2="418" stroke="#bc4c00" stroke-width="1.5"/>
+<line x1="354" y1="374" x2="516" y2="374" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="374" x2="516" y2="286" stroke="#bc4c00" stroke-width="1.5"/>
+<line x1="354" y1="418" x2="516" y2="418" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="354" y1="418" x2="516" y2="330" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="435" y="462" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">stage 2: pairs 2 apart</text>
+<line x1="544" y1="110" x2="706" y2="110" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="110" x2="706" y2="286" stroke="#8250df" stroke-width="1.5"/>
+<line x1="544" y1="154" x2="706" y2="154" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="154" x2="706" y2="330" stroke="#8250df" stroke-width="1.5"/>
+<line x1="544" y1="198" x2="706" y2="198" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="198" x2="706" y2="374" stroke="#8250df" stroke-width="1.5"/>
+<line x1="544" y1="242" x2="706" y2="242" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="242" x2="706" y2="418" stroke="#8250df" stroke-width="1.5"/>
+<line x1="544" y1="286" x2="706" y2="286" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="286" x2="706" y2="110" stroke="#8250df" stroke-width="1.5"/>
+<line x1="544" y1="330" x2="706" y2="330" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="330" x2="706" y2="154" stroke="#8250df" stroke-width="1.5"/>
+<line x1="544" y1="374" x2="706" y2="374" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="374" x2="706" y2="198" stroke="#8250df" stroke-width="1.5"/>
+<line x1="544" y1="418" x2="706" y2="418" stroke="#d0d7de" stroke-width="1.5"/>
+<line x1="544" y1="418" x2="706" y2="242" stroke="#8250df" stroke-width="1.5"/>
+<text x="625" y="462" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#8250df">stage 3: pairs 4 apart</text>
+<circle cx="150" cy="110" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="150" cy="154" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="150" cy="198" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="150" cy="242" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="150" cy="286" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="150" cy="330" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="150" cy="374" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="150" cy="418" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="110" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="154" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="198" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="242" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="286" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="330" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="374" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="340" cy="418" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="110" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="154" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="198" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="242" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="286" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="330" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="374" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="530" cy="418" r="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="720" cy="110" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="720" cy="154" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="720" cy="198" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="720" cy="242" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="720" cy="286" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="720" cy="330" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="720" cy="374" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<circle cx="720" cy="418" r="12" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="126" y="110" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a0</text>
+<text x="744" y="110" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^0)</text>
+<text x="126" y="154" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a4</text>
+<text x="744" y="154" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^1)</text>
+<text x="126" y="198" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a2</text>
+<text x="744" y="198" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^2)</text>
+<text x="126" y="242" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a6</text>
+<text x="744" y="242" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^3)</text>
+<text x="126" y="286" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a1</text>
+<text x="744" y="286" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^4)</text>
+<text x="126" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a5</text>
+<text x="744" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^5)</text>
+<text x="126" y="374" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a3</text>
+<text x="744" y="374" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^6)</text>
+<text x="126" y="418" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#1f2328">a7</text>
+<text x="744" y="418" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">A(ω^7)</text>
+<text x="126" y="82" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="end" dominant-baseline="middle" fill="#59636e">bit-reversed input</text>
+<text x="744" y="82" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">output</text>
+</svg>
