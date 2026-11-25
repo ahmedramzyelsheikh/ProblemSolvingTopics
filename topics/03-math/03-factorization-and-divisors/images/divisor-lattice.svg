@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="Divisor lattice of 36">
+<title>Divisor lattice of 36</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="360" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Divisors of 36 = 2² · 3²: choose an exponent for each prime</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">d(n) = (2 + 1)(2 + 1) = 9 divisors; σ(n) = (1 + 2 + 4)(1 + 3 + 9) = 91</text>
+<text x="180" y="78" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">2^0</text>
+<text x="110" y="130" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">3^0</text>
+<rect x="140" y="90" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="176" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="220" y="90" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="256" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="300" y="90" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="336" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<text x="260" y="78" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">2^1</text>
+<text x="110" y="210" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">3^1</text>
+<rect x="140" y="170" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="176" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="220" y="170" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="256" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="300" y="170" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="336" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">12</text>
+<text x="340" y="78" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">2^2</text>
+<text x="110" y="290" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#bc4c00">3^2</text>
+<rect x="140" y="250" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="176" y="286" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">9</text>
+<rect x="220" y="250" width="72" height="72" rx="8" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="256" y="286" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">18</text>
+<rect x="300" y="250" width="72" height="72" rx="8" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="336" y="286" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">36</text>
+<text x="420" y="110" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">every divisor is 2^a · 3^b</text>
+<text x="420" y="136" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">with 0 ≤ a ≤ 2 and 0 ≤ b ≤ 2</text>
+<text x="420" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<text x="420" y="188" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">count: multiply (eᵢ + 1)</text>
+<text x="420" y="214" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">sum: multiply (1 + p + … + p^eᵢ)</text>
+<text x="420" y="240" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<text x="420" y="266" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">n ≤ 10⁹ has at most 1344 divisors</text>
+</svg>
