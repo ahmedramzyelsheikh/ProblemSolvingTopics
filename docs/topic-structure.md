@@ -54,9 +54,12 @@ that topic. What counts as known everywhere:
   a hash map is fine from the start;
 - ordered sets, multisets and heaps count as their own topics and are not assumed before them.
 
-The `Level` column comes from the sites themselves: the Codeforces rating, the LeetCode difficulty, or the CSES section.
+The `Level` column comes from the sites themselves: the Codeforces rating, the LeetCode difficulty, the CSES section,
+or the Library Checker category. [Library Checker](https://judge.yosupo.jp/) is used for standard algorithmic tasks
+(64-bit factorisation, discrete logarithm, …) that contest sites rarely ask on their own.
 
 `node tools/problems/check.mjs` verifies every problem link in every topic: the CSES title (problem list page), the
-Codeforces name (`problemset.problems` API) and the LeetCode number, title and premium flag (GraphQL API). It fails on
+Codeforces name (`problemset.problems` API), the LeetCode number, title and premium flag (GraphQL API) and the
+Library Checker title (`info.toml` in its GitHub repository). It fails on
 any mismatch. `--fix` fills the `Level` column and `--tags` prints each problem's official tags for reviewing pure vs
 mix. It needs network access, so it runs locally, not in CI.

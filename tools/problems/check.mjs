@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const fix = process.argv.includes('--fix');
 const showTags = process.argv.includes('--tags');
-const rowPattern = /^\| \[(CSES|Codeforces|LeetCode) ([0-9A-Za-z]+) · ([^\]]+)\]\(([^)]+)\) \| ([^|]*) \|/;
+const rowPattern = /^\| \[(CSES|Codeforces|LeetCode|Library Checker) ([0-9A-Za-z_]+) · ([^\]]+)\]\(([^)]+)\) \| ([^|]*) \|/;
 
 function readmes(directory) {
   const found = [];
@@ -72,8 +72,28 @@ async function loadLeetCode(slug) {
   throw new Error(`LeetCode request failed for ${slug}`);
 }
 
+async function loadLibraryChecker() {
+  const repository = 'https://raw.githubusercontent.com/yosupo06/library-checker-problems/master';
+  const tree = await (await fetch('https://api.github.com/repos/yosupo06/library-checker-problems/git/trees/master?recursive=1', {
+    headers: { 'User-Agent': 'problem-link-checker' },
+  })).json();
+  const folders = new Map();
+  for (const entry of tree.tree ?? []) {
+    const match = entry.path.match(/^([^/]+)\/([^/]+)\/info\.toml$/);
+    if (match) folders.set(match[2], match[1]);
+  }
+  return async (name) => {
+    const category = folders.get(name);
+    if (!category) return null;
+    const info = await (await fetch(`${repository}/${category}/${name}/info.toml`)).text();
+    const title = info.match(/^title\s*=\s*['"](.+)['"]/m)?.[1];
+    return title ? { title, level: category, tags: [] } : null;
+  };
+}
+
 const cses = await loadCses();
 const codeforces = await loadCodeforces();
+const libraryChecker = await loadLibraryChecker();
 const leetcode = new Map();
 const errors = [];
 let checked = 0;
@@ -96,6 +116,9 @@ for (const file of readmes(join(root, 'topics')).sort()) {
       if (!parts || url !== `https://codeforces.com/problemset/problem/${parts[1]}/${parts[2]}`) {
         errors.push(`${where} Codeforces ${id}: url ${url}`);
       }
+    } else if (site === 'Library Checker') {
+      if (url !== `https://judge.yosupo.jp/problem/${id}`) errors.push(`${where} Library Checker ${id}: url ${url}`);
+      meta = await libraryChecker(id);
     } else {
       const slug = url.match(/^https:\/\/leetcode\.com\/problems\/([a-z0-9-]+)\/$/)?.[1];
       if (!slug) {
