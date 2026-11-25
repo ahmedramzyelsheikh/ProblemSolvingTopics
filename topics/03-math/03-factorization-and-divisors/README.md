@@ -126,6 +126,7 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 | [Codeforces 1165D · Almost All Divisors](https://codeforces.com/problemset/problem/1165/D) | 1600 | [01.01](../../01-core-techniques/01-sorting/README.md) | sort, guess `n = min · max`, verify the divisor list |
 | [LeetCode 2183 · Count Array Pairs Divisible by K](https://leetcode.com/problems/count-array-pairs-divisible-by-k/) | Hard | [03.01](../01-gcd-and-extended-euclid/README.md) | group by `gcd(a, k)` over divisors of `k` |
 | [Codeforces 1366D · Two Divisors](https://codeforces.com/problemset/problem/1366/D) | 2000 | [03.01](../01-gcd-and-extended-euclid/README.md), [03.02](../02-primes-and-sieves/README.md) | spf: `p^e` and the rest are coprime divisors |
+| [Codeforces 27E · Number With The Given Amount Of Divisors](https://codeforces.com/problemset/problem/27/E) | 2000 | [01.11](../../01-core-techniques/11-recursion-and-backtracking/README.md) | assign decreasing exponents to the smallest primes |
 
 ## 10. Exercises
 
