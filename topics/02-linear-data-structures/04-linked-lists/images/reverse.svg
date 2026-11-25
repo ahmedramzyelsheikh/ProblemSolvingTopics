@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="780" height="420" viewBox="0 0 780 420" role="img" aria-label="Reversing a linked list">
+<title>Reversing a linked list</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="780" height="420" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Reversing a singly linked list in place</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">three pointers: prev, cur, next; each step flips one arrow (red) and moves forward</text>
+<rect x="140" y="80" width="54" height="32" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="167" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="234" y="80" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="261" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="328" y="80" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="355" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="422" y="80" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="449" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<line x1="194" y1="92" x2="232" y2="92" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<line x1="288" y1="92" x2="326" y2="92" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<line x1="382" y1="92" x2="420" y2="92" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<text x="449" y="128" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<text x="24" y="97" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">start</text>
+<text x="530" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">prev = null, cur = 1</text>
+<rect x="140" y="146" width="54" height="32" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="167" y="163" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="234" y="146" width="54" height="32" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="261" y="163" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="328" y="146" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="355" y="163" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="422" y="146" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="449" y="163" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<text x="167" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<line x1="288" y1="158" x2="326" y2="158" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<line x1="382" y1="158" x2="420" y2="158" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<text x="449" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<text x="24" y="163" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">step 1</text>
+<text x="530" y="163" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">prev = 1, cur = 2</text>
+<rect x="140" y="212" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="167" y="229" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="234" y="212" width="54" height="32" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="261" y="229" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="328" y="212" width="54" height="32" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="355" y="229" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="422" y="212" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="449" y="229" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<text x="167" y="260" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<line x1="234" y1="234" x2="196" y2="234" stroke="#cf222e" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+<line x1="382" y1="224" x2="420" y2="224" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<text x="449" y="260" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<text x="24" y="229" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">step 2</text>
+<text x="530" y="229" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">prev = 2, cur = 3</text>
+<rect x="140" y="278" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="167" y="295" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="234" y="278" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="261" y="295" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="328" y="278" width="54" height="32" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="355" y="295" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="422" y="278" width="54" height="32" rx="6" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="449" y="295" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<text x="167" y="326" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<line x1="234" y1="300" x2="196" y2="300" stroke="#cf222e" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+<line x1="328" y1="300" x2="290" y2="300" stroke="#cf222e" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+<text x="449" y="326" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<text x="24" y="295" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">step 3</text>
+<text x="530" y="295" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">prev = 3, cur = 4</text>
+<rect x="140" y="344" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="167" y="361" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="234" y="344" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="261" y="361" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="328" y="344" width="54" height="32" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="355" y="361" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="422" y="344" width="54" height="32" rx="6" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="449" y="361" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<text x="167" y="392" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">null</text>
+<line x1="234" y1="366" x2="196" y2="366" stroke="#cf222e" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+<line x1="328" y1="366" x2="290" y2="366" stroke="#cf222e" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+<line x1="422" y1="366" x2="384" y2="366" stroke="#cf222e" stroke-width="1.5" marker-end="url(#arrow-red)"/>
+<text x="24" y="361" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">done</text>
+<text x="530" y="361" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">cur = null → return prev (4)</text>
+</svg>
