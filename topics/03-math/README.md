@@ -10,9 +10,13 @@ Number theory, combinatorics, probability and linear algebra for counting and "m
 | 04 | [Binary exponentiation and modular inverses](04-binary-exponentiation-and-modular-inverse/README.md) | `aᵇ mod m` in `O(log b)`, Fermat and Euclid inverses, the `O(n)` inverse table |
 | 05 | [Euler's totient function](05-euler-totient/README.md) | φ by formula and sieve, Euler's theorem, gcd sums |
 | 06 | [The Chinese remainder theorem](06-chinese-remainder-theorem/README.md) | merge congruences with any moduli, detect inconsistent systems |
+| 07 | [Miller–Rabin and Pollard's rho](07-miller-rabin-and-pollard-rho/README.md) | deterministic primality and factorisation for every 64-bit number |
+| 08 | [Discrete logarithm](08-discrete-logarithm/README.md) | solve `aˣ ≡ b (mod m)` in `O(√m)` with baby-step giant-step, any modulus |
+| 09 | [Multiplicative order and primitive roots](09-primitive-roots/README.md) | orders, existence and search of primitive roots, roots of unity for NTT |
+| 10 | [Inclusion–exclusion](10-inclusion-exclusion/README.md) | count "at least one / none of" properties; multiples, coprimes, derangements |
+| 11 | [The Möbius function and Möbius inversion](11-mobius-function/README.md) | count pairs and subsets with gcd 1 over divisors |
 
-Coming next in this phase: Miller–Rabin and Pollard's rho, discrete logarithm (baby-step giant-step), primitive roots,
-Möbius function and inclusion–exclusion, binomial coefficients and Lucas, Catalan and Stirling numbers, Burnside's lemma,
+Coming next in this phase: binomial coefficients and Lucas, Catalan and Stirling numbers, Burnside's lemma,
 probability and expected value, matrix exponentiation, Gaussian elimination and the XOR basis, FFT and NTT.
 
 Every topic ends with **pure** practice problems (this topic only) and **mix** problems that combine it with earlier
