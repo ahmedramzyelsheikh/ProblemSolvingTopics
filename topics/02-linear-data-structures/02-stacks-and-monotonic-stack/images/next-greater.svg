@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="728" height="448" viewBox="0 0 728 448" role="img" aria-label="Next greater element with a monotonic stack">
+<title>Next greater element with a monotonic stack</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="728" height="448" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Next greater element with a monotonic stack</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">the stack holds indices whose answer is still unknown; their values are non-increasing</text>
+<text x="146" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">0</text>
+<text x="190" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">1</text>
+<text x="234" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">2</text>
+<text x="278" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">3</text>
+<text x="322" y="84" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">4</text>
+<text x="24" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">i = 0 (2)</text>
+<rect x="124" y="98" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="146" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="168" y="98" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="190" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="212" y="98" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="256" y="98" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="278" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="300" y="98" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="322" y="117" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<text x="368" y="108" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">nothing smaller on the stack</text>
+<text x="368" y="124" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">stack (indices) = [0]</text>
+<text x="24" y="166" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">i = 1 (1)</text>
+<rect x="124" y="148" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="146" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="168" y="148" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="190" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="212" y="148" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="256" y="148" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="278" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="300" y="148" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="322" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<text x="368" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">nothing smaller on the stack</text>
+<text x="368" y="174" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">stack (indices) = [0, 1]</text>
+<text x="24" y="216" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">i = 2 (2)</text>
+<rect x="124" y="198" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="146" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="168" y="198" width="44" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="190" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="212" y="198" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="234" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="256" y="198" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="278" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="300" y="198" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="322" y="217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<text x="368" y="208" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">pop 1@1 → answer 2</text>
+<text x="368" y="224" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">stack (indices) = [0, 2]</text>
+<text x="24" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">i = 3 (4)</text>
+<rect x="124" y="248" width="44" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="146" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="168" y="248" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="190" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="212" y="248" width="44" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="256" y="248" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="278" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="300" y="248" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="322" y="267" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<text x="368" y="258" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">pop 2@2, 2@0 → answer 3</text>
+<text x="368" y="274" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">stack (indices) = [3]</text>
+<text x="24" y="316" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">i = 4 (3)</text>
+<rect x="124" y="298" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="146" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="168" y="298" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="190" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="212" y="298" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="256" y="298" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="278" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="300" y="298" width="44" height="36" rx="0" fill="#ffffff" stroke="#8250df" stroke-width="2.5"/>
+<text x="322" y="317" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<text x="368" y="308" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">nothing smaller on the stack</text>
+<text x="368" y="324" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">stack (indices) = [3, 4]</text>
+<text x="24" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">result</text>
+<rect x="124" y="348" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="146" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="168" y="348" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="190" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="212" y="348" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="256" y="348" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="278" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">-1</text>
+<rect x="300" y="348" width="44" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="322" y="367" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">-1</text>
+<text x="368" y="366" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">indices left on the stack keep −1</text>
+<rect x="24" y="414" width="16" height="16" rx="3" fill="#ffffff" stroke="#8250df" stroke-width="2"/>
+<text x="46" y="422" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">on the stack</text>
+<rect x="137.2" y="414" width="16" height="16" rx="3" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="159.2" y="422" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">answered now</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="760" height="330" viewBox="0 0 760 330" role="img" aria-label="Largest rectangle in a histogram">
+<title>Largest rectangle in a histogram</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="330" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Largest rectangle in a histogram</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">when a bar is popped, the stack tells how far it extends left; the current index tells how far right</text>
+<rect x="60" y="232" width="56" height="48" rx="0" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<text x="88" y="294" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="120" y="256" width="56" height="24" rx="0" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<text x="148" y="294" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="180" y="160" width="56" height="120" rx="0" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<text x="208" y="294" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<rect x="240" y="136" width="56" height="144" rx="0" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<text x="268" y="294" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="300" y="232" width="56" height="48" rx="0" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<text x="328" y="294" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="360" y="208" width="56" height="72" rx="0" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+<text x="388" y="294" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="180" y="160" width="116" height="120" rx="0" fill="none" stroke="#1a7f37" stroke-width="3"/>
+<line x1="50" y1="280" x2="430" y2="280" stroke="#1f2328" stroke-width="1.5"/>
+<text x="460" y="110" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">pop 6 at i = 4: width 1 → 6</text>
+<text x="460" y="138" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">pop 5 at i = 4: width 2 → 10 (best)</text>
+<text x="460" y="166" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">pop 3 at i = 6: width 1 → 3</text>
+<text x="460" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">pop 2 at i = 6: width 4 → 8</text>
+<text x="460" y="222" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">pop 1 at i = 6: width 6 → 6</text>
+<text x="460" y="260" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">answer: height 5 × width 2 = 10</text>
+</svg>
