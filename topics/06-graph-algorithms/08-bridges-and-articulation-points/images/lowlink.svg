@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="860" height="360" viewBox="0 0 860 360" role="img" aria-label="Bridges and articulation points">
+<title>Bridges and articulation points</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="860" height="360" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Bridges and articulation points from tin and low</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">low[v] = smallest tin reachable from v’s subtree with one back edge; tree edge p–v is a bridge iff low[v] &gt; tin[p]</text>
+<line x1="97.27557801796867" y1="120.07742051048172" x2="182.72442198203134" y2="169.92257948951828" stroke="#59636e" stroke-width="1.6"/>
+<line x1="183.3589941132431" y1="191.0940039245046" x2="96.64100588675687" y2="248.9059960754954" stroke="#59636e" stroke-width="1.6"/>
+<line x1="80" y1="240" x2="80" y2="130" stroke="#59636e" stroke-width="1.6"/>
+<line x1="220" y1="180" x2="320" y2="180" stroke="#cf222e" stroke-width="3"/>
+<line x1="357.6094219984435" y1="170.51800353929966" x2="452.3905780015565" y2="119.48199646070034" stroke="#59636e" stroke-width="1.6"/>
+<line x1="470" y1="130" x2="470" y2="240" stroke="#59636e" stroke-width="1.6"/>
+<line x1="452.9668336659091" y1="249.51805148671332" x2="357.0331663340909" y2="190.48194851328668" stroke="#59636e" stroke-width="1.6"/>
+<line x1="490" y1="260" x2="590" y2="260" stroke="#cf222e" stroke-width="3"/>
+<circle cx="80" cy="110" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="80" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="32.800000000000004" y="135" width="94.39999999999999" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="80" y="143" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">tin 0 · low 0</text>
+<circle cx="200" cy="180" r="20" fill="#fff8c5" stroke="#bc4c00" stroke-width="2.8"/>
+<text x="200" y="181" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="152.8" y="205" width="94.39999999999999" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="200" y="213" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">tin 1 · low 0</text>
+<circle cx="80" cy="260" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="80" y="261" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="32.800000000000004" y="285" width="94.39999999999999" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="80" y="293" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">tin 2 · low 0</text>
+<circle cx="340" cy="180" r="20" fill="#fff8c5" stroke="#bc4c00" stroke-width="2.8"/>
+<text x="340" y="181" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="292.8" y="205" width="94.39999999999999" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="340" y="213" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">tin 3 · low 3</text>
+<circle cx="470" cy="110" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="470" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="422.8" y="135" width="94.39999999999999" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="470" y="143" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">tin 4 · low 3</text>
+<circle cx="470" cy="260" r="20" fill="#fff8c5" stroke="#bc4c00" stroke-width="2.8"/>
+<text x="470" y="261" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<rect x="422.8" y="285" width="94.39999999999999" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="470" y="293" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">tin 5 · low 3</text>
+<circle cx="610" cy="260" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="610" y="261" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="562.8" y="285" width="94.39999999999999" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="610" y="293" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">tin 6 · low 6</text>
+<text x="680" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#cf222e">bridges (red):</text>
+<text x="680" y="134" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#cf222e">5 – 6</text>
+<text x="680" y="156" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#cf222e">1 – 3</text>
+<text x="680" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">articulation points:</text>
+<text x="680" y="224" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">1, 3, 5</text>
+<text x="680" y="260" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">non-root p is a cut</text>
+<text x="680" y="278" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">iff some child has</text>
+<text x="680" y="296" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">low[child] ≥ tin[p]</text>
+</svg>
