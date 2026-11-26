@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="820" height="380" viewBox="0 0 820 380" role="img" aria-label="Euler path">
+<title>Euler path</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="820" height="380" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Euler path by Hierholzer's algorithm</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">exactly two odd-degree vertices (2 and 4) → the path starts at one and ends at the other; labels give the order of the edges</text>
+<line x1="243.7253305758653" y1="188.37523612561807" x2="136.2746694241347" y2="111.62476387438193" stroke="#0969da" stroke-width="2"/>
+<rect x="186.97485832462917" y="131.2351983455192" width="20" height="18" rx="9" fill="#ffffff" stroke="#0969da" stroke-width="1"/>
+<text x="196.97485832462917" y="141.2351983455192" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<line x1="120" y1="120" x2="120" y2="280" stroke="#0969da" stroke-width="2"/>
+<rect x="98" y="191" width="20" height="18" rx="9" fill="#ffffff" stroke="#0969da" stroke-width="1"/>
+<text x="108" y="201" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<line x1="136.2746694241347" y1="288.3752361256181" x2="243.7253305758653" y2="211.62476387438193" stroke="#0969da" stroke-width="2"/>
+<rect x="186.97485832462917" y="250.76480165448083" width="20" height="18" rx="9" fill="#ffffff" stroke="#0969da" stroke-width="1"/>
+<text x="196.97485832462917" y="260.76480165448083" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<line x1="276.2746694241347" y1="188.37523612561807" x2="383.7253305758653" y2="111.62476387438193" stroke="#0969da" stroke-width="2"/>
+<rect x="326.97485832462917" y="150.7648016544808" width="20" height="18" rx="9" fill="#ffffff" stroke="#0969da" stroke-width="1"/>
+<text x="336.97485832462917" y="160.7648016544808" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<line x1="400" y1="120" x2="400" y2="280" stroke="#0969da" stroke-width="2"/>
+<rect x="378" y="191" width="20" height="18" rx="9" fill="#ffffff" stroke="#0969da" stroke-width="1"/>
+<text x="388" y="201" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<line x1="383.7253305758653" y1="288.3752361256181" x2="276.2746694241347" y2="211.62476387438193" stroke="#0969da" stroke-width="2"/>
+<rect x="326.97485832462917" y="231.2351983455192" width="20" height="18" rx="9" fill="#ffffff" stroke="#0969da" stroke-width="1"/>
+<text x="336.97485832462917" y="241.2351983455192" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<line x1="140" y1="300" x2="380" y2="300" stroke="#0969da" stroke-width="2"/>
+<rect x="250" y="303" width="20" height="18" rx="9" fill="#ffffff" stroke="#0969da" stroke-width="1"/>
+<text x="260" y="313" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<circle cx="260" cy="200" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="260" y="201" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="240" y="225" width="40" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="260" y="233" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">deg 4</text>
+<circle cx="120" cy="100" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="120" y="101" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="100" y="125" width="40" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="120" y="133" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">deg 2</text>
+<circle cx="120" cy="300" r="20" fill="#fff8c5" stroke="#59636e" stroke-width="1.5"/>
+<text x="120" y="301" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="100" y="325" width="40" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="120" y="333" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">deg 3</text>
+<circle cx="400" cy="100" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="400" y="101" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="380" y="125" width="40" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="400" y="133" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">deg 2</text>
+<circle cx="400" cy="300" r="20" fill="#fff8c5" stroke="#59636e" stroke-width="1.5"/>
+<text x="400" y="301" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="380" y="325" width="40" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="400" y="333" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">deg 3</text>
+<text x="500" y="120" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">path:</text>
+<text x="500" y="146" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">2 → 1 → 0 → 2 → 4 → 3 → 0 → 4</text>
+<text x="500" y="190" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">walk unused edges from the start;</text>
+<text x="500" y="212" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">when stuck, pop the vertex to the</text>
+<text x="500" y="234" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">answer; the answer comes out</text>
+<text x="500" y="256" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">reversed and splices every detour</text>
+<text x="500" y="278" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">(sub-cycle) into the main walk</text>
+</svg>
