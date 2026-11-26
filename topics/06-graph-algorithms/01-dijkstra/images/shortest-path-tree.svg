@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="640" height="380" viewBox="0 0 640 380" role="img" aria-label="Dijkstra shortest-path tree">
+<title>Dijkstra shortest-path tree</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="380" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Dijkstra from 0: final distances and the shortest-path tree</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">green edges are parent pointers; 0 → 1 (weight 4) loses to 0 → 2 → 1 (1 + 2 = 3)</text>
+<line x1="97.43151074249099" y1="190.1947752073488" x2="219.95376264613537" y2="121.27600851154885" stroke="#59636e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="157.3831348755907" y="156.4589064454946" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="165.8831348755907" y="166.4589064454946" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<line x1="97.43151074249099" y1="209.8052247926512" x2="219.95376264613537" y2="278.72399148845113" stroke="#1a7f37" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="145.6168651244093" y="246.4589064454946" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="154.1168651244093" y="256.45890644549456" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<line x1="240" y1="270" x2="240" y2="133" stroke="#1a7f37" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="243.5" y="191" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="252" y="201" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<line x1="259.0895995607006" y1="115.96549986271893" x2="378.0469605051943" y2="153.13967515787323" stroke="#1a7f37" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="307.9207000823686" y="137.45375973642035" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="316.4207000823686" y="147.45375973642035" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<line x1="255.52228000232532" y1="277.3881474981107" x2="382.14937799732587" y2="174.5036303771727" stroke="#59636e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="319.0671115011336" y="225.3133680013952" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="327.5671115011336" y="235.3133680013952" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<line x1="416.2746694241347" y1="171.62476387438193" x2="521.2841301622451" y2="246.63152154446078" stroke="#1a7f37" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="454.52514167537083" y="210.7648016544808" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="463.02514167537083" y="220.7648016544808" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<line x1="259.9007438041998" y1="288.00992561958003" x2="517.1141446251703" y2="262.28858553748296" stroke="#59636e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="382.69404462825196" y="277.9404462825199" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="391.19404462825196" y="287.9404462825199" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">9</text>
+<circle cx="80" cy="200" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="80" y="201" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="66.8" y="225" width="26.4" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="80" y="233" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">d=0</text>
+<circle cx="240" cy="110" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="240" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="226.8" y="135" width="26.4" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="240" y="143" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">d=3</text>
+<circle cx="240" cy="290" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="240" y="291" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="226.8" y="315" width="26.4" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="240" y="323" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">d=1</text>
+<circle cx="400" cy="160" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="400" y="161" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="386.8" y="185" width="26.4" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="400" y="193" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">d=4</text>
+<circle cx="540" cy="260" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="540" y="261" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="526.8" y="285" width="26.4" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="540" y="293" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#0969da">d=7</text>
+</svg>
