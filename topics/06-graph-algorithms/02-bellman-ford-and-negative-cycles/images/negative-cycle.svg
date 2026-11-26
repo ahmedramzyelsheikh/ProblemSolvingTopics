@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="790" height="380" viewBox="0 0 790 380" role="img" aria-label="Negative cycle">
+<title>Negative cycle</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="790" height="380" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">A negative cycle makes some distances −∞</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">cycle 1 → 2 → 3 → 1 has weight 1 − 4 + 1 = −2; anything reachable from it can be made arbitrarily small</text>
+<line x1="120" y1="180" x2="217" y2="180" stroke="#59636e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="161.5" y="183" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="170" y="193" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<line x1="257.3648628424892" y1="170.07722123286334" x2="360.0304077311374" y2="111.41119558220718" stroke="#cf222e" stroke-width="2.6" marker-end="url(#arrow-red)"/>
+<rect x="307.45366726028203" y="141.4189177054935" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="315.95366726028203" y="151.4189177054935" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<line x1="380" y1="120" x2="380" y2="237" stroke="#cf222e" stroke-width="2.6" marker-end="url(#arrow-red)"/>
+<rect x="355" y="171" width="26" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="368" y="181" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">-4</text>
+<line x1="362.6351371575108" y1="250.07722123286334" x2="259.9695922688626" y2="191.41119558220717" stroke="#cf222e" stroke-width="2.6" marker-end="url(#arrow-red)"/>
+<rect x="307.45366726028203" y="200.5810822945065" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="315.95366726028203" y="210.5810822945065" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<line x1="400" y1="260" x2="537" y2="260" stroke="#59636e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="461.5" y="263" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="470" y="273" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<line x1="100" y1="100" x2="100" y2="157" stroke="#59636e" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="79.5" y="121" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="88" y="131" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<circle cx="100" cy="180" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="100" y="181" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="86.8" y="205" width="26.4" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="100" y="213" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">d=0</text>
+<circle cx="240" cy="180" r="20" fill="#ffebe9" stroke="#59636e" stroke-width="1.5"/>
+<text x="240" y="181" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="230.2" y="205" width="19.6" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="240" y="213" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">−∞</text>
+<circle cx="380" cy="100" r="20" fill="#ffebe9" stroke="#59636e" stroke-width="1.5"/>
+<text x="380" y="101" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="370.2" y="125" width="19.6" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="380" y="133" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">−∞</text>
+<circle cx="380" cy="260" r="20" fill="#ffebe9" stroke="#59636e" stroke-width="1.5"/>
+<text x="380" y="261" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="370.2" y="285" width="19.6" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="380" y="293" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">−∞</text>
+<circle cx="560" cy="260" r="20" fill="#ffebe9" stroke="#59636e" stroke-width="1.5"/>
+<text x="560" y="261" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="550.2" y="285" width="19.6" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="560" y="293" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">−∞</text>
+<circle cx="100" cy="80" r="20" fill="#f6f8fa" stroke="#59636e" stroke-width="1.5"/>
+<text x="100" y="81" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<rect x="59.6" y="105" width="80.8" height="16" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="100" y="113" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#cf222e">unreachable</text>
+<text x="24" y="356" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#cf222e">round n still relaxes an edge into the cycle → mark it, then spread −∞ along every outgoing edge</text>
+</svg>
