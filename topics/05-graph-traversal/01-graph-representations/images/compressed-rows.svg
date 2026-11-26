@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="820" height="262" viewBox="0 0 820 262" role="img" aria-label="Compressed sparse rows">
+<title>Compressed sparse rows</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="820" height="262" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Compressed sparse rows: every adjacency list in one array</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">neighbours of u are target[start[u] .. start[u+1]); two counting passes build it, with no per-vertex vectors</text>
+<text x="24" y="110" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">start</text>
+<rect x="110" y="92" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="136" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="162" y="92" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="188" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="214" y="92" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="240" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="266" y="92" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="292" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="318" y="92" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="344" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="370" y="92" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="396" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<text x="136" y="82" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">0</text>
+<text x="188" y="82" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">1</text>
+<text x="240" y="82" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">2</text>
+<text x="292" y="82" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">3</text>
+<text x="344" y="82" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">4</text>
+<text x="396" y="82" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">5</text>
+<text x="24" y="190" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">target</text>
+<rect x="110" y="172" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="136" y="191" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="162" y="172" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="188" y="191" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="214" y="172" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="240" y="191" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="266" y="172" width="52" height="36" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="292" y="191" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="318" y="172" width="52" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="344" y="191" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="370" y="172" width="52" height="36" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="396" y="191" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="15" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<text x="136" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">0</text>
+<text x="188" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">1</text>
+<text x="240" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">2</text>
+<text x="292" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">3</text>
+<text x="344" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">4</text>
+<text x="396" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">5</text>
+<line x1="292" y1="128" x2="328" y2="172" stroke="#1a7f37" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="344" y1="128" x2="426" y2="172" stroke="#1a7f37" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<text x="110" y="236" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">neighbours of 3 = target[4 .. 6) = [1, 4]</text>
+</svg>
