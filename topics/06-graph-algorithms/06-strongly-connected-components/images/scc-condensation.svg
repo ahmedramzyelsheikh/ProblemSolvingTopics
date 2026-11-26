@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="860" height="400" viewBox="0 0 860 400" role="img" aria-label="Strongly connected components">
+<title>Strongly connected components</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="860" height="400" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Strongly connected components and the condensation DAG</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">inside a component every vertex reaches every other; contracting the components always leaves a DAG</text>
+<line x1="89.29527642475465" y1="144.73765188415783" x2="157.81043211153215" y2="126.0517003332185" stroke="#0969da" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<line x1="175.50280986602482" y1="139.48782391389238" x2="155.17176865407146" y2="227.58900249902374" stroke="#0969da" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<line x1="137.50609904891152" y1="234.38262381113938" x2="84.36798609375175" y2="167.9599826171897" stroke="#0969da" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<line x1="199.94108971003163" y1="121.53392997769474" x2="287.0677468334636" y2="128.23598052565106" stroke="#cf222e" stroke-width="2" marker-end="url(#arrow-red)"/>
+<line x1="329.05851560026525" y1="123.93592685446106" x2="398.082707059695" y2="101.97368411736979" stroke="#1a7f37" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="420" y1="115" x2="420" y2="177" stroke="#1a7f37" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="403.1267702453579" y1="189.2624901561368" x2="329.4042142178385" y2="142.34813632044268" stroke="#1a7f37" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="167.88854381999832" y1="258.94427190999915" x2="269.42817460700195" y2="309.71408730350095" stroke="#cf222e" stroke-width="2" marker-end="url(#arrow-red)"/>
+<line x1="309.52169169668724" y1="327.4096931987426" x2="406.63096760396564" y2="334.3460700492625" stroke="#bc4c00" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="410.47830830331276" y1="322.5903068012574" x2="313.36903239603436" y2="315.6539299507375" stroke="#bc4c00" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="421.53392997769475" y1="219.94108971003163" x2="428.23598052565103" y2="307.0677468334636" stroke="#cf222e" stroke-width="2" marker-end="url(#arrow-red)"/>
+<circle cx="70" cy="150" r="20" fill="#ddf4ff" stroke="#59636e" stroke-width="1.5"/>
+<text x="70" y="151" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<circle cx="180" cy="120" r="20" fill="#ddf4ff" stroke="#59636e" stroke-width="1.5"/>
+<text x="180" y="121" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<circle cx="150" cy="250" r="20" fill="#ddf4ff" stroke="#59636e" stroke-width="1.5"/>
+<text x="150" y="251" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<circle cx="310" cy="130" r="20" fill="#dafbe1" stroke="#59636e" stroke-width="1.5"/>
+<text x="310" y="131" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<circle cx="420" cy="95" r="20" fill="#dafbe1" stroke="#59636e" stroke-width="1.5"/>
+<text x="420" y="96" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<circle cx="420" cy="200" r="20" fill="#dafbe1" stroke="#59636e" stroke-width="1.5"/>
+<text x="420" y="201" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<circle cx="290" cy="320" r="20" fill="#fff8c5" stroke="#59636e" stroke-width="1.5"/>
+<text x="290" y="321" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6</text>
+<circle cx="430" cy="330" r="20" fill="#fff8c5" stroke="#59636e" stroke-width="1.5"/>
+<text x="430" y="331" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<line x1="666" y1="140" x2="751" y2="140" stroke="#cf222e" stroke-width="2" marker-end="url(#arrow-red)"/>
+<line x1="650.4212896845124" y1="163.82009070745693" x2="698.3762538134284" y2="273.4314372878365" stroke="#cf222e" stroke-width="2" marker-end="url(#arrow-red)"/>
+<line x1="769.5787103154876" y1="163.82009070745693" x2="721.6237461865716" y2="273.4314372878365" stroke="#cf222e" stroke-width="2" marker-end="url(#arrow-red)"/>
+<circle cx="640" cy="140" r="26" fill="#ddf4ff" stroke="#59636e" stroke-width="1.5"/>
+<text x="640" y="141" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">A</text>
+<circle cx="780" cy="140" r="26" fill="#dafbe1" stroke="#59636e" stroke-width="1.5"/>
+<text x="780" y="141" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">B</text>
+<circle cx="710" cy="300" r="26" fill="#fff8c5" stroke="#59636e" stroke-width="1.5"/>
+<text x="710" y="301" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">C</text>
+<text x="640" y="182" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">{0, 1, 2}</text>
+<text x="780" y="182" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">{3, 4, 5}</text>
+<text x="710" y="342" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">{6, 7}</text>
+<text x="710" y="372" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1a7f37">topological order: A, B, C</text>
+<line x1="540" y1="90" x2="540" y2="370" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="4 4"/>
+</svg>
