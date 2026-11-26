@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="640" height="340" viewBox="0 0 640 340" role="img" aria-label="Minimum spanning tree">
+<title>Minimum spanning tree</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="340" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Minimum spanning tree (total weight 11)</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">cut property: the lightest edge crossing any cut belongs to some MST</text>
+<line x1="99.87767469347237" y1="117.79136947850307" x2="240.1223253065276" y2="102.20863052149693" stroke="#d0d7de" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="162.82517831289815" y="112.92660481608343" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="171.32517831289815" y="122.92660481608343" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<line x1="90.28991510855053" y1="137.1498585142509" x2="159.71008489144947" y2="252.8501414857491" stroke="#1a7f37" stroke-width="3.2"/>
+<rect x="106.21008489144947" y="192.17394906513033" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="114.71008489144947" y="202.17394906513033" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<line x1="250.64224559161934" y1="117.67575832694124" x2="179.35775440838066" y2="252.32424167305876" stroke="#1a7f37" stroke-width="3.2"/>
+<rect x="195.89454500383525" y="170.3853473549716" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="204.39454500383525" y="180.3853473549716" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<line x1="275.18513204730596" y1="113.01582746911937" x2="384.81486795269404" y2="206.98417253088064" stroke="#1a7f37" stroke-width="3.2"/>
+<rect x="313.6905035185284" y="160.11107922838357" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="322.1905035185284" y="170.11107922838357" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5</text>
+<line x1="189.54352727845603" y1="265.7514071133791" x2="380.456472721544" y2="224.24859288662088" stroke="#d0d7de" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="279.0491557319725" y="247.7261163670736" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="287.5491557319725" y="257.7261163670736" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8</text>
+<line x1="415.72636677644846" y1="207.64356896136192" x2="524.2736332235515" y2="122.35643103863808" stroke="#1a7f37" stroke-width="3.2"/>
+<rect x="468.9138586231828" y="165.43582006586908" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="477.4138586231828" y="175.43582006586908" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<line x1="188.35714071920285" y1="262.0617769862907" x2="521.6428592807971" y2="117.93822301370935" stroke="#d0d7de" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="351.2629338082256" y="192.0142844315217" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="359.7629338082256" y="202.0142844315217" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">9</text>
+<line x1="279.987257086951" y1="100.71383061024825" x2="520.012742913049" y2="109.28616938975175" stroke="#d0d7de" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="391.07170163385103" y="107.9923542521706" width="17" height="18" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1"/>
+<text x="399.57170163385103" y="117.9923542521706" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7</text>
+<circle cx="80" cy="120" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="80" y="121" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<circle cx="260" cy="100" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="260" y="101" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<circle cx="170" cy="270" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="170" y="271" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<circle cx="400" cy="220" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="400" y="221" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<circle cx="540" cy="110" r="20" fill="#ffffff" stroke="#59636e" stroke-width="1.5"/>
+<text x="540" y="111" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="24" y="308" width="16" height="16" rx="3" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="46" y="316" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">tree edge</text>
+<rect x="117.4" y="308" width="16" height="16" rx="3" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="139.4" y="316" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">unused edge (dashed)</text>
+</svg>
