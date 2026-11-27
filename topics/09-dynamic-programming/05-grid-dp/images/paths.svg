@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="Grid paths">
+<title>Grid paths</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="360" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Grid paths: ways[r][c] = ways[r − 1][c] + ways[r][c − 1]</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">moves go right or down, so cells are filled row by row; a trap (*) holds 0 ways</text>
+<rect x="60" y="90" width="56" height="56" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="88" y="119" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="116" y="90" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="144" y="119" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="172" y="90" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="200" y="119" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="228" y="90" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="256" y="119" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="60" y="146" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="88" y="175" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="116" y="146" width="56" height="56" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="144" y="175" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">*</text>
+<rect x="172" y="146" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="200" y="175" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="228" y="146" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="256" y="175" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="60" y="202" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="88" y="231" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="116" y="202" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="144" y="231" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="172" y="202" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="200" y="231" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="228" y="202" width="56" height="56" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="256" y="231" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">*</text>
+<rect x="60" y="258" width="56" height="56" rx="0" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="88" y="287" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">*</text>
+<rect x="116" y="258" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="144" y="287" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="172" y="258" width="56" height="56" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="200" y="287" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="228" y="258" width="56" height="56" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="256" y="287" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3</text>
+<text x="330" y="110" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">start (0, 0) = 1 way</text>
+<text x="330" y="136" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">every other cell: from above + from the left</text>
+<text x="330" y="162" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">traps contribute nothing</text>
+<text x="330" y="188" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">answer = ways[3][3] = 3</text>
+<text x="330" y="214" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<text x="330" y="240" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">one row of memory is enough:</text>
+<text x="330" y="266" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">ways[c] += ways[c − 1] scanning left to right</text>
+</svg>
