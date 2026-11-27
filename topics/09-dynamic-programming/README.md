@@ -20,6 +20,12 @@ fast.
 | 11 | [Tree DP](11-tree-dp/README.md) | independent sets, matchings, covers and counts on trees; tree knapsack |
 | 12 | [Probability and expected value DP](12-probability-dp/README.md) | forward distributions, backward expectations, linearity of expectation |
 | 13 | [Broken profile DP](13-broken-profile/README.md) | tilings and row-constrained grids with a profile mask |
+| 14 | [Monotonic queue optimisation](14-monotonic-queue-dp/README.md) | window minima / maxima in `O(1)` amortised; bounded knapsack in `O(nW)` |
+| 15 | [Convex hull trick and Li Chao tree](15-convex-hull-trick/README.md) | transitions that are minima of lines: deque hull or Li Chao tree |
+| 16 | [Divide and conquer optimisation](16-divide-and-conquer-dp/README.md) | layered partition DPs with monotone splits in `O(k n log n)` |
+| 17 | [Knuth optimisation](17-knuth-optimization/README.md) | interval DPs with sandwiched splits in `O(n²)` |
+| 18 | [Aliens trick](18-aliens-trick/README.md) | remove a concave count dimension with a penalty and a binary search |
+| 19 | [Slope trick](19-slope-trick/README.md) | convex piecewise-linear DPs kept as two heaps of breakpoints |
 
 | Shape of the state | Typical size | Topic |
 |---|---|---|
@@ -35,8 +41,14 @@ fast.
 | a probability / expectation per state | as in the process | 09.12 |
 | a cell + a profile mask | `n · m · 2^m` | 09.13 |
 
-Coming next in this phase: the optimisations (monotonic queue, convex hull trick and Li Chao tree, divide and
-conquer, Knuth, Aliens, slope trick).
+| Transition looks like | Optimisation | Gain |
+|---|---|---|
+| best over a sliding window of earlier states | monotonic queue (09.14) | `O(nk) → O(n)` |
+| minimum of `m_i · x_j + b_i` | convex hull trick (09.15) | `O(n²) → O(n log C)` |
+| partition into `k` groups, monotone best split | divide and conquer (09.16) | `O(kn²) → O(kn log n)` |
+| interval split with quadrangle cost | Knuth (09.17) | `O(n³) → O(n²)` |
+| a concave count dimension `k` | Aliens (09.18) | `O(nk) → O(n log C)` |
+| a convex function of a value per step | slope trick (09.19) | `O(n · values) → O(n log n)` |
 
 Every topic ends with **pure** practice problems (this topic only) and **mix** problems that combine it with earlier
 topics — see [topic structure](../../docs/topic-structure.md#practice-problems).
