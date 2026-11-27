@@ -14,6 +14,12 @@ fast.
 | 05 | [Grid DP](05-grid-dp/README.md) | paths, cheapest paths, squares, backwards and two-walker states on grids |
 | 06 | [Interval DP](06-interval-dp/README.md) | split points, end-only games and "processed last" intervals in `O(n³)` / `O(n²)` |
 | 07 | [DP on DAGs](07-dag-dp/README.md) | longest / shortest paths and path counts in topological order |
+| 08 | [Bitmask DP](08-bitmask-dp/README.md) | states over subsets of `n ≤ 20` items: TSP, Hamiltonian paths, assignment, packing |
+| 09 | [SOS DP](09-sos-dp/README.md) | sums over all subsets / supersets in `O(n 2ⁿ)`, AND / OR convolutions |
+| 10 | [Digit DP](10-digit-dp/README.md) | count numbers up to `10¹⁸` with a digit property using a tight flag |
+| 11 | [Tree DP](11-tree-dp/README.md) | independent sets, matchings, covers and counts on trees; tree knapsack |
+| 12 | [Probability and expected value DP](12-probability-dp/README.md) | forward distributions, backward expectations, linearity of expectation |
+| 13 | [Broken profile DP](13-broken-profile/README.md) | tilings and row-constrained grids with a profile mask |
 
 | Shape of the state | Typical size | Topic |
 |---|---|---|
@@ -23,10 +29,14 @@ fast.
 | a cell (+ a little history) | `rows · cols` | 09.05 |
 | an interval | `n²` | 09.06 |
 | a vertex of a DAG | `V + E` | 09.07 |
+| a subset of `n ≤ 20` items | `2ⁿ` (× `n`) | 09.08, 09.09 |
+| position + tight flag + digit memory | `19 × …` | 09.10 |
+| a subtree | `n` tuples | 09.11 |
+| a probability / expectation per state | as in the process | 09.12 |
+| a cell + a profile mask | `n · m · 2^m` | 09.13 |
 
-Coming next in this phase: bitmask DP, SOS DP, digit DP, tree DP, probability and expected value DP, broken profile,
-and the optimisations (monotonic queue, convex hull trick and Li Chao tree, divide and conquer, Knuth, Aliens, slope
-trick).
+Coming next in this phase: the optimisations (monotonic queue, convex hull trick and Li Chao tree, divide and
+conquer, Knuth, Aliens, slope trick).
 
 Every topic ends with **pure** practice problems (this topic only) and **mix** problems that combine it with earlier
 topics — see [topic structure](../../docs/topic-structure.md#practice-problems).
