@@ -138,7 +138,7 @@ for (const file of readmes(join(root, 'topics')).sort()) {
       errors.push(`${where} ${site} ${id}: not found`);
       continue;
     }
-    if (meta.title !== title) errors.push(`${where} ${site} ${id}: title is "${meta.title}", README says "${title}"`);
+    if (meta.title.trim() !== title) errors.push(`${where} ${site} ${id}: title is "${meta.title}", README says "${title}"`);
     if (showTags) console.log(`${site} ${id} · ${meta.title} [${meta.level}] ${meta.tags.join(', ')}`);
     if (levelCell.trim() !== meta.level) {
       if (fix) {
