@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1108" height="302" viewBox="0 0 1108 302" role="img" aria-label="Splay: rotate x to the root, two levels at a time">
+<title>Splay: rotate x to the root, two levels at a time</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="1108" height="302" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Splay: rotate x to the root, two levels at a time</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">p = parent of x, g = grandparent; zig-zig rotates p first, which halves the depth of the whole access path (amortised O(log n))</text>
+<rect x="24" y="74" width="140" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">case</text>
+<rect x="164" y="74" width="340" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="174" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">shape</text>
+<rect x="504" y="74" width="270" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">rotations</text>
+<rect x="774" y="74" width="310" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="784" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">effect</text>
+<rect x="24" y="108" width="140" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">zig</text>
+<rect x="164" y="108" width="340" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="174" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">p is the root</text>
+<rect x="504" y="108" width="270" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">rotate(x)</text>
+<rect x="774" y="108" width="310" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="784" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">last step only</text>
+<rect x="24" y="142" width="140" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">zig-zig</text>
+<rect x="164" y="142" width="340" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="174" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x, p both left (or both right) children</text>
+<rect x="504" y="142" width="270" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">rotate(p), then rotate(x)</text>
+<rect x="774" y="142" width="310" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="784" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">the path folds: depths roughly halve</text>
+<rect x="24" y="176" width="140" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">zig-zag</text>
+<rect x="164" y="176" width="340" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="174" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x left child of a right child, or mirror</text>
+<rect x="504" y="176" width="270" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">rotate(x), then rotate(x)</text>
+<rect x="774" y="176" width="310" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="784" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">x jumps between p and g</text>
+<rect x="24" y="210" width="140" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">find / insert</text>
+<rect x="164" y="210" width="340" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="174" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">the last node visited</text>
+<rect x="504" y="210" width="270" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">splay(it)</text>
+<rect x="774" y="210" width="310" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="784" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">recent keys sit near the root</text>
+<rect x="24" y="244" width="140" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">erase(x)</text>
+<rect x="164" y="244" width="340" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="174" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">splay x, detach both subtrees</text>
+<rect x="504" y="244" width="270" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">splay max of left, attach right</text>
+<rect x="774" y="244" width="310" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="784" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">one join, O(log n) amortised</text>
+</svg>
