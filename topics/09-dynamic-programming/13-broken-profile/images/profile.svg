@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="860" height="400" viewBox="0 0 860 400" role="img" aria-label="Broken profile DP">
+<title>Broken profile DP</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="860" height="400" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Broken profile DP: domino tilings cell by cell</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">the mask has one bit per column: is the next cell of that column already covered by a domino from the previous row?</text>
+<rect x="60" y="90" width="52" height="52" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="86" y="117" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">✓</text>
+<rect x="112" y="90" width="52" height="52" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="138" y="117" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">✓</text>
+<rect x="164" y="90" width="52" height="52" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="190" y="117" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">✓</text>
+<rect x="216" y="90" width="52" height="52" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="242" y="117" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">✓</text>
+<rect x="268" y="90" width="52" height="52" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="294" y="117" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">✓</text>
+<rect x="60" y="142" width="52" height="52" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="86" y="169" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">✓</text>
+<rect x="112" y="142" width="52" height="52" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="138" y="169" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">✓</text>
+<rect x="164" y="142" width="52" height="52" rx="0" fill="#fff8c5" stroke="#bc4c00" stroke-width="2.5"/>
+<text x="190" y="169" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="216" y="142" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="242" y="169" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="268" y="142" width="52" height="52" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="294" y="169" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="60" y="194" width="52" height="52" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="86" y="221" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="112" y="194" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="138" y="221" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="164" y="194" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="216" y="194" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="268" y="194" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="60" y="246" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="112" y="246" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="164" y="246" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="216" y="246" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<rect x="268" y="246" width="52" height="52" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="360" y="98" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">grey = already decided, yellow = current cell (1, 2)</text>
+<text x="360" y="121" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">profile = the next 5 cells, one per column</text>
+<text x="360" y="144" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<text x="360" y="167" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">at the current cell:</text>
+<text x="360" y="190" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  bit = 1 → already covered: clear the bit, move on</text>
+<text x="360" y="213" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  bit = 0 → place a vertical domino: set the bit</text>
+<text x="360" y="236" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">           (the cell below becomes covered)</text>
+<text x="360" y="259" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  bit = 0 → or a horizontal one: set the next bit</text>
+<text x="360" y="282" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">           if the right neighbour is still free</text>
+<text x="360" y="305" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<text x="360" y="328" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">answer = ways[mask 0] after the last cell</text>
+<text x="360" y="351" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">cost O(n · m · 2^min(n, m))</text>
+</svg>
