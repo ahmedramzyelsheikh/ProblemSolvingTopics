@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="838" height="438" viewBox="0 0 838 438" role="img" aria-label="Mo's algorithm: sort offline queries so the window moves little">
+<title>Mo's algorithm: sort offline queries so the window moves little</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="838" height="438" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Mo's algorithm: sort offline queries so the window moves little</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">n = 12, block = 3; sort by block of l, then r ascending in even blocks and descending in odd blocks (blue rows)</text>
+<rect x="24" y="74" width="50" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">#</text>
+<rect x="74" y="74" width="150" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">query</text>
+<rect x="224" y="74" width="70" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">block</text>
+<rect x="294" y="74" width="110" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">L moves</text>
+<rect x="404" y="74" width="110" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">R moves</text>
+<rect x="514" y="74" width="300" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">pointer steps</text>
+<rect x="24" y="108" width="50" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="74" y="108" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q5 = [2, 4)</text>
+<rect x="224" y="108" width="70" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="294" y="108" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">0 → 2</text>
+<rect x="404" y="108" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">0 → 4</text>
+<rect x="514" y="108" width="300" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="24" y="142" width="50" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="74" y="142" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q0 = [0, 5)</text>
+<rect x="224" y="142" width="70" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="294" y="142" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">2 → 0</text>
+<rect x="404" y="142" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">4 → 5</text>
+<rect x="514" y="142" width="300" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="24" y="176" width="50" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="74" y="176" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q2 = [1, 11)</text>
+<rect x="224" y="176" width="70" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">0</text>
+<rect x="294" y="176" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">0 → 1</text>
+<rect x="404" y="176" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">5 → 11</text>
+<rect x="514" y="176" width="300" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="24" y="210" width="50" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="74" y="210" width="150" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q7 = [4, 10)</text>
+<rect x="224" y="210" width="70" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="294" y="210" width="110" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">1 → 4</text>
+<rect x="404" y="210" width="110" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">11 → 10</text>
+<rect x="514" y="210" width="300" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="24" y="244" width="50" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">5</text>
+<rect x="74" y="244" width="150" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q3 = [3, 7)</text>
+<rect x="224" y="244" width="70" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="294" y="244" width="110" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">4 → 3</text>
+<rect x="404" y="244" width="110" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">10 → 7</text>
+<rect x="514" y="244" width="300" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">4</text>
+<rect x="24" y="278" width="50" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="296" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">6</text>
+<rect x="74" y="278" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="296" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q1 = [7, 12)</text>
+<rect x="224" y="278" width="70" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="296" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="294" y="278" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="296" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">3 → 7</text>
+<rect x="404" y="278" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="296" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">7 → 12</text>
+<rect x="514" y="278" width="300" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="296" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">9</text>
+<rect x="24" y="312" width="50" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">7</text>
+<rect x="74" y="312" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q4 = [6, 12)</text>
+<rect x="224" y="312" width="70" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">2</text>
+<rect x="294" y="312" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">7 → 6</text>
+<rect x="404" y="312" width="110" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">12 → 12</text>
+<rect x="514" y="312" width="300" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="330" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">1</text>
+<rect x="24" y="346" width="50" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="364" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">8</text>
+<rect x="74" y="346" width="150" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="364" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">q6 = [9, 12)</text>
+<rect x="224" y="346" width="70" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="364" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="294" y="346" width="110" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="364" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">6 → 9</text>
+<rect x="404" y="346" width="110" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="364" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">12 → 12</text>
+<rect x="514" y="346" width="300" height="34" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="364" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">3</text>
+<rect x="24" y="380" width="50" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<rect x="74" y="380" width="150" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="84" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">total</text>
+<rect x="224" y="380" width="70" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="234" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<rect x="294" y="380" width="110" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="304" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<rect x="404" y="380" width="110" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="414" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<rect x="514" y="380" width="300" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="524" y="398" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">37 (input order: 74)</text>
+</svg>
