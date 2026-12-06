@@ -127,4 +127,4 @@ convex polygon", exercise 3). The polygon kernel and LP formulations above are t
 
 - [cp-algorithms · Half-plane intersection - S&I Algorithm in O(N log N)](https://cp-algorithms.com/geometry/halfplane-intersection.html)
 - de Berg, M. et al. · Computational Geometry, chapter 4 · Linear Programming
-- [Wikipedia · Kernel (geometry)](https://en.wikipedia.org/wiki/Star-shaped_polygon)
+- [Wikipedia · Star-shaped polygon (the kernel)](https://en.wikipedia.org/wiki/Star-shaped_polygon)

@@ -357,7 +357,61 @@ function halfPlanePicture() {
   return svg(1000, 450, parts.join('\n'), 'Half-plane intersection');
 }
 
+function circlesPicture() {
+  const pts = [[1, 2], [2, 6], [4, 1], [5, 5], [3, 3], [6, 3], [7, 6.5], [2.5, 4.5], [5.5, 1.5]];
+  const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const circum = (a, b, c) => {
+    const ab = [b[0] - a[0], b[1] - a[1]];
+    const ac = [c[0] - a[0], c[1] - a[1]];
+    const den = 2 * (ab[0] * ac[1] - ab[1] * ac[0]);
+    if (Math.abs(den) < 1e-12) return null;
+    const ab2 = ab[0] ** 2 + ab[1] ** 2;
+    const ac2 = ac[0] ** 2 + ac[1] ** 2;
+    const centre = [a[0] + (ac[1] * ab2 - ab[1] * ac2) / den, a[1] + (ab[0] * ac2 - ac[0] * ab2) / den];
+    return { c: centre, r: dist(centre, a), on: [a, b, c] };
+  };
+  let best = null;
+  const tryCircle = (c) => {
+    if (c && pts.every((p) => dist(p, c.c) <= c.r + 1e-9) && (!best || c.r < best.r)) best = c;
+  };
+  for (let i = 0; i < pts.length; i++) {
+    for (let j = i + 1; j < pts.length; j++) {
+      const m = [(pts[i][0] + pts[j][0]) / 2, (pts[i][1] + pts[j][1]) / 2];
+      tryCircle({ c: m, r: dist(pts[i], pts[j]) / 2, on: [pts[i], pts[j]] });
+      for (let k = j + 1; k < pts.length; k++) tryCircle(circum(pts[i], pts[j], pts[k]));
+    }
+  }
+  const f = frame(110, 400, 40);
+  const parts = [
+    text(24, 28, 'Circles: minimum enclosing circle and circle intersections', { size: 18, weight: 'bold' }),
+    text(24, 52, 'the smallest enclosing circle is fixed by 2 or 3 points on its boundary — Welzl finds them in expected O(n)', { size: 13, fill: color.muted }),
+  ];
+  parts.push(circle(f.px(best.c[0]), f.py(best.c[1]), best.r * 40, { fill: color.blueFill, stroke: color.blue, strokeWidth: 2.5 }));
+  parts.push(circle(f.px(best.c[0]), f.py(best.c[1]), 3, { fill: color.blue, stroke: color.blue }));
+  pts.forEach((p) => {
+    const boundary = best.on.some((q) => q === p);
+    parts.push(circle(f.px(p[0]), f.py(p[1]), boundary ? 6 : 4.5, { fill: boundary ? color.red : color.text, stroke: boundary ? color.red : color.text }));
+  });
+  parts.push(text(f.px(best.c[0]) + 8, f.py(best.c[1]) + 16, `r = ${best.r.toFixed(3)}`, { size: 13, monospace: true, fill: color.blue }));
+
+  const g = frame(640, 235, 19);
+  const A = { c: [0, 0], r: 5 };
+  const B = { c: [8, 0], r: 5 };
+  [A, B].forEach((C, k) => parts.push(circle(g.px(C.c[0]), g.py(C.c[1]), C.r * 19, { fill: 'none', stroke: k ? color.purple : color.orange, strokeWidth: 2 })));
+  parts.push(line(g.px(0), g.py(0), g.px(8), g.py(0), { stroke: color.muted, dash: '4 3' }));
+  parts.push(line(g.px(4), g.py(3), g.px(4), g.py(-3), { stroke: color.green, strokeWidth: 2 }));
+  [[4, 3], [4, -3]].forEach(([x, y]) => parts.push(circle(g.px(x), g.py(y), 5, { fill: color.green, stroke: color.green })));
+  parts.push(text(g.px(4) + 8, g.py(3) - 10, '(4, ±3)', { size: 12, monospace: true, fill: color.green }));
+  [
+    'two circles, centres d = 8 apart, radii 5 and 5:',
+    'x = (d² + r₁² − r₂²) / 2d = 4 along the centre line,',
+    'h = √(r₁² − x²) = 3 on both sides of it',
+  ].forEach((t, k) => parts.push(text(560, 380 + k * 20, t, { size: 12, fill: color.muted })));
+  return svg(1000, 470, parts.join('\n'), 'Circles');
+}
+
 export default {
+  [`${base}/09-circles/images/circles.svg`]: circlesPicture(),
   [`${base}/08-half-plane-intersection/images/region.svg`]: halfPlanePicture(),
   [`${base}/07-closest-pair/images/strip.svg`]: closestPairPicture(),
   [`${base}/06-rotating-calipers/images/antipodal.svg`]: caliperTable(),
