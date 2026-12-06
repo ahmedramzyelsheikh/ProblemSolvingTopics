@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="990" height="335" viewBox="0 0 990 335" role="img" aria-label="Segment intersection cases">
+<title>Segment intersection cases</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="990" height="335" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Segment intersection from four orientations</text>
+<text x="24" y="52" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">o1 = orient(a, b, c), o2 = orient(a, b, d), o3 = orient(c, d, a), o4 = orient(c, d, b)</text>
+<text x="30" y="86" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">proper crossing</text>
+<line x1="40" y1="250" x2="192" y2="136" stroke="#0969da" stroke-width="3"/>
+<line x1="40" y1="136" x2="192" y2="250" stroke="#bc4c00" stroke-width="3"/>
+<circle cx="40" cy="250" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="24" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">a</text>
+<circle cx="192" cy="136" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="200" y="152" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">b</text>
+<circle cx="40" cy="136" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="24" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">c</text>
+<circle cx="192" cy="250" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="200" y="240" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">d</text>
+<text x="30" y="290" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">o1..o4 = + − − +</text>
+<text x="30" y="312" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">signs differ on both: intersect</text>
+<text x="270" y="86" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">touching at an endpoint</text>
+<line x1="280" y1="250" x2="356" y2="174" stroke="#0969da" stroke-width="3"/>
+<line x1="356" y1="174" x2="432" y2="250" stroke="#bc4c00" stroke-width="3"/>
+<circle cx="280" cy="250" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="264" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">a</text>
+<circle cx="356" cy="174" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="364" y="190" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">b</text>
+<circle cx="356" cy="174" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="340" y="164" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">c</text>
+<circle cx="432" cy="250" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="440" y="240" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">d</text>
+<text x="270" y="290" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">o1..o4 = 0 − − 0</text>
+<text x="270" y="312" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">a zero + on_segment: intersect</text>
+<text x="510" y="86" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">collinear overlap</text>
+<line x1="520" y1="250" x2="634" y2="136" stroke="#0969da" stroke-width="3"/>
+<line x1="596" y1="174" x2="672" y2="98" stroke="#bc4c00" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="520" cy="250" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="504" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">a</text>
+<circle cx="634" cy="136" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="642" y="152" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">b</text>
+<circle cx="596" cy="174" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="580" y="164" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">c</text>
+<circle cx="672" cy="98" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="680" y="88" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">d</text>
+<text x="510" y="290" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">o1..o4 = 0 0 0 0</text>
+<text x="510" y="312" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">all zero, boxes overlap: intersect</text>
+<text x="750" y="86" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">collinear, apart</text>
+<line x1="760" y1="250" x2="798" y2="212" stroke="#0969da" stroke-width="3"/>
+<line x1="874" y1="136" x2="912" y2="98" stroke="#bc4c00" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="760" cy="250" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="744" y="266" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">a</text>
+<circle cx="798" cy="212" r="4.5" fill="#0969da" stroke="#0969da" stroke-width="1"/>
+<text x="806" y="228" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">b</text>
+<circle cx="874" cy="136" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="858" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">c</text>
+<circle cx="912" cy="98" r="4.5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="920" y="88" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">d</text>
+<text x="750" y="290" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">o1..o4 = 0 0 0 0</text>
+<text x="750" y="312" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#cf222e">all zero, boxes apart: no</text>
+</svg>
