@@ -75,7 +75,47 @@ function cdqTable() {
   });
 }
 
+function parallelBinarySearchTable() {
+  const m = 6;
+  const owner = [0, 1, 2, 0, 1, 2];
+  const updates = [[0, 2, 1], [3, 5, 2], [0, 5, 1], [1, 4, 3], [2, 2, 4], [0, 1, 2], [5, 5, 3]];
+  const need = [4, 9, 20];
+  const k = updates.length;
+  const low = need.map(() => 1);
+  const high = need.map(() => k + 1);
+  const rows = [];
+  for (let round = 1; ; round++) {
+    const mids = need.map((_, i) => (low[i] < high[i] ? Math.floor((low[i] + high[i]) / 2) : null));
+    if (mids.every((x) => x === null)) break;
+    const value = Array(m).fill(0);
+    const cells = [];
+    for (let t = 1; t <= k; t++) {
+      const [l, r, x] = updates[t - 1];
+      for (let p = l; p <= r; p++) value[p] += x;
+      need.forEach((target, i) => {
+        if (mids[i] !== t) return;
+        const total = owner.reduce((s, o, p) => s + (o === i ? value[p] : 0), 0);
+        const before = `[${low[i]}, ${high[i]}]`;
+        if (total >= target) high[i] = t;
+        else low[i] = t + 1;
+        cells[i] = `${before} mid ${t}: ${total} ${total >= target ? '≥' : '<'} ${target}`;
+      });
+    }
+    rows.push([String(round), ...need.map((_, i) => cells[i] ?? `done: ${low[i] === k + 1 ? 'never' : low[i]}`)]);
+  }
+  rows.push(['answer', ...need.map((_, i) => (low[i] === k + 1 ? 'never' : `after update ${low[i]}`))]);
+  return table({
+    title: 'Parallel binary search: 3 members, 7 range-add updates',
+    subtitle: 'each round: one sweep over the updates, every member checked at its own midpoint; log k rounds in total',
+    columns: ['round', 'member 0 (need 4)', 'member 1 (need 9)', 'member 2 (need 20)'],
+    columnWidths: [80, 270, 270, 270],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/03-parallel-binary-search/images/rounds.svg`]: parallelBinarySearchTable(),
   [`${base}/02-cdq-divide-and-conquer/images/split.svg`]: cdqTable(),
   [`${base}/01-offline-queries/images/sweep.svg`]: offlineDistinctTrace(),
 };
