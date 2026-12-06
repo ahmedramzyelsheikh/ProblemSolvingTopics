@@ -151,7 +151,33 @@ function subsetSumTrace() {
   });
 }
 
+function multisetHashTable() {
+  const a = [2, 1, 3, 3, 1, 2, 4];
+  const key = { 1: 731, 2: 158, 3: 902, 4: 467 };  // illustrative keys; real ones are random 64-bit numbers
+  const prefix = [0];
+  a.forEach((x) => prefix.push(prefix[prefix.length - 1] + key[x]));
+  const permutationHash = [0];
+  for (let k = 1; k <= a.length; k++) permutationHash.push(permutationHash[k - 1] + (key[k] ?? 0));
+  const ranges = [[0, 3], [1, 4], [3, 6], [3, 7], [2, 4]];
+  const rows = ranges.map(([l, r]) => {
+    const h = prefix[r] - prefix[l];
+    const target = permutationHash[r - l];
+    const values = a.slice(l, r);
+    const truth = [...values].sort().join(',') === Array.from({ length: r - l }, (_, i) => i + 1).join(',');
+    return [`a[${l}, ${r}) = ${values.join(' ')}`, `${prefix[r]} − ${prefix[l]} = ${h}`, `{1..${r - l}} → ${target}`, h === target ? 'permutation' : 'not', truth ? 'yes' : 'no'];
+  });
+  return table({
+    title: 'Random multiset hashing: is a[l, r) a permutation of 1 … r − l?',
+    subtitle: 'keys 1→731, 2→158, 3→902, 4→467 (random in practice); range hash = prefix difference of keys',
+    columns: ['range', 'hash = Σ keys', 'hash of {1, …, len}', 'verdict', 'true answer'],
+    columnWidths: [210, 190, 190, 120, 110],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, r[3] === 'permutation' ? color.greenFill : color.background])),
+  });
+}
+
 export default {
+  [`${base}/05-randomised-algorithms/images/multiset-hash.svg`]: multisetHashTable(),
   [`${base}/04-bitset-optimisation/images/subset-sums.svg`]: subsetSumTrace(),
   [`${base}/03-parallel-binary-search/images/rounds.svg`]: parallelBinarySearchTable(),
   [`${base}/02-cdq-divide-and-conquer/images/split.svg`]: cdqTable(),
