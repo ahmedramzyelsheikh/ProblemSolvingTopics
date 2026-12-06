@@ -190,7 +190,69 @@ function closureTable() {
   });
 }
 
+function minCostFlowTable() {
+  const label = ['s', 'a', 'b', 't'];
+  const list = [[0, 1, 2, 1], [0, 2, 1, 2], [1, 2, 1, 1], [1, 3, 1, 3], [2, 3, 2, 1]];
+  const g = network(4, list.map(([u, v, c]) => [u, v, c]));
+  const cost = [];
+  list.forEach(([, , , w]) => cost.push(w, -w));
+  const rows = [];
+  let flow = 0;
+  let total = 0;
+  for (;;) {
+    const dist = Array(4).fill(Infinity);
+    const parent = Array(4).fill(-1);
+    dist[0] = 0;
+    for (let round = 0; round < 4; round++) {
+      for (let v = 0; v < 4; v++) {
+        if (dist[v] === Infinity) continue;
+        for (const id of g.adj[v]) {
+          if (g.cap[id] > 0 && dist[v] + cost[id] < dist[g.to[id]]) {
+            dist[g.to[id]] = dist[v] + cost[id];
+            parent[g.to[id]] = id;
+          }
+        }
+      }
+    }
+    if (dist[3] === Infinity) {
+      rows.push(['', 'no residual path', '', '', String(flow), String(total)]);
+      break;
+    }
+    let push = Infinity;
+    const path = [3];
+    const backwards = [];
+    for (let v = 3; v !== 0; v = g.from(parent[v])) {
+      push = Math.min(push, g.cap[parent[v]]);
+      path.push(g.from(parent[v]));
+      if (parent[v] % 2 === 1) backwards.push(`${label[g.from(parent[v])]}→${label[v]}`);
+    }
+    for (let v = 3; v !== 0; v = g.from(parent[v])) {
+      g.cap[parent[v]] -= push;
+      g.cap[parent[v] ^ 1] += push;
+    }
+    flow += push;
+    total += push * dist[3];
+    rows.push([
+      String(rows.length + 1),
+      path.reverse().map((v) => label[v]).join(' → ') + (backwards.length ? ` (uses ${backwards.join(', ')} backwards)` : ''),
+      String(dist[3]),
+      String(push),
+      String(flow),
+      String(total),
+    ]);
+  }
+  return table({
+    title: 'Successive shortest paths: cheapest residual path first',
+    subtitle: 'edges (capacity, cost): s→a (2, 1), s→b (1, 2), a→b (1, 1), a→t (1, 3), b→t (2, 1); path costs never decrease',
+    columns: ['round', 'cheapest residual path', 'path cost', 'push', 'flow', 'cost'],
+    columnWidths: [70, 390, 100, 70, 70, 70],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/04-min-cost-max-flow/images/shortest-paths.svg`]: minCostFlowTable(),
   [`${base}/03-min-cut/images/project-selection.svg`]: closureTable(),
   [`${base}/02-dinic/images/phases.svg`]: dinicTable(),
   [`${base}/01-max-flow-edmonds-karp/images/augmenting-paths.svg`]: edmondsKarpTable(),
