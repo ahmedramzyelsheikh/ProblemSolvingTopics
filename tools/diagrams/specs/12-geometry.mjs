@@ -196,7 +196,35 @@ function rayCastingPicture() {
   return svg(990, 400, parts.join('\n'), 'Ray casting');
 }
 
+function monotoneChainTable() {
+  const points = [[0, 0], [4, 0], [4, 4], [0, 4], [2, 2], [1, 3], [3, 1], [2, 5]].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const cross = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
+  const name = (p) => `(${p[0]},${p[1]})`;
+  const rows = [];
+  const hull = [];
+  const step = (p, phase, floor) => {
+    const popped = [];
+    while (hull.length >= floor + 2 && cross(hull[hull.length - 2], hull[hull.length - 1], p) <= 0) popped.push(name(hull.pop()));
+    hull.push(p);
+    rows.push([phase, name(p), popped.length ? popped.join(' ') : '—', hull.map(name).join(' ')]);
+  };
+  points.forEach((p) => step(p, 'lower', 0));
+  const lower = hull.length;
+  for (let i = points.length - 2; i >= 0; i--) step(points[i], 'upper', lower - 1);
+  hull.pop();
+  rows.push(['', '', 'drop the repeated first point', hull.map(name).join(' ')]);
+  return table({
+    title: 'Andrew\'s monotone chain on 8 points',
+    subtitle: 'sort by (x, y); sweep left → right for the lower hull, right → left for the upper; pop while the turn is not left',
+    columns: ['chain', 'point', 'popped (non-left turn)', 'chain after'],
+    columnWidths: [80, 90, 260, 420],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/05-convex-hull/images/monotone-chain.svg`]: monotoneChainTable(),
   [`${base}/04-point-in-polygon/images/ray-casting.svg`]: rayCastingPicture(),
   [`${base}/03-polygon-area-and-picks-theorem/images/pick.svg`]: pickPicture(),
   [`${base}/02-segment-intersection/images/cases.svg`]: segmentCasesPicture(),
