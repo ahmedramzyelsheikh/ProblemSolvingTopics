@@ -251,7 +251,51 @@ function minCostFlowTable() {
   });
 }
 
+function kuhnTable() {
+  const left = ['Ann', 'Bob', 'Cid', 'Dee'];
+  const right = ['x', 'y', 'z', 'w'];
+  const adjacency = [[0, 1], [0], [1, 2], [2, 3]];
+  const matchRight = Array(4).fill(-1);
+  const matchLeft = Array(4).fill(-1);
+  const rows = [];
+  adjacency.forEach((_, start) => {
+    const visited = new Set();
+    let path = [];
+    const augment = (u, trail) => {
+      if (visited.has(u)) return false;
+      visited.add(u);
+      for (const v of adjacency[u]) {
+        const next = [...trail, `${left[u]}–${right[v]}`];
+        if (matchRight[v] < 0) {
+          path = next;
+          matchLeft[u] = v;
+          matchRight[v] = u;
+          return true;
+        }
+        if (augment(matchRight[v], [...next, `${right[v]}=${left[matchRight[v]]}`])) {
+          matchLeft[u] = v;
+          matchRight[v] = u;
+          return true;
+        }
+      }
+      return false;
+    };
+    const found = augment(start, []);
+    const matching = matchLeft.map((v, u) => (v < 0 ? null : `${left[u]}–${right[v]}`)).filter(Boolean).join(', ');
+    rows.push([left[start], found ? path.join('  ') : 'no augmenting path', String(matchLeft.filter((v) => v >= 0).length), matching]);
+  });
+  return table({
+    title: 'Kuhn\'s algorithm: one augmenting path per left vertex',
+    subtitle: 'Ann: x y · Bob: x · Cid: y z · Dee: z w;  "a–b" = free edge taken, "b=c" = matched edge given back',
+    columns: ['left vertex', 'augmenting path (alternating)', 'size', 'matching after'],
+    columnWidths: [100, 330, 60, 280],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/05-bipartite-matching/images/kuhn.svg`]: kuhnTable(),
   [`${base}/04-min-cost-max-flow/images/shortest-paths.svg`]: minCostFlowTable(),
   [`${base}/03-min-cut/images/project-selection.svg`]: closureTable(),
   [`${base}/02-dinic/images/phases.svg`]: dinicTable(),
