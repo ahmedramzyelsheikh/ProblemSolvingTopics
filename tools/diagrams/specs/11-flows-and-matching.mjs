@@ -395,7 +395,110 @@ function demandsTable() {
   });
 }
 
+function blossomTable() {
+  const n = 6;
+  const adjacency = [[1, 4], [0, 2], [1, 3, 5], [2, 4], [3, 0], [2]];
+  const match = Array(n).fill(-1);
+  const parent = Array(n).fill(-1);
+  const base = [...Array(n).keys()];
+  const used = Array(n).fill(false);
+  const rows = [];
+  const lca = (a, b) => {
+    const seen = Array(n).fill(false);
+    for (;;) {
+      a = base[a];
+      seen[a] = true;
+      if (match[a] < 0) break;
+      a = parent[match[a]];
+    }
+    for (;;) {
+      b = base[b];
+      if (seen[b]) return b;
+      b = parent[match[b]];
+    }
+  };
+  let inBlossom;
+  const markPath = (v, b, child) => {
+    while (base[v] !== b) {
+      inBlossom[base[v]] = inBlossom[base[match[v]]] = true;
+      parent[v] = child;
+      child = match[v];
+      v = parent[match[v]];
+    }
+  };
+  const findPath = (root, events) => {
+    used.fill(false);
+    parent.fill(-1);
+    for (let i = 0; i < n; i++) base[i] = i;
+    used[root] = true;
+    const queue = [root];
+    while (queue.length) {
+      const v = queue.shift();
+      for (const to of adjacency[v]) {
+        if (base[v] === base[to] || match[v] === to) continue;
+        if (to === root || (match[to] >= 0 && parent[match[to]] >= 0)) {
+          const b = lca(v, to);
+          inBlossom = Array(n).fill(false);
+          markPath(v, b, to);
+          markPath(to, b, v);
+          const members = [];
+          for (let i = 0; i < n; i++) {
+            if (inBlossom[base[i]]) {
+              members.push(i);
+              base[i] = b;
+              if (!used[i]) {
+                used[i] = true;
+                queue.push(i);
+              }
+            }
+          }
+          events.push(`edge ${v}–${to} links two even vertices: contract {${[b, ...members].sort((x, y) => x - y).join(', ')}} into ${b}`);
+        } else if (parent[to] < 0) {
+          parent[to] = v;
+          if (match[to] < 0) return to;
+          events.push(`${to} is matched to ${match[to]}: tree grows ${v} → ${to} ⇒ ${match[to]}`);
+          used[match[to]] = true;
+          queue.push(match[to]);
+        }
+      }
+    }
+    return -1;
+  };
+  for (let root = 0; root < n; root++) {
+    if (match[root] >= 0) continue;
+    const events = [];
+    let v = findPath(root, events);
+    if (v < 0) {
+      rows.push([String(root), events.join('; ') || '—', 'no augmenting path', '']);
+      continue;
+    }
+    const path = [v];
+    while (v >= 0) {
+      const pv = parent[v];
+      const next = match[pv];
+      match[v] = pv;
+      match[pv] = v;
+      path.push(pv);
+      if (next >= 0) path.push(next);
+      v = next;
+    }
+    const pairs = [];
+    for (let i = 0; i < n; i++) if (match[i] > i) pairs.push(`${i}–${match[i]}`);
+    events.forEach((e) => rows.push([String(root), e, '', '']));
+    rows.push([String(root), 'free vertex reached', `augment ${path.reverse().join(' ')}`, pairs.join(', ')]);
+  }
+  return table({
+    title: 'Blossom algorithm: pentagon 0-1-2-3-4-0 with a tail 2-5',
+    subtitle: 'BFS from each free root over alternating paths; an edge between two even vertices closes an odd cycle',
+    columns: ['root', 'event', 'augmenting path', 'matching'],
+    columnWidths: [60, 520, 150, 170],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, r[1].startsWith('edge') ? color.yellowFill : r[3] ? color.greenFill : color.background])),
+  });
+}
+
 export default {
+  [`${base}/08-general-matching/images/blossom.svg`]: blossomTable(),
   [`${base}/07-flows-with-demands/images/reduction.svg`]: demandsTable(),
   [`${base}/06-hungarian-algorithm/images/potentials.svg`]: hungarianTable(),
   [`${base}/05-bipartite-matching/images/kuhn.svg`]: kuhnTable(),
