@@ -153,7 +153,51 @@ function pickPicture() {
   return svg(1000, 410, parts.join('\n'), 'Shoelace area and Pick\'s theorem');
 }
 
+function rayCastingPicture() {
+  const poly = [[0, 0], [8, 0], [8, 6], [5, 2], [3, 5], [0, 6]];
+  const f = frame(60, 360, 40);
+  const parts = [
+    text(24, 28, 'Ray casting: count edge crossings to the right', { size: 18, weight: 'bold' }),
+    text(24, 52, 'an edge counts when exactly one endpoint is strictly above the ray and the point is on the correct side', { size: 13, fill: color.muted }),
+  ];
+  parts.push(...grid(f, 0, 10, 0, 7));
+  parts.push(path(polygonPath(f, poly), { fill: color.blueFill, stroke: color.blue, strokeWidth: 2 }));
+  const queries = [
+    { p: [1, 3], tone: color.green },
+    { p: [4, 4], tone: color.red },
+    { p: [6, 1], tone: color.green },
+  ];
+  const notes = [];
+  queries.forEach(({ p: [x, y], tone }) => {
+    parts.push(line(f.px(x), f.py(y), f.px(10), f.py(y), { stroke: tone, strokeWidth: 1.8, dash: '6 4', arrow: tone === color.red ? 'arrow-red' : 'arrow' }));
+    parts.push(circle(f.px(x), f.py(y), 5.5, { fill: tone, stroke: tone }));
+    let count = 0;
+    for (let i = 0; i < poly.length; i++) {
+      const [ax, ay] = poly[i];
+      const [bx, by] = poly[(i + 1) % poly.length];
+      if ((ay > y) === (by > y)) continue;
+      const c = (bx - ax) * (y - ay) - (by - ay) * (x - ax);
+      if ((c > 0) !== (by > ay)) continue;
+      count++;
+      const ix = ax + ((y - ay) * (bx - ax)) / (by - ay);
+      parts.push(circle(f.px(ix), f.py(y), 4, { fill: color.background, stroke: tone, strokeWidth: 2 }));
+    }
+    notes.push({ text: `(${x}, ${y}): ${count} crossing${count === 1 ? '' : 's'} → ${count % 2 ? 'inside' : 'outside'}`, tone });
+  });
+  notes.forEach((n, k) => parts.push(text(510, 120 + k * 28, n.text, { size: 14, monospace: true, fill: n.tone })));
+  [
+    'odd number of crossings  → inside',
+    'even number of crossings → outside',
+    'on an edge (orientation 0, in the box) → boundary',
+    '',
+    'the half-open rule "one endpoint strictly above"',
+    'counts a ray through a vertex exactly once',
+  ].forEach((t, k) => parts.push(text(510, 230 + k * 22, t, { size: 13, fill: k < 3 ? color.text : color.muted })));
+  return svg(990, 400, parts.join('\n'), 'Ray casting');
+}
+
 export default {
+  [`${base}/04-point-in-polygon/images/ray-casting.svg`]: rayCastingPicture(),
   [`${base}/03-polygon-area-and-picks-theorem/images/pick.svg`]: pickPicture(),
   [`${base}/02-segment-intersection/images/cases.svg`]: segmentCasesPicture(),
   [`${base}/01-vectors-and-orientation/images/cross-product.svg`]: crossPicture(),
