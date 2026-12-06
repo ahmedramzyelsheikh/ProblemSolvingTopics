@@ -48,6 +48,34 @@ function offlineDistinctTrace() {
   });
 }
 
+function cdqTable() {
+  const pts = [[1, 4, 2], [2, 1, 3], [3, 3, 1], [4, 2, 4], [5, 5, 3], [6, 1, 1], [7, 4, 4], [8, 2, 2]];
+  const left = pts.slice(0, 4).sort((x, y) => x[1] - y[1]);
+  const right = pts.slice(4).sort((x, y) => x[1] - y[1]);
+  const name = (p) => `(${p.join(',')})`;
+  const rows = [];
+  const inTree = [];
+  let next = 0;
+  for (const p of right) {
+    const added = [];
+    while (next < left.length && left[next][1] <= p[1]) {
+      inTree.push(left[next][2]);
+      added.push(name(left[next]));
+      next++;
+    }
+    const counted = inTree.filter((c) => c <= p[2]).length;
+    rows.push([name(p), added.length ? added.join(' ') : '—', `{${[...inTree].sort((x, y) => x - y).join(', ')}}`, `#(c ≤ ${p[2]}) = ${counted}`]);
+  }
+  return table({
+    title: 'CDQ: the top-level split of 8 points (a, b, c) sorted by a',
+    subtitle: `left half (smaller a): ${pts.slice(0, 4).map(name).join(' ')}; right half: ${pts.slice(4).map(name).join(' ')}; both merged by b`,
+    columns: ['right point (by b)', 'left points with b ≤ it, added', 'c values in the Fenwick tree', 'left points it dominates'],
+    columnWidths: [160, 260, 230, 220],
+    rows,
+  });
+}
+
 export default {
+  [`${base}/02-cdq-divide-and-conquer/images/split.svg`]: cdqTable(),
   [`${base}/01-offline-queries/images/sweep.svg`]: offlineDistinctTrace(),
 };
