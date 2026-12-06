@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="908" height="302" viewBox="0 0 908 302" role="img" aria-label="Hungarian algorithm on rows 9 2 7 8 · 6 4 3 7 · 5 8 1 8 · 7 6 9 4">
+<title>Hungarian algorithm on rows 9 2 7 8 · 6 4 3 7 · 5 8 1 8 · 7 6 9 4</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="908" height="302" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Hungarian algorithm on rows 9 2 7 8 · 6 4 3 7 · 5 8 1 8 · 7 6 9 4</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">add one row at a time; raise potentials by δ until a free column is tight; c[i][j] − u[i] − v[j] ≥ 0 always</text>
+<rect x="24" y="74" width="90" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">row added</text>
+<rect x="114" y="74" width="250" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">potential raises (δ, column reached)</text>
+<rect x="364" y="74" width="140" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="374" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">row potentials</text>
+<rect x="504" y="74" width="150" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">column potentials</text>
+<rect x="654" y="74" width="230" height="34" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="664" y="92" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">assignment</text>
+<rect x="24" y="108" width="90" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r0</text>
+<rect x="114" y="108" width="250" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">δ=2→c1</text>
+<rect x="364" y="108" width="140" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="374" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">u = 2 0 0 0</text>
+<rect x="504" y="108" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">v = 0 0 0 0</text>
+<rect x="654" y="108" width="230" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664" y="126" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r0→c1</text>
+<rect x="24" y="142" width="90" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r1</text>
+<rect x="114" y="142" width="250" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">δ=3→c2</text>
+<rect x="364" y="142" width="140" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="374" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">u = 2 3 0 0</text>
+<rect x="504" y="142" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">v = 0 0 0 0</text>
+<rect x="654" y="142" width="230" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664" y="160" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r0→c1 r1→c2</text>
+<rect x="24" y="176" width="90" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r2</text>
+<rect x="114" y="176" width="250" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">δ=1→c2, δ=1→c1, δ=2→c0</text>
+<rect x="364" y="176" width="140" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="374" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">u = 4 6 4 0</text>
+<rect x="504" y="176" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">v = 0 -2 -3 0</text>
+<rect x="654" y="176" width="230" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664" y="194" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r0→c1 r1→c0 r2→c2</text>
+<rect x="24" y="210" width="90" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r3</text>
+<rect x="114" y="210" width="250" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">δ=4→c3</text>
+<rect x="364" y="210" width="140" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="374" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">u = 4 6 4 4</text>
+<rect x="504" y="210" width="150" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">v = 0 -2 -3 0</text>
+<rect x="654" y="210" width="230" height="34" rx="0" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="664" y="228" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">r0→c1 r1→c0 r2→c2 r3→c3</text>
+<rect x="24" y="244" width="90" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="34" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<rect x="114" y="244" width="250" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="124" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Σ u + Σ v = 13 (LP duality)</text>
+<rect x="364" y="244" width="140" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="374" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<rect x="504" y="244" width="150" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="514" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<rect x="654" y="244" width="230" height="34" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="664" y="262" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">cost = 13</text>
+</svg>

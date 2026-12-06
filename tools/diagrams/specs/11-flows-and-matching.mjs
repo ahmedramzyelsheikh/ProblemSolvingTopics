@@ -294,7 +294,70 @@ function kuhnTable() {
   });
 }
 
+function hungarianTable() {
+  const cost = [[9, 2, 7, 8], [6, 4, 3, 7], [5, 8, 1, 8], [7, 6, 9, 4]];
+  const n = 4;
+  const u = Array(n + 1).fill(0);
+  const v = Array(n + 1).fill(0);
+  const owner = Array(n + 1).fill(0);
+  const way = Array(n + 1).fill(0);
+  const rows = [];
+  for (let row = 1; row <= n; row++) {
+    owner[0] = row;
+    let column = 0;
+    const best = Array(n + 1).fill(Infinity);
+    const used = Array(n + 1).fill(false);
+    const deltas = [];
+    do {
+      used[column] = true;
+      const i = owner[column];
+      let delta = Infinity;
+      let next = 0;
+      for (let j = 1; j <= n; j++) {
+        if (used[j]) continue;
+        const reduced = cost[i - 1][j - 1] - u[i] - v[j];
+        if (reduced < best[j]) {
+          best[j] = reduced;
+          way[j] = column;
+        }
+        if (best[j] < delta) {
+          delta = best[j];
+          next = j;
+        }
+      }
+      for (let j = 0; j <= n; j++) {
+        if (used[j]) {
+          u[owner[j]] += delta;
+          v[j] -= delta;
+        } else best[j] -= delta;
+      }
+      deltas.push(`δ=${delta}→c${next - 1}`);
+      column = next;
+    } while (owner[column] !== 0);
+    do {
+      const previous = way[column];
+      owner[column] = owner[previous];
+      column = previous;
+    } while (column !== 0);
+    const assignment = [];
+    for (let j = 1; j <= n; j++) if (owner[j]) assignment.push(`r${owner[j] - 1}→c${j - 1}`);
+    assignment.sort();
+    rows.push([`r${row - 1}`, deltas.join(', '), `u = ${u.slice(1).join(' ')}`, `v = ${v.slice(1).join(' ')}`, assignment.join(' ')]);
+  }
+  const total = owner.slice(1).reduce((sum, r, j) => sum + (r ? cost[r - 1][j] : 0), 0);
+  rows.push(['', `Σ u + Σ v = ${u.slice(1).reduce((a, b) => a + b, 0) + v.slice(1).reduce((a, b) => a + b, 0)} (LP duality)`, '', '', `cost = ${total}`]);
+  return table({
+    title: 'Hungarian algorithm on rows 9 2 7 8 · 6 4 3 7 · 5 8 1 8 · 7 6 9 4',
+    subtitle: 'add one row at a time; raise potentials by δ until a free column is tight; c[i][j] − u[i] − v[j] ≥ 0 always',
+    columns: ['row added', 'potential raises (δ, column reached)', 'row potentials', 'column potentials', 'assignment'],
+    columnWidths: [90, 250, 140, 150, 230],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/06-hungarian-algorithm/images/potentials.svg`]: hungarianTable(),
   [`${base}/05-bipartite-matching/images/kuhn.svg`]: kuhnTable(),
   [`${base}/04-min-cost-max-flow/images/shortest-paths.svg`]: minCostFlowTable(),
   [`${base}/03-min-cut/images/project-selection.svg`]: closureTable(),
