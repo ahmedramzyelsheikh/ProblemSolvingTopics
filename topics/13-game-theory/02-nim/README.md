@@ -101,6 +101,8 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
 | [Codeforces 812E · Sagheer and Apple Tree](https://codeforces.com/problemset/problem/812/E) | 2300 | [04.01](../../04-trees-dsu-tries/01-tree-traversals/README.md) | staircase Nim on depth parity, count swaps with a hash map |
+| [Codeforces 15C · Industrial Nim](https://codeforces.com/problemset/problem/15/C) | 2000 | [01.10](../../01-core-techniques/10-bit-manipulation/README.md) | XOR of a range of consecutive integers in `O(1)` |
+| [Codeforces 662A · Gambling Nim](https://codeforces.com/problemset/problem/662/A) | 2400 | [03.17](../../03-math/17-gaussian-elimination-and-xor-basis/README.md) | probability that a random choice has XOR 0, via a XOR basis |
 
 ## 8. Exercises
 

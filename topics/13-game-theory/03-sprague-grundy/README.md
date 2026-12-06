@@ -105,6 +105,7 @@ Solve in order. **Pure** problems need only this topic; **mix** problems also ne
 | Problem | Level | Earlier topics | Focus |
 |---|---|---|---|
 | [Codeforces 850C · Arpa and a game with Mojtaba](https://codeforces.com/problemset/problem/850/C) | 2200 | [03.03](../../03-math/03-factorization-and-divisors/README.md), [01.10](../../01-core-techniques/10-bit-manipulation/README.md) | one game per prime, state = bitmask of exponents, memoised `mex` |
+| [Codeforces 2004E · Not a Nim Problem](https://codeforces.com/problemset/problem/2004/E) | 2100 | [03.02](../../03-math/02-primes-and-sieves/README.md) | Grundy values by smallest prime factor, found from a table |
 | [Codeforces 1823E · Removing Graph](https://codeforces.com/problemset/problem/1823/E) | 2500 | [05.03](../../05-graph-traversal/03-depth-first-search-and-components/README.md) | every component is a cycle; Grundy values of cycles by length |
 
 ## 8. Exercises
