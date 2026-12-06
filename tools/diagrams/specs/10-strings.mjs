@@ -255,7 +255,36 @@ function ahoCorasickPicture() {
   return svg(Math.max(940, 160 + leaf * 220), 470 + notes.length * 22 + 10, parts.join('\n'), 'Aho–Corasick automaton');
 }
 
+function suffixArrayTable() {
+  const s = 'abaabab';
+  const n = s.length;
+  const sa = [...Array(n).keys()].sort((a, b) => (s.slice(a) < s.slice(b) ? -1 : 1));
+  const lcp = sa.map((start, i) => {
+    if (i === 0) return null;
+    const prev = sa[i - 1];
+    let k = 0;
+    while (start + k < n && prev + k < n && s[start + k] === s[prev + k]) k++;
+    return k;
+  });
+  const rows = sa.map((start, i) => {
+    const fresh = n - start - (lcp[i] ?? 0);
+    const shared = s.slice(start, start + (lcp[i] ?? 0));
+    return [String(i), String(start), s.slice(start), lcp[i] === null ? '—' : `${lcp[i]}${shared ? ` (${shared})` : ''}`, String(fresh)];
+  });
+  const total = (n * (n + 1)) / 2 - lcp.reduce((a, b) => a + (b ?? 0), 0);
+  rows.push(['', '', '', `Σ lcp = ${lcp.reduce((a, b) => a + (b ?? 0), 0)}`, `${total} distinct`]);
+  return table({
+    title: 'Suffix array and LCP of "abaabab"',
+    subtitle: 'sorted suffixes with the common prefix of each and the one before it (the code stores it as lcp[i − 1]); each adds n − sa[i] − lcp new',
+    columns: ['rank', 'sa', 'suffix', 'lcp with previous', 'new substrings'],
+    columnWidths: [70, 60, 150, 190, 150],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/06-suffix-array/images/suffix-array.svg`]: suffixArrayTable(),
   [`${base}/05-aho-corasick/images/automaton.svg`]: ahoCorasickPicture(),
   [`${base}/01-string-hashing/images/prefix-hashes.svg`]: prefixHashTable(),
   [`${base}/02-prefix-function/images/prefix-function.svg`]: prefixFunctionTrace(),
