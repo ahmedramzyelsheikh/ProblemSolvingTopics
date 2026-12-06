@@ -124,7 +124,51 @@ function misereTable() {
   });
 }
 
+function alphaBetaTable() {
+  // A complete binary tree of depth 3: root MAX, then MIN, then MAX, leaves below.
+  const leaves = [3, 5, 6, 9, 1, 2, 0, -1];
+  const rows = [];
+  const fmt = (x) => (x === -Infinity ? '−∞' : x === Infinity ? '+∞' : String(x));
+  const search = (depth, index, alpha, beta, maximizing) => {
+    const name = depth === 3 ? `leaf ${leaves[index]}` : `${maximizing ? 'MAX' : 'MIN'} ${'ABCDEFG'[(1 << depth) - 1 + index]}`;
+    if (depth === 3) {
+      rows.push([`${'  '.repeat(depth)}${name}`, fmt(alpha), fmt(beta), String(leaves[index]), '']);
+      return leaves[index];
+    }
+    let best = maximizing ? -Infinity : Infinity;
+    const row = [`${'  '.repeat(depth)}${name}`, fmt(alpha), fmt(beta), '', ''];
+    rows.push(row);
+    for (let c = 0; c < 2; c++) {
+      const v = search(depth + 1, index * 2 + c, alpha, beta, !maximizing);
+      if (maximizing) {
+        best = Math.max(best, v);
+        alpha = Math.max(alpha, best);
+      } else {
+        best = Math.min(best, v);
+        beta = Math.min(beta, best);
+      }
+      if (alpha >= beta && c === 0) {
+        row[4] = `cut: α = ${fmt(alpha)} ≥ β = ${fmt(beta)}, right child skipped`;
+        break;
+      }
+    }
+    row[3] = fmt(best);
+    return best;
+  };
+  const value = search(0, 0, -Infinity, Infinity, true);
+  rows.push(['root value', '', '', String(value), `minimax gives the same ${value}; ${leaves.length} leaves, fewer visited`]);
+  return table({
+    title: 'Alpha-beta on a depth-3 tree with leaves 3 5 6 9 1 2 0 −1',
+    subtitle: 'α = what MAX is already guaranteed, β = what MIN is already guaranteed; once α ≥ β the rest of the node is irrelevant',
+    columns: ['node (depth-first)', 'α on entry', 'β on entry', 'value', 'pruning'],
+    columnWidths: [170, 100, 100, 80, 400],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, i === rows.length - 1 ? color.greenFill : r[4] ? color.yellowFill : color.background])),
+  });
+}
+
 export default {
+  [`${base}/05-minimax-alpha-beta/images/alpha-beta.svg`]: alphaBetaTable(),
   [`${base}/04-misere-games/images/misere-nim.svg`]: misereTable(),
   [`${base}/03-sprague-grundy/images/mex.svg`]: grundyTable(),
   [`${base}/02-nim/images/xor.svg`]: nimTable(),
