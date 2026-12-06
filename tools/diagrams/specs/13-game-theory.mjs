@@ -86,7 +86,46 @@ function grundyTable() {
   });
 }
 
+function misereTable() {
+  const memo = new Map();
+  const solve = (heaps, misere) => {
+    const key = `${misere}:${[...heaps].sort().join(',')}`;
+    if (memo.has(key)) return memo.get(key);
+    let any = false;
+    let win = false;
+    heaps.forEach((h, i) => {
+      for (let t = 1; t <= h; t++) {
+        any = true;
+        const next = [...heaps];
+        next[i] -= t;
+        if (!solve(next, misere)) win = true;
+      }
+    });
+    const result = any ? win : misere;
+    memo.set(key, result);
+    return result;
+  };
+  const positions = [[1], [1, 1], [1, 1, 1], [2], [2, 2], [1, 2], [1, 1, 2], [1, 2, 3], [2, 3], [1, 1, 1, 1]];
+  const rows = positions.map((heaps) => {
+    const x = heaps.reduce((a, b) => a ^ b, 0);
+    const allSmall = heaps.every((h) => h <= 1);
+    const rule = allSmall ? `all ≤ 1: ${heaps.length} ones → ${heaps.length % 2 ? 'odd → L' : 'even → W'}` : `some heap ≥ 2: XOR ${x} → ${x ? 'W' : 'L'}`;
+    const normal = solve(heaps, false) ? 'W' : 'L';
+    const misere = solve(heaps, true) ? 'W' : 'L';
+    return [heaps.join(', '), String(x), normal, misere, rule];
+  });
+  return table({
+    title: 'Normal Nim vs misère Nim on small positions (searched exhaustively)',
+    subtitle: 'the two differ only when every heap has at most one stone; then parity of the 1-heaps decides',
+    columns: ['heaps', 'XOR', 'normal', 'misère', 'misère rule'],
+    columnWidths: [120, 70, 90, 90, 330],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, r[2] !== r[3] ? color.yellowFill : color.background])),
+  });
+}
+
 export default {
+  [`${base}/04-misere-games/images/misere-nim.svg`]: misereTable(),
   [`${base}/03-sprague-grundy/images/mex.svg`]: grundyTable(),
   [`${base}/02-nim/images/xor.svg`]: nimTable(),
   [`${base}/01-winning-and-losing-states/images/subtraction-game.svg`]: subtractionTrace(),
