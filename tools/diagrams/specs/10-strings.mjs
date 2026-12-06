@@ -389,7 +389,86 @@ function eertreeTable() {
   });
 }
 
+function duvalRows(s) {
+  const rows = [];
+  let i = 0;
+  while (i < s.length) {
+    let j = i + 1;
+    let k = i;
+    const steps = [];
+    while (j < s.length && s[k] <= s[j]) {
+      steps.push(`${s[k]}${s[k] < s[j] ? '<' : '='}${s[j]}`);
+      k = s[k] < s[j] ? i : k + 1;
+      j++;
+    }
+    const stop = j < s.length ? `${s[k]}>${s[j]} stop` : 'end';
+    const emitted = [];
+    const start = i;
+    while (i <= k) {
+      emitted.push(s.slice(i, i + j - k));
+      i += j - k;
+    }
+    rows.push({ start, j, k, steps, stop, emitted });
+  }
+  return rows;
+}
+
+function lyndonTable() {
+  const s = 'abbaabbaab';
+  const rows = duvalRows(s).map((r) => [
+    String(r.start),
+    `${s.slice(r.start, r.j)}`,
+    `${r.steps.join(' ')} · ${r.stop}`,
+    String(r.j - r.k),
+    r.emitted.join(' | '),
+  ]);
+  return table({
+    title: 'Duval\'s algorithm on "abbaabbaab"',
+    subtitle: 'grow s[i, j) while it stays a power of a Lyndon word plus a prefix; on s[k] > s[j] emit the whole copies',
+    columns: ['i', 'scanned s[i, j)', 'comparisons s[k] vs s[j]', 'period j − k', 'factors emitted'],
+    columnWidths: [50, 150, 330, 110, 170],
+    rows,
+    rowFills: Object.fromEntries(rows.map((_, i) => [i, color.greenFill])),
+  });
+}
+
+function minimumRotationTable() {
+  const s = 'bbaaccaadd';
+  const n = s.length;
+  const t = s + s;
+  const rows = [];
+  let i = 0;
+  let answer = 0;
+  while (i < n) {
+    answer = i;
+    let j = i + 1;
+    let k = i;
+    while (j < 2 * n && t[k] <= t[j]) {
+      k = t[k] < t[j] ? i : k + 1;
+      j++;
+    }
+    const factors = [];
+    const start = i;
+    while (i <= k) {
+      factors.push(t.slice(i, i + j - k));
+      i += j - k;
+    }
+    rows.push([String(start), factors.join(' | '), i < n ? `next factor starts at ${i} < n` : `${i} ≥ n: stop`, `candidate ${answer}`]);
+  }
+  rows.push(['', `rotation from ${answer}`, `${t.slice(answer, answer + n)}`, 'minimal']);
+  return table({
+    title: 'Minimum rotation of "bbaaccaadd" via Duval on s + s',
+    subtitle: 'the minimal rotation starts at the last Lyndon factor of s + s that begins before n',
+    columns: ['i', 'Lyndon factors of s + s', 'continue?', 'answer'],
+    columnWidths: [50, 300, 230, 130],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/09-lyndon-factorization/images/duval.svg`]: lyndonTable(),
+  [`${base}/10-minimum-rotation/images/rotation.svg`]: minimumRotationTable(),
   [`${base}/08-palindromic-tree/images/eertree.svg`]: eertreeTable(),
   [`${base}/07-suffix-automaton/images/states.svg`]: suffixAutomatonTable(),
   [`${base}/06-suffix-array/images/suffix-array.svg`]: suffixArrayTable(),
