@@ -114,7 +114,45 @@ function parallelBinarySearchTable() {
   });
 }
 
+function subsetSumTrace() {
+  const weights = [3, 5, 9];
+  const limit = 20;
+  let bits = Array(limit + 1).fill(0);
+  bits[0] = 1;
+  const steps = [{ caption: 'start', values: bits.map(String), fills: { 0: color.greenFill }, note: 'only the empty sum 0' }];
+  for (const w of weights) {
+    const next = [...bits];
+    const fresh = {};
+    for (let s = limit; s >= w; s--) {
+      if (bits[s - w] && !bits[s]) {
+        next[s] = 1;
+        fresh[s] = color.yellowFill;
+      }
+    }
+    bits = next;
+    const fills = {};
+    bits.forEach((b, s) => {
+      if (b) fills[s] = fresh[s] ?? color.greenFill;
+    });
+    steps.push({ caption: `|= << ${w}`, values: bits.map(String), fills, note: `bits |= bits << ${w}: ${Object.keys(fresh).length} new sum${Object.keys(fresh).length === 1 ? '' : 's'}` });
+  }
+  return arrayTrace({
+    title: 'Subset sums with a bitset: weights 3, 5, 9, sums up to 20',
+    subtitle: 'one shift-and-OR per weight updates 64 sums per machine operation: O(n · W / 64)',
+    values: bits.map(String),
+    steps,
+    cellWidth: 32,
+    captionWidth: 80,
+    noteWidth: 290,
+    legendItems: [
+      { fill: color.greenFill, label: 'reachable before' },
+      { fill: color.yellowFill, label: 'new with this weight' },
+    ],
+  });
+}
+
 export default {
+  [`${base}/04-bitset-optimisation/images/subset-sums.svg`]: subsetSumTrace(),
   [`${base}/03-parallel-binary-search/images/rounds.svg`]: parallelBinarySearchTable(),
   [`${base}/02-cdq-divide-and-conquer/images/split.svg`]: cdqTable(),
   [`${base}/01-offline-queries/images/sweep.svg`]: offlineDistinctTrace(),
