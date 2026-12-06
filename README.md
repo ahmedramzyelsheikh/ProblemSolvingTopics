@@ -56,7 +56,7 @@ flowchart LR
 | [11 · Flows and matching](topics/11-flows-and-matching/README.md) | ✅ Edmonds–Karp, ✅ Dinic, ✅ min cut, ✅ min-cost max-flow, ✅ Kuhn and Hopcroft–Karp, ✅ Hungarian algorithm, ✅ flows with demands, ✅ general matching (blossom) | ✅ |
 | [12 · Geometry](topics/12-geometry/README.md) | ✅ vectors, ✅ cross and dot products, ✅ orientation, ✅ segment intersection, ✅ polygon area, ✅ point in polygon, ✅ convex hull, ✅ rotating calipers, ✅ closest pair, ✅ Pick's theorem, ✅ half-plane intersection, ✅ circles | ✅ |
 | [13 · Game theory](topics/13-game-theory/README.md) | ✅ winning and losing states, ✅ Nim, ✅ Sprague–Grundy, ✅ misère games, ✅ minimax with alpha-beta pruning | ✅ |
-| 14 · Advanced techniques | offline queries, CDQ divide and conquer, parallel binary search, bitset optimisation, randomised algorithms, interactive and constructive problems | ⏳ |
+| [14 · Advanced techniques](topics/14-advanced-techniques/README.md) | ✅ offline queries, CDQ divide and conquer, parallel binary search, bitset optimisation, randomised algorithms, interactive and constructive problems | ⏳ |
 | 15 · Interview patterns | the LeetCode pattern map, Blind 75 / NeetCode 150 mapped to the topics above, LRU and LFU caches, how to present a solution | ⏳ |
 
 ## Repository layout
