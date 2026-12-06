@@ -64,7 +64,30 @@ function nimTable() {
   });
 }
 
+function grundyTable() {
+  const moves = [1, 3, 4];
+  const g = [];
+  const rows = [];
+  for (let i = 0; i <= 10; i++) {
+    const options = moves.filter((m) => m <= i).map((m) => g[i - m]);
+    let mex = 0;
+    while (options.includes(mex)) mex++;
+    g.push(mex);
+    rows.push([String(i), moves.filter((m) => m <= i).map((m) => `g(${i - m})=${g[i - m]}`).join(', ') || '— (no move)', `{${[...new Set(options)].sort((a, b) => a - b).join(', ')}}`, String(mex), mex ? 'W' : 'L']);
+  }
+  rows.push(['3 + 5 + 9', `g(3) ⊕ g(5) ⊕ g(9) = ${g[3]} ⊕ ${g[5]} ⊕ ${g[9]}`, '', String(g[3] ^ g[5] ^ g[9]), g[3] ^ g[5] ^ g[9] ? 'W' : 'L']);
+  return table({
+    title: 'Grundy numbers of the subtraction game {1, 3, 4}',
+    subtitle: 'g(n) = mex of the values reachable in one move; g = 0 exactly at the losing positions; sums of games XOR',
+    columns: ['heap', 'moves reach', 'reachable values', 'g = mex', 'alone'],
+    columnWidths: [90, 330, 160, 90, 70],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, i === rows.length - 1 ? color.yellowFill : r[3] === '0' ? color.redFill : color.background])),
+  });
+}
+
 export default {
+  [`${base}/03-sprague-grundy/images/mex.svg`]: grundyTable(),
   [`${base}/02-nim/images/xor.svg`]: nimTable(),
   [`${base}/01-winning-and-losing-states/images/subtraction-game.svg`]: subtractionTrace(),
 };
