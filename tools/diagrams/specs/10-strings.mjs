@@ -1,4 +1,4 @@
-import { arrayTrace, color, table } from '../lib.mjs';
+import { arrayTrace, circle, color, line, path, svg, table, text } from '../lib.mjs';
 
 const base = 'topics/10-strings';
 
@@ -170,7 +170,93 @@ function manacherTrace() {
   });
 }
 
+function ahoCorasickPicture() {
+  const patterns = ['he', 'she', 'his', 'hers'];
+  const children = [new Map()];
+  const label = [''];
+  const word = [null];
+  for (const p of patterns) {
+    let v = 0;
+    for (const c of p) {
+      if (!children[v].has(c)) {
+        children.push(new Map());
+        label.push(label[v] + c);
+        word.push(null);
+        children[v].set(c, children.length - 1);
+      }
+      v = children[v].get(c);
+    }
+    word[v] = p;
+  }
+  const n = children.length;
+  const link = Array(n).fill(0);
+  const order = [0];
+  for (let head = 0; head < order.length; head++) {
+    const v = order[head];
+    for (const [c, u] of [...children[v]].sort()) {
+      if (v !== 0) {
+        let f = link[v];
+        while (f !== 0 && !children[f].has(c)) f = link[f];
+        link[u] = children[f].has(c) && children[f].get(c) !== u ? children[f].get(c) : 0;
+      }
+      order.push(u);
+    }
+  }
+  const depth = label.map((l) => l.length);
+  const x = Array(n).fill(0);
+  let leaf = 0;
+  const place = (v) => {
+    const kids = [...children[v]].sort().map(([, u]) => u);
+    if (!kids.length) {
+      x[v] = leaf++;
+      return;
+    }
+    kids.forEach(place);
+    x[v] = (x[kids[0]] + x[kids[kids.length - 1]]) / 2;
+  };
+  place(0);
+  const px = (v) => 160 + x[v] * 220;
+  const py = (v) => 100 + depth[v] * 80;
+  const parts = [
+    text(24, 28, 'Aho–Corasick automaton of he, she, his, hers', { size: 18, weight: 'bold' }),
+    text(24, 52, 'trie edges (black) + suffix links (dashed blue) to the longest proper suffix that is also in the trie; links to the root are omitted', { size: 13, fill: color.muted }),
+  ];
+  for (let v = 0; v < n; v++) {
+    for (const [c, u] of children[v]) {
+      parts.push(line(px(v), py(v) + 18, px(u), py(u) - 18, { stroke: color.text }));
+      parts.push(text((px(v) + px(u)) / 2 + (px(u) >= px(v) ? 8 : -14), (py(v) + py(u)) / 2, c, { size: 14, weight: 'bold', monospace: true, fill: color.purple }));
+    }
+  }
+  for (let v = 1; v < n; v++) {
+    if (link[v] === 0) continue;
+    const [x1, y1, x2, y2] = [px(v), py(v), px(link[v]), py(link[v])];
+    const below = x2 < x1 - 200 && depth[v] >= 3;
+    const mx = below ? (x1 + x2) / 2 : (x1 + x2) / 2 + (y2 - y1) * 0.25;
+    const my = below ? Math.max(y1, y2) + 130 : (y1 + y2) / 2 - (x2 - x1) * 0.12;
+    const towards = (cx, cy, r) => {
+      const d = Math.hypot(mx - cx, my - cy);
+      return [(cx + ((mx - cx) / d) * r).toFixed(1), (cy + ((my - cy) / d) * r).toFixed(1)];
+    };
+    const [sx, sy] = towards(x1, y1, 18);
+    const [ex, ey] = towards(x2, y2, 21);
+    parts.push(path(`M ${sx} ${sy} Q ${mx.toFixed(1)} ${my.toFixed(1)} ${ex} ${ey}`, { stroke: color.blue, dash: '5 4', arrow: 'arrow-blue', strokeWidth: 1.6 }));
+  }
+  for (let v = 0; v < n; v++) {
+    parts.push(circle(px(v), py(v), 18, { fill: word[v] ? color.greenFill : color.background, stroke: word[v] ? color.green : color.muted, strokeWidth: word[v] ? 2.5 : 1.2 }));
+    parts.push(text(px(v), py(v) + 1, v === 0 ? 'ε' : label[v], { anchor: 'middle', size: 12, monospace: true }));
+  }
+  const notes = [
+    'text "ushers": states ε →u ε →s s →h sh →e she →r her →s hers',
+    '  at "she" the suffix link reaches "he": "she" and "he" both end at position 3',
+    '  "she" has no r-edge, so go(she, r) = go(he, r) = her; at "hers" one more pattern ends',
+    'green = a pattern ends at this node',
+  ];
+  notes.forEach((t, k) => parts.push(text(24, 470 + k * 22, t, { size: 13, monospace: k < 3, fill: k === 3 ? color.green : color.text })));
+  return svg(Math.max(940, 160 + leaf * 220), 470 + notes.length * 22 + 10, parts.join('\n'), 'Aho–Corasick automaton');
+}
+
 export default {
+  [`${base}/05-aho-corasick/images/automaton.svg`]: ahoCorasickPicture(),
   [`${base}/01-string-hashing/images/prefix-hashes.svg`]: prefixHashTable(),
   [`${base}/02-prefix-function/images/prefix-function.svg`]: prefixFunctionTrace(),
   [`${base}/03-z-function/images/z-function.svg`]: zFunctionTrace(),
