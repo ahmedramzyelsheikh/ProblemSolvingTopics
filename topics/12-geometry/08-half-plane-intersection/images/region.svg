@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1000" height="450" viewBox="0 0 1000 450" role="img" aria-label="Half-plane intersection">
+<title>Half-plane intersection</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="450" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Half-plane intersection: the region satisfying every constraint</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">sort the boundary lines by angle; a deque keeps the lines that still contribute an edge</text>
+<line x1="34" y1="426" x2="34" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="70" y1="426" x2="70" y2="102" stroke="#d0d7de" stroke-width="1.4"/>
+<line x1="106" y1="426" x2="106" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="142" y1="426" x2="142" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="178" y1="426" x2="178" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="214" y1="426" x2="214" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="250" y1="426" x2="250" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="286" y1="426" x2="286" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="322" y1="426" x2="322" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="358" y1="426" x2="358" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="394" y1="426" x2="394" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="426" x2="394" y2="426" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="390" x2="394" y2="390" stroke="#d0d7de" stroke-width="1.4"/>
+<line x1="34" y1="354" x2="394" y2="354" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="318" x2="394" y2="318" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="282" x2="394" y2="282" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="246" x2="394" y2="246" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="210" x2="394" y2="210" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="174" x2="394" y2="174" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="138" x2="394" y2="138" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="34" y1="102" x2="394" y2="102" stroke="#d0d7de" stroke-width="0.6"/>
+<path d="M 70.0 282.0 L 70.0 390.0 L 232.0 390.0 L 262.0 330.0 L 142.0 210.0 Z" fill="#dafbe1" stroke="#1a7f37" stroke-width="3"/>
+<line x1="70" y1="426" x2="70" y2="102" stroke="#0969da" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="560" y="120" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">x ≥ 0</text>
+<line x1="34" y1="390" x2="394" y2="390" stroke="#8250df" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="560" y="146" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#8250df">y ≥ 0</text>
+<line x1="34" y1="102" x2="358" y2="426" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="560" y="172" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#bc4c00">x + y ≤ 7</text>
+<line x1="34" y1="318" x2="250" y2="102" stroke="#cf222e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="560" y="198" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#cf222e">y ≤ x + 3</text>
+<line x1="214" y1="426" x2="376" y2="102" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="560" y="224" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#59636e">2x − y ≤ 9</text>
+<circle cx="70" cy="282" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="70" cy="390" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="232" cy="390" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="262" cy="330" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="142" cy="210" r="4.5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<text x="560" y="270" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">feasible region: 5 vertices, area 18.42</text>
+<text x="560" y="294" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">every constraint is a line with its allowed side;</text>
+<text x="560" y="318" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">each vertex is the intersection of two neighbours</text>
+<text x="560" y="342" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">in angular order — O(n log n) with the deque</text>
+</svg>

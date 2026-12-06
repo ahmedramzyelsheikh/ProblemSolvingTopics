@@ -303,7 +303,62 @@ function closestPairPicture() {
   return svg(1000, 445, parts.join('\n'), 'Closest pair');
 }
 
+function halfPlanePicture() {
+  // Each constraint a·x + b·y ≤ c.
+  const constraints = [
+    { a: -1, b: 0, c: 0, label: 'x ≥ 0' },
+    { a: 0, b: -1, c: 0, label: 'y ≥ 0' },
+    { a: 1, b: 1, c: 7, label: 'x + y ≤ 7' },
+    { a: -1, b: 1, c: 3, label: 'y ≤ x + 3' },
+    { a: 2, b: -1, c: 9, label: '2x − y ≤ 9' },
+  ];
+  let polygon = [[-1, -1], [9, -1], [9, 8], [-1, 8]];
+  for (const { a, b, c } of constraints) {
+    const inside = ([x, y]) => a * x + b * y <= c + 1e-12;
+    const next = [];
+    polygon.forEach((p, i) => {
+      const q = polygon[(i + 1) % polygon.length];
+      if (inside(p)) next.push(p);
+      if (inside(p) !== inside(q)) {
+        const t = (c - a * p[0] - b * p[1]) / (a * (q[0] - p[0]) + b * (q[1] - p[1]));
+        next.push([p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])]);
+      }
+    });
+    polygon = next;
+  }
+  const f = frame(70, 390, 36);
+  const parts = [
+    text(24, 28, 'Half-plane intersection: the region satisfying every constraint', { size: 18, weight: 'bold' }),
+    text(24, 52, 'sort the boundary lines by angle; a deque keeps the lines that still contribute an edge', { size: 13, fill: color.muted }),
+  ];
+  parts.push(...grid(f, -1, 9, -1, 8));
+  parts.push(path(polygonPath(f, polygon), { fill: color.greenFill, stroke: color.green, strokeWidth: 3 }));
+  const palette = [color.blue, color.purple, color.orange, color.red, color.muted];
+  constraints.forEach(({ a, b, c, label }, k) => {
+    // Clip the line a·x + b·y = c to the drawing box.
+    const ends = [];
+    for (const x of [-1, 9]) if (b !== 0) ends.push([x, (c - a * x) / b]);
+    for (const y of [-1, 8]) if (a !== 0) ends.push([(c - b * y) / a, y]);
+    const visible = ends.filter(([x, y]) => x >= -1 - 1e-9 && x <= 9 + 1e-9 && y >= -1 - 1e-9 && y <= 8 + 1e-9);
+    if (visible.length >= 2) {
+      const [p, q] = visible;
+      parts.push(line(f.px(p[0]), f.py(p[1]), f.px(q[0]), f.py(q[1]), { stroke: palette[k], strokeWidth: 1.5, dash: '6 4' }));
+    }
+    parts.push(text(560, 120 + k * 26, label, { size: 14, monospace: true, fill: palette[k], weight: 'bold' }));
+  });
+  polygon.forEach(([x, y]) => parts.push(circle(f.px(x), f.py(y), 4.5, { fill: color.green, stroke: color.green })));
+  const area = Math.abs(polygon.reduce((s, p, i) => s + p[0] * polygon[(i + 1) % polygon.length][1] - p[1] * polygon[(i + 1) % polygon.length][0], 0)) / 2;
+  [
+    `feasible region: ${polygon.length} vertices, area ${area.toFixed(2)}`,
+    'every constraint is a line with its allowed side;',
+    'each vertex is the intersection of two neighbours',
+    'in angular order — O(n log n) with the deque',
+  ].forEach((t, k) => parts.push(text(560, 270 + k * 24, t, { size: 13, fill: k === 0 ? color.green : color.muted })));
+  return svg(1000, 450, parts.join('\n'), 'Half-plane intersection');
+}
+
 export default {
+  [`${base}/08-half-plane-intersection/images/region.svg`]: halfPlanePicture(),
   [`${base}/07-closest-pair/images/strip.svg`]: closestPairPicture(),
   [`${base}/06-rotating-calipers/images/antipodal.svg`]: caliperTable(),
   [`${base}/05-convex-hull/images/monotone-chain.svg`]: monotoneChainTable(),
