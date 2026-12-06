@@ -275,7 +275,7 @@ function suffixArrayTable() {
   rows.push(['', '', '', `Σ lcp = ${lcp.reduce((a, b) => a + (b ?? 0), 0)}`, `${total} distinct`]);
   return table({
     title: 'Suffix array and LCP of "abaabab"',
-    subtitle: 'sorted suffixes with the common prefix of each and the one before it (the code stores it as lcp[i − 1]); each adds n − sa[i] − lcp new',
+    subtitle: 'lcp = common prefix with the suffix above (stored as lcp[rank − 1]); each suffix adds n − sa − lcp new',
     columns: ['rank', 'sa', 'suffix', 'lcp with previous', 'new substrings'],
     columnWidths: [70, 60, 150, 190, 150],
     rows,
@@ -283,7 +283,72 @@ function suffixArrayTable() {
   });
 }
 
+function suffixAutomatonTable() {
+  const s = 'abcbc';
+  const len = [0];
+  const link = [-1];
+  const next = [new Map()];
+  let last = 0;
+  for (const c of s) {
+    const cur = len.push(len[last] + 1) - 1;
+    link.push(0);
+    next.push(new Map());
+    let p = last;
+    while (p >= 0 && !next[p].has(c)) {
+      next[p].set(c, cur);
+      p = link[p];
+    }
+    if (p >= 0) {
+      const q = next[p].get(c);
+      if (len[p] + 1 === len[q]) link[cur] = q;
+      else {
+        const clone = len.push(len[p] + 1) - 1;
+        link.push(link[q]);
+        next.push(new Map(next[q]));
+        while (p >= 0 && next[p].get(c) === q) {
+          next[p].set(c, clone);
+          p = link[p];
+        }
+        link[q] = clone;
+        link[cur] = clone;
+      }
+    }
+    last = cur;
+  }
+  const classes = len.map(() => []);
+  const seen = new Set();
+  for (let i = 0; i < s.length; i++) {
+    for (let j = i + 1; j <= s.length; j++) {
+      const t = s.slice(i, j);
+      if (seen.has(t)) continue;
+      seen.add(t);
+      let v = 0;
+      for (const c of t) v = next[v].get(c);
+      classes[v].push(t);
+    }
+  }
+  const ends = (t) => {
+    const out = [];
+    for (let i = 0; i + t.length <= s.length; i++) if (s.slice(i, i + t.length) === t) out.push(i + t.length - 1);
+    return out;
+  };
+  const rows = len.map((l, v) => {
+    const members = classes[v].sort((a, b) => a.length - b.length);
+    const endpos = v === 0 ? 'all' : `{${ends(members[0]).join(', ')}}`;
+    const moves = [...next[v]].sort().map(([c, u]) => `${c}→${u}`).join(' ');
+    return [String(v), String(l), v === 0 ? '—' : String(link[v]), v === 0 ? 'ε' : members.join(', '), endpos, moves];
+  });
+  return table({
+    title: 'Suffix automaton of "abcbc": 8 states for 12 distinct substrings',
+    subtitle: 'a state = substrings with the same end positions; they are suffixes of each other with lengths len(link) + 1 … len',
+    columns: ['state', 'len', 'link', 'substrings in the class', 'endpos', 'transitions'],
+    columnWidths: [60, 50, 50, 220, 90, 170],
+    rows,
+  });
+}
+
 export default {
+  [`${base}/07-suffix-automaton/images/states.svg`]: suffixAutomatonTable(),
   [`${base}/06-suffix-array/images/suffix-array.svg`]: suffixArrayTable(),
   [`${base}/05-aho-corasick/images/automaton.svg`]: ahoCorasickPicture(),
   [`${base}/01-string-hashing/images/prefix-hashes.svg`]: prefixHashTable(),
