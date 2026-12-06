@@ -223,7 +223,48 @@ function monotoneChainTable() {
   });
 }
 
+function caliperTable() {
+  const hull = [[0, 0], [5, -1], [8, 2], [7, 5], [3, 6], [-1, 3]];
+  const h = hull.length;
+  const sub = (a, b) => [a[0] - b[0], a[1] - b[1]];
+  const crossV = (a, b) => a[0] * b[1] - a[1] * b[0];
+  const d2 = (a, b) => (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2;
+  const name = (i) => `P${i}(${hull[i][0]},${hull[i][1]})`;
+  const rows = [];
+  let best = -1;
+  let bestPair = '';
+  let width = Infinity;
+  for (let i = 0, j = 1; i < h; i++) {
+    const next = (i + 1) % h;
+    const start = j;
+    while (crossV(sub(hull[next], hull[i]), sub(hull[(j + 1) % h], hull[j])) > 0) j = (j + 1) % h;
+    const a = d2(hull[i], hull[j]);
+    const b = d2(hull[next], hull[j]);
+    if (a > best) {
+      best = a;
+      bestPair = `P${i}–P${j}`;
+    }
+    if (b > best) {
+      best = b;
+      bestPair = `P${next}–P${j}`;
+    }
+    const height = crossV(sub(hull[next], hull[i]), sub(hull[j], hull[i])) / Math.sqrt(d2(hull[next], hull[i]));
+    width = Math.min(width, height);
+    rows.push([`P${i}P${next}`, start === j ? `P${j}` : `P${start} → P${j}`, `${name(i).split('(')[0]}–P${j}: ${a},  P${next}–P${j}: ${b}`, height.toFixed(3)]);
+  }
+  rows.push(['', '', `diameter² = ${best} (${bestPair})`, `width = ${width.toFixed(3)}`]);
+  return table({
+    title: 'Rotating calipers on a hexagon: one pass around the hull',
+    subtitle: 'for each edge, move j forward while the triangle (edge, j) grows; j is the antipodal vertex of the edge',
+    columns: ['edge', 'antipodal j', 'squared distances checked', 'edge-to-j height'],
+    columnWidths: [80, 130, 360, 160],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/06-rotating-calipers/images/antipodal.svg`]: caliperTable(),
   [`${base}/05-convex-hull/images/monotone-chain.svg`]: monotoneChainTable(),
   [`${base}/04-point-in-polygon/images/ray-casting.svg`]: rayCastingPicture(),
   [`${base}/03-polygon-area-and-picks-theorem/images/pick.svg`]: pickPicture(),
