@@ -46,6 +46,25 @@ function subtractionTrace() {
   });
 }
 
+function nimTable() {
+  const heaps = [3, 4, 5];
+  const x = heaps.reduce((a, b) => a ^ b, 0);
+  const bits = (v) => v.toString(2).padStart(3, '0').split('').join(' ');
+  const rows = heaps.map((h, i) => [`heap ${i}`, String(h), bits(h), (h ^ x) < h ? `${h} → ${h ^ x} (remove ${h - (h ^ x)})` : `${h} ^ ${x} = ${h ^ x} > ${h}: not possible`]);
+  rows.push(['XOR', String(x), bits(x), x ? 'non-zero: the player to move wins' : 'zero: the player to move loses']);
+  const after = heaps.map((h) => ((h ^ x) < h && h === heaps.find((g) => (g ^ x) < g) ? h ^ x : h));
+  rows.push(['after the move', after.join(', '), bits(after.reduce((a, b) => a ^ b, 0)), 'XOR 0: hand the opponent a losing position']);
+  return table({
+    title: 'Nim with heaps 3, 4, 5: XOR the binary columns',
+    subtitle: 'a heap containing the highest set bit of the XOR can be reduced to heap ^ XOR, which makes the total XOR zero',
+    columns: ['', 'size', 'binary (4 2 1)', 'heap ^ XOR'],
+    columnWidths: [140, 90, 160, 380],
+    rows,
+    rowFills: { [rows.length - 2]: color.yellowFill, [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/02-nim/images/xor.svg`]: nimTable(),
   [`${base}/01-winning-and-losing-states/images/subtraction-game.svg`]: subtractionTrace(),
 };
