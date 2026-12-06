@@ -204,7 +204,41 @@ function localMinimumDialogue() {
   });
 }
 
+function havelHakimiTable() {
+  const names = 'ABCDEF';
+  const remaining = [3, 3, 2, 2, 1, 1];
+  const rows = [];
+  const edges = [];
+  for (;;) {
+    const order = remaining.map((d, v) => [d, v]).filter(([d]) => d > 0).sort((x, y) => y[0] - x[0] || x[1] - y[1]);
+    if (!order.length) break;
+    const [d, v] = order[0];
+    const targets = order.slice(1, d + 1).map(([, u]) => u);
+    const state = order.map(([deg, u]) => `${names[u]}:${deg}`).join(' ');
+    if (targets.length < d) {
+      rows.push([state, `${names[v]} needs ${d}`, 'not enough vertices: not graphic', '']);
+      break;
+    }
+    remaining[v] = 0;
+    targets.forEach((u) => {
+      remaining[u]--;
+      edges.push(`${names[v]}${names[u]}`);
+    });
+    rows.push([state, `${names[v]} (degree ${d})`, targets.map((u) => names[u]).join(', '), edges.slice(-d).join(' ')]);
+  }
+  rows.push(['all degrees 0', '', 'graphic', edges.join(' ')]);
+  return table({
+    title: 'Havel–Hakimi on degrees 3 3 2 2 1 1',
+    subtitle: 'connect the vertex with the largest remaining degree d to the d next-largest vertices; repeat',
+    columns: ['remaining degrees (sorted)', 'take', 'connect to', 'edges added'],
+    columnWidths: [280, 150, 230, 240],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/07-constructive-problems/images/havel-hakimi.svg`]: havelHakimiTable(),
   [`${base}/06-interactive-problems/images/local-minimum.svg`]: localMinimumDialogue(),
   [`${base}/05-randomised-algorithms/images/multiset-hash.svg`]: multisetHashTable(),
   [`${base}/04-bitset-optimisation/images/subset-sums.svg`]: subsetSumTrace(),
