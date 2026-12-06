@@ -356,7 +356,47 @@ function hungarianTable() {
   });
 }
 
+function demandsTable() {
+  const names = ['a', 'b', 'c'];
+  const bounded = [[0, 1, 2, 5], [1, 2, 1, 3], [2, 0, 2, 4], [1, 0, 0, 2]];
+  const excess = [0, 0, 0];
+  const rows = bounded.map(([u, v, low, high]) => {
+    excess[v] += low;
+    excess[u] -= low;
+    return [`${names[u]} → ${names[v]}`, `[${low}, ${high}]`, `capacity ${high - low}`, low ? `${names[v]} +${low}, ${names[u]} −${low}` : 'no lower bound'];
+  });
+  const extra = [];
+  excess.forEach((e, v) => {
+    if (e > 0) extra.push([`S' → ${names[v]}`, '', `capacity ${e}`, `${names[v]} received ${e} more than it sent`]);
+    if (e < 0) extra.push([`${names[v]} → T'`, '', `capacity ${-e}`, `${names[v]} sent ${-e} more than it received`]);
+  });
+  const list = [...bounded.map(([u, v, low, high]) => [u, v, high - low])];
+  const S = 3;
+  const T = 4;
+  extra.forEach((row) => {
+    const [label] = row;
+    const v = names.indexOf(label.startsWith("S'") ? label.slice(-1) : label[0]);
+    const cap = Number(row[2].split(' ')[1]);
+    list.push(label.startsWith("S'") ? [S, v, cap] : [v, T, cap]);
+  });
+  const g = network(5, list);
+  const { total } = maxFlowInPlace(g, S, T);
+  const required = excess.filter((e) => e > 0).reduce((a, b) => a + b, 0);
+  const flows = bounded.map(([u, v, low], i) => `${names[u]}→${names[v]} = ${low + (list[i][2] - g.cap[2 * i])}`);
+  const all = [...rows, ...extra, ['max flow S\' → T\'', '', `${total} of ${required}`, total === required ? 'saturated: feasible' : 'not saturated: infeasible']];
+  all.push(['circulation', '', '', flows.join(', ')]);
+  return table({
+    title: 'Lower bounds: a → b [2, 5], b → c [1, 3], c → a [2, 4], b → a [0, 2]',
+    subtitle: 'pay every lower bound up front, then let S\' and T\' repair the imbalance with an ordinary max flow',
+    columns: ['edge', '[low, high]', 'in the new network', 'effect'],
+    columnWidths: [150, 110, 170, 360],
+    rows: all,
+    rowFills: { [all.length - 2]: color.greenFill, [all.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/07-flows-with-demands/images/reduction.svg`]: demandsTable(),
   [`${base}/06-hungarian-algorithm/images/potentials.svg`]: hungarianTable(),
   [`${base}/05-bipartite-matching/images/kuhn.svg`]: kuhnTable(),
   [`${base}/04-min-cost-max-flow/images/shortest-paths.svg`]: minCostFlowTable(),
