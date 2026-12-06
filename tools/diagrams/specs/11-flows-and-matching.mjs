@@ -70,6 +70,66 @@ function edmondsKarpTable() {
   });
 }
 
+function dinicTable() {
+  const g = network(6, textbook);
+  const rows = [];
+  let total = 0;
+  for (let phase = 1; ; phase++) {
+    const level = Array(6).fill(-1);
+    level[0] = 0;
+    const queue = [0];
+    while (queue.length) {
+      const v = queue.shift();
+      for (const id of g.adj[v]) {
+        if (g.cap[id] > 0 && level[g.to[id]] < 0) {
+          level[g.to[id]] = level[v] + 1;
+          queue.push(g.to[id]);
+        }
+      }
+    }
+    const levels = names.map((name, v) => `${name}:${level[v] < 0 ? '–' : level[v]}`).join(' ');
+    if (level[5] < 0) {
+      rows.push([String(phase), levels, 't unreachable: stop', '', String(total)]);
+      break;
+    }
+    const next = Array(6).fill(0);
+    const pushes = [];
+    const dfs = (v, amount, path) => {
+      if (v === 5) return [amount, path];
+      for (; next[v] < g.adj[v].length; next[v]++) {
+        const id = g.adj[v][next[v]];
+        const u = g.to[id];
+        if (level[u] !== level[v] + 1 || g.cap[id] <= 0) continue;
+        const [got, full] = dfs(u, Math.min(amount, g.cap[id]), [...path, u]);
+        if (got > 0) {
+          g.cap[id] -= got;
+          g.cap[id ^ 1] += got;
+          return [got, full];
+        }
+      }
+      return [0, path];
+    };
+    let blocking = 0;
+    for (;;) {
+      const [got, path] = dfs(0, Infinity, [0]);
+      if (!got) break;
+      blocking += got;
+      pushes.push(`${path.map((v) => names[v]).join('→')} +${got}`);
+    }
+    total += blocking;
+    rows.push([String(phase), levels, pushes.join(', '), String(blocking), String(total)]);
+  }
+  return table({
+    title: 'Dinic on the same network: one BFS + one blocking flow per phase',
+    subtitle: 'only edges from level i to level i + 1 are used; a phase ends when the level graph has no s–t path left',
+    columns: ['phase', 'levels', 'paths of the blocking flow', 'pushed', 'total'],
+    columnWidths: [70, 260, 300, 80, 70],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/02-dinic/images/phases.svg`]: dinicTable(),
   [`${base}/01-max-flow-edmonds-karp/images/augmenting-paths.svg`]: edmondsKarpTable(),
 };
