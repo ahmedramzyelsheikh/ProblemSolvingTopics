@@ -129,7 +129,69 @@ function dinicTable() {
   });
 }
 
+function maxFlowInPlace(g, s, t) {
+  let total = 0;
+  for (;;) {
+    const parent = Array(g.n).fill(-1);
+    const seen = Array(g.n).fill(false);
+    seen[s] = true;
+    const queue = [s];
+    while (queue.length) {
+      const v = queue.shift();
+      for (const id of g.adj[v]) {
+        if (!seen[g.to[id]] && g.cap[id] > 0) {
+          seen[g.to[id]] = true;
+          parent[g.to[id]] = id;
+          queue.push(g.to[id]);
+        }
+      }
+    }
+    if (!seen[t]) return { total, seen };
+    let bottleneck = Infinity;
+    for (let v = t; v !== s; v = g.from(parent[v])) bottleneck = Math.min(bottleneck, g.cap[parent[v]]);
+    for (let v = t; v !== s; v = g.from(parent[v])) {
+      g.cap[parent[v]] -= bottleneck;
+      g.cap[parent[v] ^ 1] += bottleneck;
+    }
+    total += bottleneck;
+  }
+}
+
+function closureTable() {
+  const items = [['A', 8], ['B', 5], ['C', 3], ['X', -6], ['Y', -4]];
+  const requires = [[0, 3], [1, 3], [1, 4], [2, 4]];
+  const S = 5;
+  const T = 6;
+  const label = (v) => (v === S ? 's' : v === T ? 't' : items[v][0]);
+  const list = [];
+  items.forEach(([, w], v) => {
+    if (w > 0) list.push([S, v, w]);
+    else list.push([v, T, -w]);
+  });
+  requires.forEach(([a, b]) => list.push([a, b, 100]));
+  const g = network(7, list);
+  const original = list.map(([, , c]) => c);
+  const { total, seen } = maxFlowInPlace(g, S, T);
+  const rows = list.map(([u, v, c], i) => {
+    const crosses = seen[u] && !seen[v];
+    const meaning = u === S ? `profit of ${label(v)}` : v === T ? `cost of ${label(u)}` : `${label(u)} needs ${label(v)}`;
+    return [`${label(u)} → ${label(v)}`, c === 100 ? '∞' : String(c), String(original[i] - g.cap[2 * i]), meaning, crosses ? 'in the cut' : ''];
+  });
+  const positive = items.filter(([, w]) => w > 0).reduce((a, [, w]) => a + w, 0);
+  const chosen = items.filter((_, v) => seen[v]).map(([name]) => name);
+  rows.push(['', '', String(total), `profit = ${positive} − ${total} = ${positive - total}`, `choose {${chosen.join(', ')}}`]);
+  return table({
+    title: 'Project selection as a minimum cut',
+    subtitle: 'projects A(+8) B(+5) C(+3) need tools X(−6) Y(−4); source side of the min cut = the best set to take',
+    columns: ['edge', 'capacity', 'flow', 'meaning', 'cut'],
+    columnWidths: [100, 90, 70, 260, 200],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, i === rows.length - 1 ? color.greenFill : r[4] ? color.yellowFill : color.background])),
+  });
+}
+
 export default {
+  [`${base}/03-min-cut/images/project-selection.svg`]: closureTable(),
   [`${base}/02-dinic/images/phases.svg`]: dinicTable(),
   [`${base}/01-max-flow-edmonds-karp/images/augmenting-paths.svg`]: edmondsKarpTable(),
 };
