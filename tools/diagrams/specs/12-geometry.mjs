@@ -263,7 +263,48 @@ function caliperTable() {
   });
 }
 
+function closestPairPicture() {
+  const pts = [[1, 2], [2, 7], [3, 4], [4, 9], [5.5, 1], [6, 5.5], [7.2, 6.6], [8, 2], [9, 8], [10, 4], [11, 7], [12, 1]].sort((a, b) => a[0] - b[0]);
+  const scale = 34;
+  const f = frame(60, 420, scale);
+  const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const bestIn = (list) => {
+    let best = [Infinity, null, null];
+    for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) if (dist(list[i], list[j]) < best[0]) best = [dist(list[i], list[j]), list[i], list[j]];
+    return best;
+  };
+  const mid = pts.length / 2;
+  const splitX = (pts[mid - 1][0] + pts[mid][0]) / 2;
+  const left = bestIn(pts.slice(0, mid));
+  const right = bestIn(pts.slice(mid));
+  const delta = Math.min(left[0], right[0]);
+  const overall = bestIn(pts);
+  const parts = [
+    text(24, 28, 'Closest pair: solve both halves, then check only the strip', { size: 18, weight: 'bold' }),
+    text(24, 52, 'δ = best distance inside a half; a closer pair must cross the split line and lie within δ of it', { size: 13, fill: color.muted }),
+  ];
+  parts.push(...grid(f, 0, 13, 0, 9));
+  parts.push(`<rect x="${f.px(splitX - delta).toFixed(1)}" y="${f.py(9)}" width="${(2 * delta * scale).toFixed(1)}" height="${9 * scale}" fill="${color.yellowFill}" fill-opacity="0.7"/>`);
+  parts.push(line(f.px(splitX), f.py(9.3), f.px(splitX), f.py(0), { stroke: color.text, strokeWidth: 2, dash: '6 4' }));
+  [[left, color.blue], [right, color.purple], [overall, color.red]].forEach(([[, a, b], tone]) => {
+    parts.push(line(f.px(a[0]), f.py(a[1]), f.px(b[0]), f.py(b[1]), { stroke: tone, strokeWidth: 3 }));
+  });
+  pts.forEach(([x, y]) => parts.push(circle(f.px(x), f.py(y), 5, { fill: x < splitX ? color.blue : color.purple, stroke: color.text, strokeWidth: 0.8 })));
+  [
+    { t: `left half best  δ_L = ${left[0].toFixed(2)}`, c: color.blue },
+    { t: `right half best δ_R = ${right[0].toFixed(2)}`, c: color.purple },
+    { t: `strip = |x − split| < δ = ${delta.toFixed(2)} (yellow)`, c: color.text },
+    { t: `crossing pair found in the strip: ${overall[0].toFixed(2)}`, c: color.red },
+    { t: '', c: color.text },
+    { t: 'strip points sorted by y: each is compared only', c: color.muted },
+    { t: 'with predecessors less than δ below it — at', c: color.muted },
+    { t: 'most a constant number — so a level is O(n)', c: color.muted },
+  ].forEach(({ t, c }, k) => parts.push(text(640, 110 + k * 24, t, { size: 13, monospace: k < 4, fill: c })));
+  return svg(1000, 445, parts.join('\n'), 'Closest pair');
+}
+
 export default {
+  [`${base}/07-closest-pair/images/strip.svg`]: closestPairPicture(),
   [`${base}/06-rotating-calipers/images/antipodal.svg`]: caliperTable(),
   [`${base}/05-convex-hull/images/monotone-chain.svg`]: monotoneChainTable(),
   [`${base}/04-point-in-polygon/images/ray-casting.svg`]: rayCastingPicture(),
