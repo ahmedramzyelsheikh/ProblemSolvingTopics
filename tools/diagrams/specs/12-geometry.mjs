@@ -92,7 +92,69 @@ function segmentCasesPicture() {
   return svg(990, 335, parts.join('\n'), 'Segment intersection cases');
 }
 
+const gcd = (a, b) => (b === 0 ? Math.abs(a) : gcd(b, a % b));
+
+function locateLattice(poly, [x, y]) {
+  let inside = false;
+  for (let i = 0; i < poly.length; i++) {
+    const [ax, ay] = poly[i];
+    const [bx, by] = poly[(i + 1) % poly.length];
+    const c = (bx - ax) * (y - ay) - (by - ay) * (x - ax);
+    if (c === 0 && Math.min(ax, bx) <= x && x <= Math.max(ax, bx) && Math.min(ay, by) <= y && y <= Math.max(ay, by)) return 0;
+    if ((ay > y) !== (by > y) && (c > 0) === (by > ay)) inside = !inside;
+  }
+  return inside ? 1 : -1;
+}
+
+function pickPicture() {
+  const poly = [[0, 0], [6, 2], [5, 6], [2, 5], [-1, 3]];
+  const f = frame(70, 380, 44);
+  const parts = [
+    text(24, 28, 'Shoelace area and Pick\'s theorem', { size: 18, weight: 'bold' }),
+    text(24, 52, 'A = I + B/2 − 1 for a simple polygon with lattice vertices', { size: 13, fill: color.muted }),
+  ];
+  parts.push(...grid(f, -1, 6, 0, 6));
+  parts.push(path(polygonPath(f, poly), { fill: color.blueFill, stroke: color.blue, strokeWidth: 2 }));
+  let boundary = 0;
+  let inside = 0;
+  for (let x = -1; x <= 6; x++) {
+    for (let y = 0; y <= 6; y++) {
+      const where = locateLattice(poly, [x, y]);
+      if (where === 0) {
+        boundary++;
+        parts.push(circle(f.px(x), f.py(y), 5, { fill: color.orange, stroke: color.orange }));
+      } else if (where === 1) {
+        inside++;
+        parts.push(circle(f.px(x), f.py(y), 5, { fill: color.green, stroke: color.green }));
+      }
+    }
+  }
+  let twice = 0;
+  const rows = poly.map(([x, y], i) => {
+    const [nx, ny] = poly[(i + 1) % poly.length];
+    const c = x * ny - y * nx;
+    twice += c;
+    return `(${x}, ${y}) × (${nx}, ${ny}) = ${c}`;
+  });
+  const edgeGcd = poly.map(([x, y], i) => {
+    const [nx, ny] = poly[(i + 1) % poly.length];
+    return gcd(Math.abs(nx - x), Math.abs(ny - y));
+  });
+  const lines = [
+    'shoelace: 2A = Σ cross(p_i, p_i+1)',
+    ...rows.map((r) => `  ${r}`),
+    `  2A = ${twice}, A = ${twice / 2}`,
+    '',
+    `boundary B = Σ gcd(|dx|, |dy|) = ${edgeGcd.join(' + ')} = ${edgeGcd.reduce((a, b) => a + b, 0)}`,
+    `interior I = (2A − B + 2) / 2 = (${twice} − ${boundary} + 2) / 2 = ${(twice - boundary + 2) / 2}`,
+    `counted on the grid: B = ${boundary} (orange), I = ${inside} (green)`,
+  ];
+  lines.forEach((t, k) => parts.push(text(460, 100 + k * 24, t, { size: 13, monospace: true, fill: k === lines.length - 1 ? color.green : color.text })));
+  return svg(1000, 410, parts.join('\n'), 'Shoelace area and Pick\'s theorem');
+}
+
 export default {
+  [`${base}/03-polygon-area-and-picks-theorem/images/pick.svg`]: pickPicture(),
   [`${base}/02-segment-intersection/images/cases.svg`]: segmentCasesPicture(),
   [`${base}/01-vectors-and-orientation/images/cross-product.svg`]: crossPicture(),
 };

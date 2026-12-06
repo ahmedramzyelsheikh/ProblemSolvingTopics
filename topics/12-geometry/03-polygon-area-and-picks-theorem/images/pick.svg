@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1000" height="410" viewBox="0 0 1000 410" role="img" aria-label="Shoelace area and Pick's theorem">
+<title>Shoelace area and Pick's theorem</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="410" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="28" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">Shoelace area and Pick's theorem</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">A = I + B/2 − 1 for a simple polygon with lattice vertices</text>
+<line x1="26" y1="380" x2="26" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="70" y1="380" x2="70" y2="116" stroke="#d0d7de" stroke-width="1.4"/>
+<line x1="114" y1="380" x2="114" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="158" y1="380" x2="158" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="202" y1="380" x2="202" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="246" y1="380" x2="246" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="290" y1="380" x2="290" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="334" y1="380" x2="334" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="26" y1="380" x2="334" y2="380" stroke="#d0d7de" stroke-width="1.4"/>
+<line x1="26" y1="336" x2="334" y2="336" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="26" y1="292" x2="334" y2="292" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="26" y1="248" x2="334" y2="248" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="26" y1="204" x2="334" y2="204" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="26" y1="160" x2="334" y2="160" stroke="#d0d7de" stroke-width="0.6"/>
+<line x1="26" y1="116" x2="334" y2="116" stroke="#d0d7de" stroke-width="0.6"/>
+<path d="M 70.0 380.0 L 334.0 292.0 L 290.0 116.0 L 158.0 160.0 L 26.0 248.0 Z" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<circle cx="26" cy="248" r="5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<circle cx="70" cy="380" r="5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<circle cx="70" cy="336" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="70" cy="292" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="70" cy="248" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="114" cy="336" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="114" cy="292" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="114" cy="248" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="114" cy="204" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="158" cy="336" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="158" cy="292" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="158" cy="248" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="158" cy="204" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="158" cy="160" r="5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<circle cx="202" cy="336" r="5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<circle cx="202" cy="292" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="202" cy="248" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="202" cy="204" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="202" cy="160" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="246" cy="292" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="246" cy="248" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="246" cy="204" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="246" cy="160" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="290" cy="292" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="290" cy="248" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="290" cy="204" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="290" cy="160" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="1"/>
+<circle cx="290" cy="116" r="5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<circle cx="334" cy="292" r="5" fill="#bc4c00" stroke="#bc4c00" stroke-width="1"/>
+<text x="460" y="100" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">shoelace: 2A = Σ cross(p_i, p_i+1)</text>
+<text x="460" y="124" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  (0, 0) × (6, 2) = 0</text>
+<text x="460" y="148" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  (6, 2) × (5, 6) = 26</text>
+<text x="460" y="172" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  (5, 6) × (2, 5) = 13</text>
+<text x="460" y="196" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  (2, 5) × (-1, 3) = 11</text>
+<text x="460" y="220" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  (-1, 3) × (0, 0) = 0</text>
+<text x="460" y="244" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">  2A = 50, A = 25</text>
+<text x="460" y="268" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328"></text>
+<text x="460" y="292" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">boundary B = Σ gcd(|dx|, |dy|) = 2 + 1 + 1 + 1 + 1 = 6</text>
+<text x="460" y="316" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1f2328">interior I = (2A − B + 2) / 2 = (50 − 6 + 2) / 2 = 23</text>
+<text x="460" y="340" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#1a7f37">counted on the grid: B = 6 (orange), I = 23 (green)</text>
+</svg>
