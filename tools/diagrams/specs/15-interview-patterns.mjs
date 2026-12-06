@@ -30,6 +30,30 @@ function patternDecisionTable() {
   });
 }
 
+function blindCategories() {
+  const rows = [
+    ['array', '10', 'hashing, prefix sums, binary search, two pointers', '02.05, 01.06, 01.02, 01.04, 09.01'],
+    ['binary', '5', 'bit tricks', '01.10'],
+    ['dynamic programming', '11', '1D, knapsack, LIS, LCS, grid', '09.01–09.05'],
+    ['graph', '8', 'DFS / BFS, grids, topological sort, union-find', '05.03, 05.04, 05.06, 04.05'],
+    ['interval', '5', 'sort and sweep, greedy by end', '01.08, 01.09'],
+    ['linked list', '6', 'pointer manipulation, fast and slow pointers', '02.04'],
+    ['matrix', '4', 'in-place index arithmetic, grid backtracking', '02.01, 01.11'],
+    ['string', '10', 'sliding window, counting, stack, palindromes', '01.05, 02.05, 02.02, 10.04'],
+    ['tree', '14', 'recursion, BFS by levels, BST order, tries', '04.01, 04.02, 04.07'],
+    ['heap', '3', 'top-k, two heaps, k-way merge', '02.06'],
+  ];
+  return table({
+    title: 'Blind 75 by category',
+    subtitle: 'where each category is taught in this repository (Merge k Sorted Lists counts in two categories)',
+    columns: ['category', 'problems', 'ideas', 'topics'],
+    columnWidths: [200, 100, 430, 300],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, i % 2 ? color.background : color.blueFill])),
+  });
+}
+
 export default {
   [`${base}/01-leetcode-pattern-map/images/signals.svg`]: patternDecisionTable(),
+  [`${base}/02-blind-75-and-neetcode-150/images/categories.svg`]: blindCategories(),
 };
