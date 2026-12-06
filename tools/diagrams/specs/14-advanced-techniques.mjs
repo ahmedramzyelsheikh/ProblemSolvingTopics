@@ -176,7 +176,36 @@ function multisetHashTable() {
   });
 }
 
+function localMinimumDialogue() {
+  const a = [Infinity, 7, 3, 9, 10, 6, 8, 2, 5, 4, 1, Infinity];  // a[1..10] hidden, a[0] = a[11] = ∞
+  const n = 10;
+  let low = 1;
+  let high = n;
+  let questions = 0;
+  const rows = [];
+  while (low < high) {
+    const mid = Math.floor((low + high) / 2);
+    questions += 2;
+    const left = a[mid];
+    const right = a[mid + 1];
+    const before = `[${low}, ${high}]`;
+    if (left < right) high = mid;
+    else low = mid + 1;
+    rows.push([before, `? ${mid} → ${left};  ? ${mid + 1} → ${right}`, left < right ? `a[${mid}] < a[${mid + 1}]: go left` : `a[${mid}] > a[${mid + 1}]: go right`, `[${low}, ${high}]`, String(questions)]);
+  }
+  rows.push(['', `answer ! ${low}`, `a[${low}] = ${a[low]} < a[${low - 1}] = ${a[low - 1]}, a[${low + 1}] = ${a[low + 1] === Infinity ? '∞' : a[low + 1]}`, '', String(questions)]);
+  return table({
+    title: 'Interactive local minimum: hidden permutation 7 3 9 10 6 8 2 5 4 1',
+    subtitle: 'invariant: the left end is lower than its left neighbour, the right end lower than its right neighbour',
+    columns: ['interval', 'questions to the judge', 'reasoning', 'new interval', 'asked'],
+    columnWidths: [100, 270, 330, 120, 70],
+    rows,
+    rowFills: { [rows.length - 1]: color.greenFill },
+  });
+}
+
 export default {
+  [`${base}/06-interactive-problems/images/local-minimum.svg`]: localMinimumDialogue(),
   [`${base}/05-randomised-algorithms/images/multiset-hash.svg`]: multisetHashTable(),
   [`${base}/04-bitset-optimisation/images/subset-sums.svg`]: subsetSumTrace(),
   [`${base}/03-parallel-binary-search/images/rounds.svg`]: parallelBinarySearchTable(),
