@@ -1,4 +1,4 @@
-import { color, table } from '../lib.mjs';
+import { color, line, rect, svg, table, text } from '../lib.mjs';
 
 const base = 'topics/15-interview-patterns';
 
@@ -53,7 +53,64 @@ function blindCategories() {
   });
 }
 
+function cacheStructures() {
+  const parts = [];
+  const node = (x, y, w, h, label, fill = color.background) => {
+    parts.push(rect(x, y, w, h, { fill }));
+    parts.push(text(x + w / 2, y + h / 2 + 1, label, { anchor: 'middle', monospace: true }));
+  };
+
+  // LRU: hash map cells above a doubly linked list ordered by recency.
+  parts.push(text(24, 30, 'LRU cache: hash map + doubly linked list', { size: 16, weight: 'bold' }));
+  parts.push(text(24, 52, 'the list is ordered by recency; the map finds any node in O(1), so moving or evicting it is O(1) too', { size: 12, fill: color.muted }));
+  const lru = [['7', '70'], ['3', '30'], ['9', '90'], ['4', '40']];
+  const x0 = 200;
+  const step = 150;
+  const w = 110;
+  parts.push(text(24, 96, 'hash map', { size: 13, fill: color.muted }));
+  parts.push(text(24, 172, 'list: MRU → LRU', { size: 13, fill: color.muted }));
+  lru.forEach(([k, v], i) => {
+    const x = x0 + i * step;
+    node(x, 80, w, 32, 'key ' + k, color.grayFill);
+    parts.push(line(x + w / 2, 112, x + w / 2, 147, { stroke: color.blue, arrow: 'arrow-blue' }));
+    node(x, 150, w, 44, k + ' : ' + v, i === lru.length - 1 ? color.redFill : color.blueFill);
+    if (i + 1 < lru.length) {
+      parts.push(line(x + w, 165, x + step - 2, 165, { arrow: 'arrow' }));
+      parts.push(line(x + step, 180, x + w + 2, 180, { arrow: 'arrow' }));
+    }
+  });
+  parts.push(text(x0 + 3 * step + w + 14, 172, '← evicted first', { size: 12, fill: color.red }));
+  parts.push(text(24, 226, 'get(k): map → node, splice it to the front.   put(k, v): update and splice, or drop the back node (and its key) and add k at the front.', { size: 12, fill: color.muted }));
+  parts.push(line(16, 252, 984, 252, { stroke: color.border, strokeWidth: 1 }));
+
+  // LFU: one recency list per frequency, plus the minimum frequency.
+  parts.push(text(24, 282, 'LFU cache: frequency buckets + the minimum frequency', { size: 16, weight: 'bold' }));
+  parts.push(text(24, 304, 'each bucket lists its keys from the most to the least recently used; every use moves a key to the next bucket', { size: 12, fill: color.muted }));
+  const buckets = [['f = 1', [['8', '80'], ['5', '50']]], ['f = 2', [['2', '20']]], ['f = 3', [['6', '60'], ['1', '10']]]];
+  buckets.forEach(([label, keys], r) => {
+    const y = 330 + r * 54;
+    node(110, y, 80, 40, label, color.grayFill);
+    keys.forEach(([k, v], j) => {
+      const x = 230 + j * 110;
+      parts.push(line(j === 0 ? 190 : x - 30, y + 20, x - 2, y + 20, { arrow: 'arrow' }));
+      node(x, y, 80, 40, k + ' : ' + v, r === 0 && j === keys.length - 1 ? color.redFill : color.blueFill);
+    });
+    if (r === 0) parts.push(text(230 + keys.length * 110 - 16, y + 21, '← evicted first', { size: 12, fill: color.red }));
+  });
+  parts.push(text(24, 351, 'min', { size: 13, weight: 'bold', fill: color.blue }));
+  parts.push(line(56, 350, 106, 350, { stroke: color.blue, arrow: 'arrow-blue' }));
+  const notes = [
+    'get(5): 5 leaves f = 1 for the front of f = 2;',
+    'f = 1 still holds 8, so min stays 1.',
+    'put(new key) when full: evict the back of bucket min,',
+    'then insert the key with f = 1 and set min = 1.',
+  ];
+  notes.forEach((n, i) => parts.push(text(600, 340 + i * 24 + (i >= 2 ? 16 : 0), n, { size: 12, fill: color.muted })));
+  return svg(1000, 500, parts.join('\n'), 'LRU and LFU cache structures');
+}
+
 export default {
   [`${base}/01-leetcode-pattern-map/images/signals.svg`]: patternDecisionTable(),
   [`${base}/02-blind-75-and-neetcode-150/images/categories.svg`]: blindCategories(),
+  [`${base}/03-lru-and-lfu-caches/images/structures.svg`]: cacheStructures(),
 };

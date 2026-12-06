@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="LRU and LFU cache structures">
+<title>LRU and LFU cache structures</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="1000" height="500" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="30" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">LRU cache: hash map + doubly linked list</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">the list is ordered by recency; the map finds any node in O(1), so moving or evicting it is O(1) too</text>
+<text x="24" y="96" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">hash map</text>
+<text x="24" y="172" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">list: MRU → LRU</text>
+<rect x="200" y="80" width="110" height="32" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="255" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">key 7</text>
+<line x1="255" y1="112" x2="255" y2="147" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<rect x="200" y="150" width="110" height="44" rx="4" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="255" y="173" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">7 : 70</text>
+<line x1="310" y1="165" x2="348" y2="165" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="350" y1="180" x2="312" y2="180" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="350" y="80" width="110" height="32" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="405" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">key 3</text>
+<line x1="405" y1="112" x2="405" y2="147" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<rect x="350" y="150" width="110" height="44" rx="4" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="405" y="173" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">3 : 30</text>
+<line x1="460" y1="165" x2="498" y2="165" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="500" y1="180" x2="462" y2="180" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="500" y="80" width="110" height="32" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="555" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">key 9</text>
+<line x1="555" y1="112" x2="555" y2="147" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<rect x="500" y="150" width="110" height="44" rx="4" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="555" y="173" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">9 : 90</text>
+<line x1="610" y1="165" x2="648" y2="165" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="650" y1="180" x2="612" y2="180" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="650" y="80" width="110" height="32" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="705" y="97" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">key 4</text>
+<line x1="705" y1="112" x2="705" y2="147" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<rect x="650" y="150" width="110" height="44" rx="4" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="705" y="173" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">4 : 40</text>
+<text x="774" y="172" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#cf222e">← evicted first</text>
+<text x="24" y="226" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">get(k): map → node, splice it to the front.   put(k, v): update and splice, or drop the back node (and its key) and add k at the front.</text>
+<line x1="16" y1="252" x2="984" y2="252" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="282" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">LFU cache: frequency buckets + the minimum frequency</text>
+<text x="24" y="304" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">each bucket lists its keys from the most to the least recently used; every use moves a key to the next bucket</text>
+<rect x="110" y="330" width="80" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="150" y="351" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">f = 1</text>
+<line x1="190" y1="350" x2="228" y2="350" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="230" y="330" width="80" height="40" rx="4" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="270" y="351" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">8 : 80</text>
+<line x1="310" y1="350" x2="338" y2="350" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="340" y="330" width="80" height="40" rx="4" fill="#ffebe9" stroke="#d0d7de" stroke-width="1"/>
+<text x="380" y="351" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">5 : 50</text>
+<text x="434" y="351" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#cf222e">← evicted first</text>
+<rect x="110" y="384" width="80" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="150" y="405" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">f = 2</text>
+<line x1="190" y1="404" x2="228" y2="404" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="230" y="384" width="80" height="40" rx="4" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="270" y="405" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">2 : 20</text>
+<rect x="110" y="438" width="80" height="40" rx="4" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="150" y="459" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">f = 3</text>
+<line x1="190" y1="458" x2="228" y2="458" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="230" y="438" width="80" height="40" rx="4" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="270" y="459" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">6 : 60</text>
+<line x1="310" y1="458" x2="338" y2="458" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="340" y="438" width="80" height="40" rx="4" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="380" y="459" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">1 : 10</text>
+<text x="24" y="351" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#0969da">min</text>
+<line x1="56" y1="350" x2="106" y2="350" stroke="#0969da" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+<text x="600" y="340" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">get(5): 5 leaves f = 1 for the front of f = 2;</text>
+<text x="600" y="364" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">f = 1 still holds 8, so min stays 1.</text>
+<text x="600" y="404" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">put(new key) when full: evict the back of bucket min,</text>
+<text x="600" y="428" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">then insert the key with f = 1 and set min = 1.</text>
+</svg>
