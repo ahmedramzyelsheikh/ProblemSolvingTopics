@@ -347,7 +347,50 @@ function suffixAutomatonTable() {
   });
 }
 
+function eertreeTable() {
+  const s = 'eertree';
+  const len = [-1, 0];
+  const link = [0, 0];
+  const name = ['(−1)', 'ε'];
+  const next = [new Map(), new Map()];
+  const count = [0, 0];
+  let last = 1;
+  const rows = [];
+  const extendable = (v, i, c) => {
+    while (!(i - 1 - len[v] >= 0 && s[i - 1 - len[v]] === c)) v = link[v];
+    return v;
+  };
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    const parent = extendable(last, i, c);
+    let note = 'exists';
+    if (!next[parent].has(c)) {
+      const length = len[parent] + 2;
+      const l = length === 1 ? 1 : next[extendable(link[parent], i, c)].get(c);
+      len.push(length);
+      link.push(l);
+      name.push(s.slice(i - length + 1, i + 1));
+      next.push(new Map());
+      count.push(0);
+      next[parent].set(c, len.length - 1);
+      note = 'new';
+    }
+    last = next[parent].get(c);
+    count[last]++;
+    rows.push([`${i}: ${c}`, `${name[parent]} → ${c}${parent === 0 ? '' : name[parent] === 'ε' ? '' : name[parent]}${parent === 0 ? '' : c}`.replace('(−1) → ', 'imaginary root → '), `${name[last]} (${note})`, `${name[link[last]]}`, String(len[last])]);
+  }
+  return table({
+    title: 'Palindromic tree (eertree) of "eertree"',
+    subtitle: 'per character: find the longest palindromic suffix X with c X c, add the node if new, then its suffix link',
+    columns: ['i: char', 'extend', 'longest palindromic suffix', 'its suffix link', 'len'],
+    columnWidths: [80, 250, 230, 140, 60],
+    rows,
+    rowFills: Object.fromEntries(rows.map((r, i) => [i, r[2].endsWith('(new)') ? color.greenFill : color.background])),
+  });
+}
+
 export default {
+  [`${base}/08-palindromic-tree/images/eertree.svg`]: eertreeTable(),
   [`${base}/07-suffix-automaton/images/states.svg`]: suffixAutomatonTable(),
   [`${base}/06-suffix-array/images/suffix-array.svg`]: suffixArrayTable(),
   [`${base}/05-aho-corasick/images/automaton.svg`]: ahoCorasickPicture(),
