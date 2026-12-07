@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="980" height="240" viewBox="0 0 980 240" role="img" aria-label="Phases of a coding interview">
+<title>Phases of a coding interview</title>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/></marker>
+<marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cf222e"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="980" height="240" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="30" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start" dominant-baseline="middle" fill="#1f2328">A 45-minute coding interview</text>
+<text x="24" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" dominant-baseline="middle" fill="#59636e">minutes; talk through every phase — a working, tested simple solution beats an unfinished optimal one</text>
+<rect x="40" y="90" width="100" height="44" rx="0" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<text x="90" y="113" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">clarify</text>
+<line x1="40" y1="134" x2="40" y2="146" stroke="#59636e" stroke-width="1"/>
+<text x="40" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">0</text>
+<text x="90" y="186" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">inputs, ranges,</text>
+<text x="90" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">edge cases</text>
+<rect x="140" y="90" width="80" height="44" rx="0" fill="#fbefff" stroke="#d0d7de" stroke-width="1"/>
+<text x="180" y="113" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">examples</text>
+<line x1="140" y1="134" x2="140" y2="146" stroke="#59636e" stroke-width="1"/>
+<text x="140" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">5</text>
+<text x="180" y="186" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">normal</text>
+<text x="180" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">+ tricky</text>
+<rect x="220" y="90" width="180" height="44" rx="0" fill="#fff8c5" stroke="#d0d7de" stroke-width="1"/>
+<text x="310" y="113" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">approach</text>
+<line x1="220" y1="134" x2="220" y2="146" stroke="#59636e" stroke-width="1"/>
+<text x="220" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">9</text>
+<text x="310" y="186" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">brute force + cost,</text>
+<text x="310" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">then improve; agree</text>
+<rect x="400" y="90" width="300" height="44" rx="0" fill="#ddf4ff" stroke="#d0d7de" stroke-width="1"/>
+<text x="550" y="113" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">code</text>
+<line x1="400" y1="134" x2="400" y2="146" stroke="#59636e" stroke-width="1"/>
+<text x="400" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">18</text>
+<text x="550" y="186" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">narrate, small</text>
+<text x="550" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">helpers, clear names</text>
+<rect x="700" y="90" width="140" height="44" rx="0" fill="#dafbe1" stroke="#d0d7de" stroke-width="1"/>
+<text x="770" y="113" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">test</text>
+<line x1="700" y1="134" x2="700" y2="146" stroke="#59636e" stroke-width="1"/>
+<text x="700" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">33</text>
+<text x="770" y="186" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">trace an example,</text>
+<text x="770" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">then edge cases</text>
+<rect x="840" y="90" width="100" height="44" rx="0" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="890" y="113" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="#1f2328">analyse</text>
+<line x1="840" y1="134" x2="840" y2="146" stroke="#59636e" stroke-width="1"/>
+<text x="840" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">40</text>
+<text x="890" y="186" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">time, space,</text>
+<text x="890" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">follow-ups</text>
+<line x1="940" y1="134" x2="940" y2="146" stroke="#59636e" stroke-width="1"/>
+<text x="940" y="158" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="normal" text-anchor="middle" dominant-baseline="middle" fill="#59636e">45</text>
+</svg>

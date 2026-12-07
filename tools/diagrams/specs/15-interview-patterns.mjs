@@ -109,8 +109,38 @@ function cacheStructures() {
   return svg(1000, 500, parts.join('\n'), 'LRU and LFU cache structures');
 }
 
+function interviewTimeline() {
+  const parts = [];
+  parts.push(text(24, 30, 'A 45-minute coding interview', { size: 16, weight: 'bold' }));
+  parts.push(text(24, 52, 'minutes; talk through every phase — a working, tested simple solution beats an unfinished optimal one', { size: 12, fill: color.muted }));
+  const phases = [
+    ['clarify', 0, 5, color.purpleFill, ['inputs, ranges,', 'edge cases']],
+    ['examples', 5, 9, color.purpleFill, ['normal', '+ tricky']],
+    ['approach', 9, 18, color.yellowFill, ['brute force + cost,', 'then improve; agree']],
+    ['code', 18, 33, color.blueFill, ['narrate, small', 'helpers, clear names']],
+    ['test', 33, 40, color.greenFill, ['trace an example,', 'then edge cases']],
+    ['analyse', 40, 45, color.grayFill, ['time, space,', 'follow-ups']],
+  ];
+  const x0 = 40;
+  const scale = 20;
+  const y = 90;
+  for (const [name, from, to, fill, notes] of phases) {
+    const x = x0 + from * scale;
+    const w = (to - from) * scale;
+    parts.push(rect(x, y, w, 44, { fill, radius: 0 }));
+    parts.push(text(x + w / 2, y + 23, name, { anchor: 'middle', weight: 'bold', size: w < 70 ? 12 : 14 }));
+    parts.push(line(x, y + 44, x, y + 56, { stroke: color.muted, strokeWidth: 1 }));
+    parts.push(text(x, y + 68, String(from), { anchor: 'middle', size: 11, fill: color.muted, monospace: true }));
+    notes.forEach((n, i) => parts.push(text(x + w / 2, y + 96 + i * 18, n, { anchor: 'middle', size: 12, fill: color.muted })));
+  }
+  parts.push(line(x0 + 45 * scale, y + 44, x0 + 45 * scale, y + 56, { stroke: color.muted, strokeWidth: 1 }));
+  parts.push(text(x0 + 45 * scale, y + 68, '45', { anchor: 'middle', size: 11, fill: color.muted, monospace: true }));
+  return svg(980, 240, parts.join('\n'), 'Phases of a coding interview');
+}
+
 export default {
   [`${base}/01-leetcode-pattern-map/images/signals.svg`]: patternDecisionTable(),
   [`${base}/02-blind-75-and-neetcode-150/images/categories.svg`]: blindCategories(),
   [`${base}/03-lru-and-lfu-caches/images/structures.svg`]: cacheStructures(),
+  [`${base}/04-how-to-present-a-solution/images/timeline.svg`]: interviewTimeline(),
 };
